@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-27T19:29:25Z",
-  "total": 862,
-  "windowStart": "2021-11-27",
-  "windowEnd": "2026-11-27",
-  "lastSuccessfulRunAt": "2026-11-27T19:29:25Z",
+  "generatedAt": "2026-11-28T15:30:00Z",
+  "total": 865,
+  "windowStart": "2021-11-28",
+  "windowEnd": "2026-11-28",
+  "lastSuccessfulRunAt": "2026-11-28T15:30:00Z",
   "years": [
     {
       "year": 2027,
@@ -11,7 +11,7 @@
     },
     {
       "year": 2026,
-      "count": 248
+      "count": 251
     },
     {
       "year": 2025,
@@ -57,7 +57,7 @@
     },
     {
       "name": "Scientific Reports",
-      "count": 44
+      "count": 45
     },
     {
       "name": "Electronics",
@@ -289,6 +289,10 @@
     },
     {
       "name": "Frontiers in Computing and Intelligent Systems",
+      "count": 2
+    },
+    {
+      "name": "Frontiers in Physics",
       "count": 2
     },
     {
