@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-11-28T18:15:56Z",
-  "total": 865,
-  "windowStart": "2021-11-28",
-  "windowEnd": "2026-11-28",
-  "lastSuccessfulRunAt": "2026-11-28T18:15:56Z",
+  "generatedAt": "2026-11-29T15:31:06Z",
+  "total": 869,
+  "windowStart": "2021-11-29",
+  "windowEnd": "2026-11-29",
+  "lastSuccessfulRunAt": "2026-11-29T15:31:06Z",
   "years": [
     {
       "year": 2027,
@@ -11,7 +11,7 @@
     },
     {
       "year": 2026,
-      "count": 251
+      "count": 254
     },
     {
       "year": 2025,
@@ -23,7 +23,7 @@
     },
     {
       "year": 2023,
-      "count": 124
+      "count": 125
     },
     {
       "year": 2022,
@@ -65,7 +65,7 @@
     },
     {
       "name": "Engineering Research Express",
-      "count": 17
+      "count": 18
     },
     {
       "name": "Processes",
