@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-29T18:43:31Z",
-  "windowStart": "2021-11-29",
-  "total": 869,
+  "generatedAt": "2026-11-30T19:08:59Z",
+  "windowStart": "2021-11-30",
+  "total": 870,
   "papers": [
     {
       "id": "W7221752236",
@@ -32,7 +32,7 @@
       "authors": [
         "Xin Zhang",
         "Dan Zhao",
-        "WEI YUAN",
+        "Wei Yuan",
         "Xin Dai"
       ],
       "authorCount": 4,
@@ -2464,7 +2464,7 @@
       "authors": [
         "Hailong Zhang",
         "Shiyu Guo",
-        "Jiutong Huang",
+        "J. Huang",
         "Zongqi Xue",
         "Bo Sun"
       ],
@@ -2738,6 +2738,24 @@
       "citedBy": 4,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines14060629"
+    },
+    {
+      "id": "W7163151397",
+      "doi": "10.64388/irev9i12-1718555",
+      "title": "Shaft Voltage and Current Phenomena in Turbo generators: Case Study of Post-Overhauling Bearing Anomaly at a 210 MW KWU Turbine Set: Case Study of Post-Overhauling Bearing Anomaly at a 210 MW KWU Turbine Set",
+      "authors": [
+        "Shobhan Kumar Malana",
+        "Suryabali"
+      ],
+      "authorCount": 2,
+      "journal": "Iconic Research and Engineering Journals",
+      "journalIssn": "2456-8880",
+      "year": 2026,
+      "date": "2026-06-01",
+      "versionStatus": "published",
+      "citedBy": 0,
+      "oaStatus": "bronze",
+      "url": "https://doi.org/10.64388/irev9i12-1718555"
     },
     {
       "id": "W7162862637",
@@ -3202,7 +3220,7 @@
       "doi": "10.1016/j.nxmate.2026.102040",
       "title": "A review on bearing fault diagnosis methods with emphasis on machine learning and deep learning applications",
       "authors": [
-        "Prachi Dixit",
+        "Prachi A. Dixit",
         "Pawan S. Pingle",
         "Adinath M. Funde",
         "Kedarnath Chaudhary",
@@ -4092,7 +4110,7 @@
       "title": "Disentangle-and-aggregate feature learning (DAFNet) for motor bearing fault diagnosis",
       "authors": [
         "Jing Tang",
-        "Canjun XIAO",
+        "Canjun Xiao",
         "Dong Guo",
         "Jiao BAO",
         "Xu Ji",
@@ -7702,7 +7720,7 @@
       "year": 2025,
       "date": "2025-04-25",
       "versionStatus": "published",
-      "citedBy": 110,
+      "citedBy": 111,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s25092712"
     },
@@ -8348,7 +8366,7 @@
       "year": 2025,
       "date": "2025-02-19",
       "versionStatus": "published",
-      "citedBy": 33,
+      "citedBy": 34,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/app15042240"
     },
@@ -11079,7 +11097,7 @@
       "title": "Machine learning Based Bearing Fault Classification Using Higher Order Spectral Analysis",
       "authors": [
         "Anju Sharma",
-        "G.K. Patra",
+        "G. K. Patra",
         "Vps Naidu"
       ],
       "authorCount": 3,
@@ -12017,7 +12035,7 @@
       "year": 2024,
       "date": "2024-01-01",
       "versionStatus": "published",
-      "citedBy": 38,
+      "citedBy": 39,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2024.3355268"
     },
@@ -14275,7 +14293,7 @@
       "year": 2023,
       "date": "2023-04-06",
       "versionStatus": "accepted",
-      "citedBy": 31,
+      "citedBy": 33,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.1016/j.wear.2023.204888"
     },
@@ -14416,7 +14434,7 @@
       "year": 2023,
       "date": "2023-02-26",
       "versionStatus": "published",
-      "citedBy": 409,
+      "citedBy": 410,
       "oaStatus": "green",
       "url": "https://doi.org/10.1016/j.ress.2023.109186"
     },
@@ -14648,7 +14666,7 @@
       "year": 2023,
       "date": "2023-01-01",
       "versionStatus": "published",
-      "citedBy": 495,
+      "citedBy": 497,
       "oaStatus": "hybrid",
       "url": "https://doi.org/10.1016/j.aei.2023.101877"
     },
@@ -15147,7 +15165,7 @@
       "year": 2022,
       "date": "2022-12-27",
       "versionStatus": "accepted",
-      "citedBy": 129,
+      "citedBy": 130,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.1016/j.measurement.2022.112408"
     },
@@ -16517,7 +16535,7 @@
       "title": "A new automatic bearing fault size diagnosis using time-frequency images of CWT and deep transfer learning methods",
       "authors": [
         "Yılmaz Kaya",
-        "FATMA KUNCAN",
+        "Fatma Kuncan",
         "H. Metin Ertunç"
       ],
       "authorCount": 3,
@@ -17529,7 +17547,7 @@
       "year": 2021,
       "date": "2021-12-23",
       "versionStatus": "published",
-      "citedBy": 39,
+      "citedBy": 40,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/sym14010013"
     },
