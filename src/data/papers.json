@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-30T23:25:56Z",
-  "windowStart": "2021-11-30",
-  "total": 870,
+  "generatedAt": "2026-12-02T02:23:41Z",
+  "windowStart": "2021-12-02",
+  "total": 869,
   "papers": [
     {
       "id": "W7221752236",
@@ -24,6 +24,26 @@
       "citedBy": 0,
       "oaStatus": "diamond",
       "url": "https://doi.org/10.32604/cmc.2026.089325"
+    },
+    {
+      "id": "W7225662471",
+      "doi": "10.1088/1361-6501/aebfbb",
+      "title": "A novel zero-shot bearing fault diagnosis method based on physics-informed digital twin model and domain-alignment strategy",
+      "authors": [
+        "Xiao Songhua",
+        "Longkun Li",
+        "Junqi Hou",
+        "Beibei Sun"
+      ],
+      "authorCount": 4,
+      "journal": "Measurement Science and Technology",
+      "journalIssn": "0957-0233",
+      "year": 2026,
+      "date": "2026-11-30",
+      "versionStatus": "published",
+      "citedBy": 0,
+      "oaStatus": "bronze",
+      "url": "https://doi.org/10.1088/1361-6501/aebfbb"
     },
     {
       "id": "W7240224786",
@@ -312,26 +332,6 @@
       "citedBy": 0,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.1088/1361-6501/aebfb3"
-    },
-    {
-      "id": "W7225662471",
-      "doi": "10.1088/1361-6501/aebfbb",
-      "title": "A novel zero-shot bearing fault diagnosis method based on physics-informed digital twin model and domain-alignment strategy",
-      "authors": [
-        "Xiao Songhua",
-        "Longkun Li",
-        "Junqi Hou",
-        "Beibei Sun"
-      ],
-      "authorCount": 4,
-      "journal": "Measurement Science and Technology",
-      "journalIssn": "0957-0233",
-      "year": 2026,
-      "date": "2026-11-09",
-      "versionStatus": "published",
-      "citedBy": 0,
-      "oaStatus": "bronze",
-      "url": "https://doi.org/10.1088/1361-6501/aebfbb"
     },
     {
       "id": "W7223705019",
@@ -911,7 +911,7 @@
       "date": "2026-10-12",
       "versionStatus": "published",
       "citedBy": 0,
-      "oaStatus": "diamond",
+      "oaStatus": "gold",
       "url": "https://doi.org/10.20998/0419-8719.2026.1.09"
     },
     {
@@ -1035,7 +1035,7 @@
       "date": "2026-10-01",
       "versionStatus": "published",
       "citedBy": 0,
-      "oaStatus": "diamond",
+      "oaStatus": "gold",
       "url": "https://doi.org/10.13374/j.issn2095-9389.2026.03.13.002"
     },
     {
@@ -1815,24 +1815,6 @@
       "url": "https://doi.org/10.63808/aepm.v2i3.424"
     },
     {
-      "id": "W7218631887",
-      "doi": "10.31243/id.v22.2026.3332",
-      "title": "Adaptive Hybrid Digital Twin for Predicting the Remaining Useful Life of Bearings",
-      "authors": [
-        "Byron Hernán Gualancañay Guachamin",
-        "Darwin Leonardo Quispe Ordoñez"
-      ],
-      "authorCount": 2,
-      "journal": "Investigación y Desarrollo",
-      "journalIssn": "1390-5546",
-      "year": 2026,
-      "date": "2026-08-15",
-      "versionStatus": "published",
-      "citedBy": 0,
-      "oaStatus": "diamond",
-      "url": "https://doi.org/10.31243/id.v22.2026.3332"
-    },
-    {
       "id": "W7203447948",
       "doi": "10.3390/s26165148",
       "title": "A CNN Feature Extraction and BKA-Optimized LSSVM Classification Method for Small-Sample Rolling Bearing Fault Diagnosis",
@@ -2028,7 +2010,7 @@
       "date": "2026-08-01",
       "versionStatus": "published",
       "citedBy": 0,
-      "oaStatus": "diamond",
+      "oaStatus": "gold",
       "url": "https://doi.org/10.19678/j.issn.1000-3428.0070483"
     },
     {
@@ -2194,7 +2176,7 @@
       "date": "2026-07-29",
       "versionStatus": "published",
       "citedBy": 0,
-      "oaStatus": "diamond",
+      "oaStatus": "gold",
       "url": "https://doi.org/10.4108/eetsis.13528"
     },
     {
@@ -2372,7 +2354,7 @@
       "year": 2026,
       "date": "2026-07-08",
       "versionStatus": "published",
-      "citedBy": 41,
+      "citedBy": 42,
       "oaStatus": "hybrid",
       "url": "https://doi.org/10.1016/j.ymssp.2026.114640"
     },
@@ -2773,7 +2755,7 @@
       "date": "2026-06-01",
       "versionStatus": "published",
       "citedBy": 0,
-      "oaStatus": "diamond",
+      "oaStatus": "gold",
       "url": "https://doi.org/10.3969/j.issn.1673-3819.2026.03.012"
     },
     {
@@ -3098,7 +3080,7 @@
       "date": "2026-05-01",
       "versionStatus": "published",
       "citedBy": 3,
-      "oaStatus": "diamond",
+      "oaStatus": "gold",
       "url": "https://doi.org/10.19678/j.issn.1000-3428.0070297"
     },
     {
@@ -3511,7 +3493,7 @@
       "year": 2026,
       "date": "2026-03-27",
       "versionStatus": "published",
-      "citedBy": 4,
+      "citedBy": 5,
       "oaStatus": "hybrid",
       "url": "https://doi.org/10.1007/s40430-026-06390-x"
     },
@@ -3837,7 +3819,7 @@
       "date": "2026-03-01",
       "versionStatus": "published",
       "citedBy": 0,
-      "oaStatus": "diamond",
+      "oaStatus": "gold",
       "url": "https://doi.org/10.13652/j.spjx.1003.5788.2024.80255"
     },
     {
@@ -5195,7 +5177,7 @@
       "date": "2025-12-30",
       "versionStatus": "published",
       "citedBy": 0,
-      "oaStatus": "diamond",
+      "oaStatus": "gold",
       "url": "https://doi.org/10.1007/s42452-025-08138-z"
     },
     {
@@ -5636,7 +5618,7 @@
       "year": 2025,
       "date": "2025-11-15",
       "versionStatus": "published",
-      "citedBy": 6,
+      "citedBy": 7,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/make7040147"
     },
@@ -5695,7 +5677,7 @@
       "year": 2025,
       "date": "2025-11-08",
       "versionStatus": "published",
-      "citedBy": 4,
+      "citedBy": 5,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1016/j.rineng.2025.108053"
     },
@@ -5866,7 +5848,7 @@
       "year": 2025,
       "date": "2025-10-23",
       "versionStatus": "published",
-      "citedBy": 4,
+      "citedBy": 5,
       "oaStatus": "diamond",
       "url": "https://doi.org/10.36001/ijphm.2025.v16i2.4469"
     },
@@ -6283,7 +6265,7 @@
       "year": 2025,
       "date": "2025-09-19",
       "versionStatus": "published",
-      "citedBy": 7,
+      "citedBy": 8,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/electronics14183714"
     },
@@ -6506,7 +6488,7 @@
       "year": 2025,
       "date": "2025-08-28",
       "versionStatus": "published",
-      "citedBy": 14,
+      "citedBy": 15,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1016/j.array.2025.100498"
     },
@@ -6878,7 +6860,7 @@
       "year": 2025,
       "date": "2025-07-11",
       "versionStatus": "published",
-      "citedBy": 39,
+      "citedBy": 41,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s25144348"
     },
@@ -6921,7 +6903,7 @@
       "year": 2025,
       "date": "2025-07-07",
       "versionStatus": "published",
-      "citedBy": 8,
+      "citedBy": 9,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/aerospace12070612"
     },
@@ -7035,7 +7017,7 @@
       "date": "2025-06-30",
       "versionStatus": "published",
       "citedBy": 0,
-      "oaStatus": "diamond",
+      "oaStatus": "gold",
       "url": "https://doi.org/10.15598/aeee.v23i2.241002"
     },
     {
@@ -7127,7 +7109,7 @@
       "year": 2025,
       "date": "2025-06-18",
       "versionStatus": "published",
-      "citedBy": 6,
+      "citedBy": 7,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/math13122004"
     },
@@ -7391,7 +7373,7 @@
       "year": 2025,
       "date": "2025-05-28",
       "versionStatus": "published",
-      "citedBy": 47,
+      "citedBy": 48,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1038/s41598-025-02439-4"
     },
@@ -8507,7 +8489,7 @@
       "year": 2025,
       "date": "2025-02-02",
       "versionStatus": "published",
-      "citedBy": 9,
+      "citedBy": 10,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s25030904"
     },
@@ -8735,7 +8717,7 @@
       "year": 2025,
       "date": "2025-01-21",
       "versionStatus": "published",
-      "citedBy": 7,
+      "citedBy": 8,
       "oaStatus": "diamond",
       "url": "https://doi.org/10.54097/ax9dcm05"
     },
@@ -8900,7 +8882,7 @@
       "year": 2025,
       "date": "2025-01-01",
       "versionStatus": "published",
-      "citedBy": 27,
+      "citedBy": 28,
       "oaStatus": "diamond",
       "url": "https://doi.org/10.32604/cmc.2025.062625"
     },
@@ -9024,7 +9006,7 @@
       "date": "2025-01-01",
       "versionStatus": "published",
       "citedBy": 13,
-      "oaStatus": "diamond",
+      "oaStatus": "gold",
       "url": "https://doi.org/10.30919/es1882"
     },
     {
@@ -10063,7 +10045,7 @@
       "title": "Few-shot bearing fault diagnosis method based on an EEMD parallel neural network and a relation network",
       "authors": [
         "Cunsheng Zhao",
-        "Bo Tong",
+        "Bo TONG",
         "Chao Zhou",
         "Qingrong Fan"
       ],
@@ -10517,7 +10499,7 @@
       "year": 2024,
       "date": "2024-08-03",
       "versionStatus": "published",
-      "citedBy": 5,
+      "citedBy": 6,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/electronics13153081"
     },
@@ -10538,7 +10520,7 @@
       "year": 2024,
       "date": "2024-07-29",
       "versionStatus": "published",
-      "citedBy": 102,
+      "citedBy": 103,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1016/j.heliyon.2024.e35407"
     },
@@ -10679,7 +10661,7 @@
       "year": 2024,
       "date": "2024-07-11",
       "versionStatus": "published",
-      "citedBy": 17,
+      "citedBy": 18,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1080/08839514.2024.2378270"
     },
@@ -10900,7 +10882,7 @@
       "year": 2024,
       "date": "2024-06-19",
       "versionStatus": "published",
-      "citedBy": 59,
+      "citedBy": 60,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s24123967"
     },
@@ -10920,7 +10902,7 @@
       "year": 2024,
       "date": "2024-06-13",
       "versionStatus": "published",
-      "citedBy": 51,
+      "citedBy": 52,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.1088/1361-6501/ad53f1"
     },
@@ -11234,7 +11216,7 @@
       "year": 2024,
       "date": "2024-04-15",
       "versionStatus": "published",
-      "citedBy": 101,
+      "citedBy": 102,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.1088/1361-6501/ad356e"
     },
@@ -11380,7 +11362,7 @@
       "year": 2024,
       "date": "2024-03-23",
       "versionStatus": "published",
-      "citedBy": 29,
+      "citedBy": 30,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/app14072706"
     },
@@ -11440,7 +11422,7 @@
       "year": 2024,
       "date": "2024-03-13",
       "versionStatus": "published",
-      "citedBy": 76,
+      "citedBy": 77,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s24061831"
     },
@@ -11660,7 +11642,7 @@
       "year": 2024,
       "date": "2024-03-01",
       "versionStatus": "published",
-      "citedBy": 20,
+      "citedBy": 21,
       "oaStatus": "diamond",
       "url": "https://doi.org/10.11591/ijpeds.v15.i1.pp591-602"
     },
@@ -11913,7 +11895,7 @@
       "year": 2024,
       "date": "2024-01-16",
       "versionStatus": "published",
-      "citedBy": 97,
+      "citedBy": 99,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3934/mbe.2024105"
     },
@@ -12088,7 +12070,7 @@
       "year": 2024,
       "date": "2024-01-01",
       "versionStatus": "published",
-      "citedBy": 31,
+      "citedBy": 32,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2024.3390234"
     },
@@ -12576,7 +12558,7 @@
       "year": 2023,
       "date": "2023-12-25",
       "versionStatus": "published",
-      "citedBy": 29,
+      "citedBy": 30,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2023.3347345"
     },
@@ -12926,7 +12908,7 @@
       "year": 2023,
       "date": "2023-11-13",
       "versionStatus": "published",
-      "citedBy": 25,
+      "citedBy": 26,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s23229155"
     },
@@ -13266,7 +13248,7 @@
       "year": 2023,
       "date": "2023-08-30",
       "versionStatus": "published",
-      "citedBy": 17,
+      "citedBy": 18,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/e25091278"
     },
@@ -14369,7 +14351,7 @@
       "year": 2023,
       "date": "2023-03-15",
       "versionStatus": "published",
-      "citedBy": 103,
+      "citedBy": 104,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s23063157"
     },
@@ -14434,7 +14416,7 @@
       "year": 2023,
       "date": "2023-02-26",
       "versionStatus": "published",
-      "citedBy": 410,
+      "citedBy": 411,
       "oaStatus": "green",
       "url": "https://doi.org/10.1016/j.ress.2023.109186"
     },
@@ -14690,7 +14672,7 @@
       "year": 2023,
       "date": "2023-01-01",
       "versionStatus": "published",
-      "citedBy": 161,
+      "citedBy": 162,
       "oaStatus": "hybrid",
       "url": "https://doi.org/10.1109/ticps.2023.3298879"
     },
@@ -14711,7 +14693,7 @@
       "year": 2023,
       "date": "2023-01-01",
       "versionStatus": "published",
-      "citedBy": 114,
+      "citedBy": 115,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2023.3283466"
     },
@@ -14955,6 +14937,25 @@
       "url": "https://doi.org/10.51393/j.jamst.2023007"
     },
     {
+      "id": "W4379385693",
+      "doi": "10.14569/ijacsa.2023.0140557",
+      "title": "Unsupervised Bearing Fault Diagnosis via a Multi-Layer Subdomain Adaptation Network",
+      "authors": [
+        "Nguyễn Đức Thuận",
+        "Nguyen Thi Hue",
+        "Hoang Si Hong"
+      ],
+      "authorCount": 3,
+      "journal": "International Journal of Advanced Computer Science and Applications",
+      "journalIssn": "2156-5570",
+      "year": 2023,
+      "date": "2023-01-01",
+      "versionStatus": "published",
+      "citedBy": 7,
+      "oaStatus": "diamond",
+      "url": "https://doi.org/10.14569/ijacsa.2023.0140557"
+    },
+    {
       "id": "W4387645689",
       "doi": "10.1504/ijrs.2023.134275",
       "title": "A comparison study for bearing remaining useful life prediction by using standard stochastic approach and digital twin",
@@ -14974,25 +14975,6 @@
       "citedBy": 6,
       "oaStatus": "green",
       "url": "https://doi.org/10.1504/ijrs.2023.134275"
-    },
-    {
-      "id": "W4379385693",
-      "doi": "10.14569/ijacsa.2023.0140557",
-      "title": "Unsupervised Bearing Fault Diagnosis via a Multi-Layer Subdomain Adaptation Network",
-      "authors": [
-        "Nguyễn Đức Thuận",
-        "Nguyen Thi Hue",
-        "Hoang Si Hong"
-      ],
-      "authorCount": 3,
-      "journal": "International Journal of Advanced Computer Science and Applications",
-      "journalIssn": "2156-5570",
-      "year": 2023,
-      "date": "2023-01-01",
-      "versionStatus": "published",
-      "citedBy": 6,
-      "oaStatus": "diamond",
-      "url": "https://doi.org/10.14569/ijacsa.2023.0140557"
     },
     {
       "id": "W4388917998",
@@ -15450,7 +15432,7 @@
       "year": 2022,
       "date": "2022-11-19",
       "versionStatus": "published",
-      "citedBy": 43,
+      "citedBy": 44,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s22228958"
     },
@@ -15575,7 +15557,7 @@
       "year": 2022,
       "date": "2022-11-12",
       "versionStatus": "published",
-      "citedBy": 70,
+      "citedBy": 71,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s22228760"
     },
@@ -15976,7 +15958,7 @@
       "date": "2022-10-01",
       "versionStatus": "published",
       "citedBy": 5,
-      "oaStatus": "diamond",
+      "oaStatus": "gold",
       "url": "https://doi.org/10.16183/j.cnki.jsjtu.2021.161"
     },
     {
@@ -17662,7 +17644,7 @@
       "year": 2021,
       "date": "2021-12-02",
       "versionStatus": "published",
-      "citedBy": 22,
+      "citedBy": 23,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/app112311429"
     }
