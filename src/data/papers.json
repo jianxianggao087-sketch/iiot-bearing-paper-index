@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-02T08:03:20Z",
-  "windowStart": "2021-12-02",
-  "total": 869,
+  "generatedAt": "2026-12-03T07:14:52Z",
+  "windowStart": "2021-12-03",
+  "total": 867,
   "papers": [
     {
       "id": "W7221752236",
@@ -2354,7 +2354,7 @@
       "year": 2026,
       "date": "2026-07-08",
       "versionStatus": "published",
-      "citedBy": 42,
+      "citedBy": 43,
       "oaStatus": "hybrid",
       "url": "https://doi.org/10.1016/j.ymssp.2026.114640"
     },
@@ -4203,7 +4203,7 @@
       "year": 2026,
       "date": "2026-01-31",
       "versionStatus": "published",
-      "citedBy": 3,
+      "citedBy": 4,
       "oaStatus": "hybrid",
       "url": "https://doi.org/10.18280/jesa.590101"
     },
@@ -6139,7 +6139,7 @@
       "year": 2025,
       "date": "2025-10-02",
       "versionStatus": "published",
-      "citedBy": 30,
+      "citedBy": 31,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines13100902"
     },
@@ -6161,7 +6161,7 @@
       "year": 2025,
       "date": "2025-10-02",
       "versionStatus": "published",
-      "citedBy": 5,
+      "citedBy": 6,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1038/s41598-025-16895-5"
     },
@@ -6753,7 +6753,7 @@
       "year": 2025,
       "date": "2025-07-29",
       "versionStatus": "published",
-      "citedBy": 4,
+      "citedBy": 5,
       "oaStatus": "hybrid",
       "url": "https://doi.org/10.53941/ijamm.2025.100016"
     },
@@ -7702,7 +7702,7 @@
       "year": 2025,
       "date": "2025-04-25",
       "versionStatus": "published",
-      "citedBy": 111,
+      "citedBy": 112,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s25092712"
     },
@@ -7989,7 +7989,7 @@
       "year": 2025,
       "date": "2025-03-27",
       "versionStatus": "published",
-      "citedBy": 30,
+      "citedBy": 31,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s25072090"
     },
@@ -9397,7 +9397,7 @@
       "year": 2024,
       "date": "2024-12-30",
       "versionStatus": "published",
-      "citedBy": 5,
+      "citedBy": 6,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.20855/ijav.2024.29.42052"
     },
@@ -9804,7 +9804,7 @@
       "year": 2024,
       "date": "2024-11-22",
       "versionStatus": "published",
-      "citedBy": 10,
+      "citedBy": 11,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/wevj15120544"
     },
@@ -10678,7 +10678,7 @@
       "year": 2024,
       "date": "2024-07-08",
       "versionStatus": "published",
-      "citedBy": 22,
+      "citedBy": 23,
       "oaStatus": "hybrid",
       "url": "https://doi.org/10.1088/2631-8695/ad5d52"
     },
@@ -11895,7 +11895,7 @@
       "year": 2024,
       "date": "2024-01-16",
       "versionStatus": "published",
-      "citedBy": 99,
+      "citedBy": 100,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3934/mbe.2024105"
     },
@@ -12685,7 +12685,7 @@
       "year": 2023,
       "date": "2023-12-13",
       "versionStatus": "published",
-      "citedBy": 21,
+      "citedBy": 22,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.1088/1361-6501/ad11e9"
     },
@@ -13027,7 +13027,7 @@
       "year": 2023,
       "date": "2023-10-16",
       "versionStatus": "published",
-      "citedBy": 6,
+      "citedBy": 7,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/electronics12204282"
     },
@@ -14693,7 +14693,7 @@
       "year": 2023,
       "date": "2023-01-01",
       "versionStatus": "published",
-      "citedBy": 115,
+      "citedBy": 116,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2023.3283466"
     },
@@ -15432,7 +15432,7 @@
       "year": 2022,
       "date": "2022-11-19",
       "versionStatus": "published",
-      "citedBy": 44,
+      "citedBy": 45,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s22228958"
     },
@@ -15600,7 +15600,7 @@
       "year": 2022,
       "date": "2022-11-03",
       "versionStatus": "published",
-      "citedBy": 26,
+      "citedBy": 27,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/wevj13110208"
     },
@@ -15871,7 +15871,7 @@
       "year": 2022,
       "date": "2022-10-09",
       "versionStatus": "published",
-      "citedBy": 19,
+      "citedBy": 20,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s22197644"
     },
@@ -16430,7 +16430,7 @@
     {
       "id": "W4284889614",
       "doi": "10.1016/j.measurement.2022.111597",
-      "title": "A Wavelet Packet Transform Based Deep Feature Transfer Learning Method for Bearing Fault Diagnosis Under Different Working Conditions",
+      "title": "A wavelet packet transform-based deep feature transfer learning method for bearing fault diagnosis under different working conditions",
       "authors": [
         "Xiao Lin Yu",
         "Zhongting Liang",
@@ -16526,7 +16526,7 @@
       "year": 2022,
       "date": "2022-07-01",
       "versionStatus": "published",
-      "citedBy": 90,
+      "citedBy": 91,
       "oaStatus": "diamond",
       "url": "https://doi.org/10.55730/1300-0632.3909"
     },
@@ -17334,7 +17334,7 @@
       "year": 2022,
       "date": "2022-01-01",
       "versionStatus": "published",
-      "citedBy": 20,
+      "citedBy": 21,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2022.3151240"
     },
@@ -17610,43 +17610,6 @@
       "citedBy": 57,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/app112411663"
-    },
-    {
-      "id": "W3216353485",
-      "doi": "10.1007/s00170-021-08392-6",
-      "title": "Probabilistic bearing fault diagnosis using Gaussian process with tailored feature extraction",
-      "authors": [
-        "Mingxuan Liang",
-        "Kai Zhou"
-      ],
-      "authorCount": 2,
-      "journal": "The International Journal of Advanced Manufacturing Technology",
-      "journalIssn": "0268-3768",
-      "year": 2021,
-      "date": "2021-12-02",
-      "versionStatus": "published",
-      "citedBy": 32,
-      "oaStatus": "green",
-      "url": "https://doi.org/10.1007/s00170-021-08392-6"
-    },
-    {
-      "id": "W3217258565",
-      "doi": "10.3390/app112311429",
-      "title": "Classifying Multivariate Signals in Rolling Bearing Fault Detection Using Adaptive Wide-Kernel CNNs",
-      "authors": [
-        "Jurgen van den Hoogen",
-        "Stefan Bloemheuvel",
-        "Martin Atzmueller"
-      ],
-      "authorCount": 3,
-      "journal": "Applied Sciences",
-      "journalIssn": "2076-3417",
-      "year": 2021,
-      "date": "2021-12-02",
-      "versionStatus": "published",
-      "citedBy": 23,
-      "oaStatus": "gold",
-      "url": "https://doi.org/10.3390/app112311429"
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-02T08:03:20Z",
-  "total": 869,
-  "windowStart": "2021-12-02",
-  "windowEnd": "2026-12-02",
-  "lastSuccessfulRunAt": "2026-12-02T08:03:20Z",
+  "generatedAt": "2026-12-03T07:14:52Z",
+  "total": 867,
+  "windowStart": "2021-12-03",
+  "windowEnd": "2026-12-03",
+  "lastSuccessfulRunAt": "2026-12-03T07:14:52Z",
   "years": [
     {
       "year": 2027,
@@ -31,7 +31,7 @@
     },
     {
       "year": 2021,
-      "count": 7
+      "count": 5
     }
   ],
   "journals": [
@@ -41,7 +41,7 @@
     },
     {
       "name": "Applied Sciences",
-      "count": 55
+      "count": 54
     },
     {
       "name": "Machines",
@@ -385,10 +385,6 @@
     },
     {
       "name": "Structural Control and Health Monitoring",
-      "count": 2
-    },
-    {
-      "name": "The International Journal of Advanced Manufacturing Technology",
       "count": 2
     },
     {
