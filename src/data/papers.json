@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-03T12:38:57Z",
-  "windowStart": "2021-12-03",
-  "total": 867,
+  "generatedAt": "2026-12-04T14:49:09Z",
+  "windowStart": "2021-12-04",
+  "total": 869,
   "papers": [
     {
       "id": "W7221752236",
@@ -24,6 +24,26 @@
       "citedBy": 0,
       "oaStatus": "diamond",
       "url": "https://doi.org/10.32604/cmc.2026.089325"
+    },
+    {
+      "id": "W7242296998",
+      "doi": "10.1088/2631-8695/aec9c3",
+      "title": "DBK-Mamba : A physical information enhanced Dual-Branch KAN-Mamba network for rolling bearing fault diagnosis",
+      "authors": [
+        "Tian Gen",
+        "Haibing Yuan",
+        "Jiarui Zhou",
+        "Guo Bingqing"
+      ],
+      "authorCount": 4,
+      "journal": "Engineering Research Express",
+      "journalIssn": "2631-8695",
+      "year": 2026,
+      "date": "2026-12-02",
+      "versionStatus": "published",
+      "citedBy": 0,
+      "oaStatus": "bronze",
+      "url": "https://doi.org/10.1088/2631-8695/aec9c3"
     },
     {
       "id": "W7225662471",
@@ -2354,7 +2374,7 @@
       "year": 2026,
       "date": "2026-07-08",
       "versionStatus": "published",
-      "citedBy": 45,
+      "citedBy": 46,
       "oaStatus": "hybrid",
       "url": "https://doi.org/10.1016/j.ymssp.2026.114640"
     },
@@ -4243,7 +4263,7 @@
       "year": 2026,
       "date": "2026-01-23",
       "versionStatus": "published",
-      "citedBy": 6,
+      "citedBy": 7,
       "oaStatus": "hybrid",
       "url": "https://doi.org/10.1007/s00170-025-17349-y"
     },
@@ -5827,7 +5847,7 @@
       "year": 2025,
       "date": "2025-10-23",
       "versionStatus": "published",
-      "citedBy": 12,
+      "citedBy": 13,
       "oaStatus": "diamond",
       "url": "https://doi.org/10.36001/ijphm.2025.v16i2.4372"
     },
@@ -5949,7 +5969,7 @@
       "year": 2025,
       "date": "2025-10-19",
       "versionStatus": "published",
-      "citedBy": 1,
+      "citedBy": 2,
       "oaStatus": "gold",
       "url": "https://doi.org/10.17531/ein/211797"
     },
@@ -6161,7 +6181,7 @@
       "year": 2025,
       "date": "2025-10-02",
       "versionStatus": "published",
-      "citedBy": 6,
+      "citedBy": 7,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1038/s41598-025-16895-5"
     },
@@ -6222,6 +6242,26 @@
       "citedBy": 1,
       "oaStatus": "gold",
       "url": "https://doi.org/10.17531/ein/211279"
+    },
+    {
+      "id": "W4414582070",
+      "doi": "10.20855/ijav.2025.30.32128",
+      "title": "A Robust Rolling Bearing Fault Diagnosis Approach Using Hybrid Red Deer Optimization-Based 1D-CNN",
+      "authors": [
+        "Thomas Joseph",
+        "U. Sudeep",
+        "Keerthi Krishnan K",
+        "Sidra Khanam"
+      ],
+      "authorCount": 4,
+      "journal": "The International Journal of Acoustics and Vibration",
+      "journalIssn": "1027-5851",
+      "year": 2025,
+      "date": "2025-09-26",
+      "versionStatus": "published",
+      "citedBy": 0,
+      "oaStatus": "bronze",
+      "url": "https://doi.org/10.20855/ijav.2025.30.32128"
     },
     {
       "id": "W4414529386",
@@ -6509,7 +6549,7 @@
       "year": 2025,
       "date": "2025-08-24",
       "versionStatus": "published",
-      "citedBy": 14,
+      "citedBy": 15,
       "oaStatus": "gold",
       "url": "https://doi.org/10.21595/jve.2025.24934"
     },
@@ -6656,7 +6696,7 @@
       "year": 2025,
       "date": "2025-08-06",
       "versionStatus": "published",
-      "citedBy": 3,
+      "citedBy": 4,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/fractalfract9080515"
     },
@@ -7288,7 +7328,7 @@
       "year": 2025,
       "date": "2025-06-01",
       "versionStatus": "published",
-      "citedBy": 2,
+      "citedBy": 3,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1063/5.0279740"
     },
@@ -7328,7 +7368,7 @@
       "year": 2025,
       "date": "2025-05-30",
       "versionStatus": "published",
-      "citedBy": 16,
+      "citedBy": 17,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1038/s41598-025-04543-x"
     },
@@ -7638,7 +7678,7 @@
       "year": 2025,
       "date": "2025-05-02",
       "versionStatus": "published",
-      "citedBy": 14,
+      "citedBy": 15,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3389/fphy.2025.1546620"
     },
@@ -7702,7 +7742,7 @@
       "year": 2025,
       "date": "2025-04-25",
       "versionStatus": "published",
-      "citedBy": 112,
+      "citedBy": 113,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s25092712"
     },
@@ -7826,7 +7866,7 @@
       "year": 2025,
       "date": "2025-04-15",
       "versionStatus": "published",
-      "citedBy": 49,
+      "citedBy": 50,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1038/s41598-025-96137-w"
     },
@@ -7910,7 +7950,7 @@
       "year": 2025,
       "date": "2025-04-10",
       "versionStatus": "published",
-      "citedBy": 83,
+      "citedBy": 86,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1038/s41598-025-95895-x"
     },
@@ -8007,7 +8047,7 @@
       "year": 2025,
       "date": "2025-03-27",
       "versionStatus": "published",
-      "citedBy": 1,
+      "citedBy": 2,
       "oaStatus": "diamond",
       "url": "https://doi.org/10.54097/3xpe9h24"
     },
@@ -8922,7 +8962,7 @@
       "year": 2025,
       "date": "2025-01-01",
       "versionStatus": "published",
-      "citedBy": 15,
+      "citedBy": 16,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1155/stc/6498371"
     },
@@ -8941,7 +8981,7 @@
       "year": 2025,
       "date": "2025-01-01",
       "versionStatus": "published",
-      "citedBy": 15,
+      "citedBy": 16,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2025.3577672"
     },
@@ -9046,7 +9086,7 @@
       "year": 2025,
       "date": "2025-01-01",
       "versionStatus": "published",
-      "citedBy": 9,
+      "citedBy": 10,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2025.3584099"
     },
@@ -9397,7 +9437,7 @@
       "year": 2024,
       "date": "2024-12-30",
       "versionStatus": "published",
-      "citedBy": 6,
+      "citedBy": 7,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.20855/ijav.2024.29.42052"
     },
@@ -9415,7 +9455,7 @@
       "year": 2024,
       "date": "2024-12-30",
       "versionStatus": "published",
-      "citedBy": 2,
+      "citedBy": 3,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.20855/ijav.2024.29.42072"
     },
@@ -9473,7 +9513,7 @@
       "year": 2024,
       "date": "2024-12-26",
       "versionStatus": "published",
-      "citedBy": 15,
+      "citedBy": 16,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/math13010045"
     },
@@ -9554,7 +9594,7 @@
       "year": 2024,
       "date": "2024-12-17",
       "versionStatus": "published",
-      "citedBy": 69,
+      "citedBy": 70,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines12120927"
     },
@@ -9762,7 +9802,7 @@
       "year": 2024,
       "date": "2024-11-25",
       "versionStatus": "published",
-      "citedBy": 3,
+      "citedBy": 4,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines12120843"
     },
@@ -10096,7 +10136,7 @@
       "year": 2024,
       "date": "2024-09-30",
       "versionStatus": "published",
-      "citedBy": 6,
+      "citedBy": 7,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.20855/ijav.2024.29.32064"
     },
@@ -10222,7 +10262,7 @@
       "year": 2024,
       "date": "2024-09-11",
       "versionStatus": "published",
-      "citedBy": 17,
+      "citedBy": 18,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/pr12091951"
     },
@@ -10374,7 +10414,7 @@
       "year": 2024,
       "date": "2024-08-24",
       "versionStatus": "published",
-      "citedBy": 91,
+      "citedBy": 92,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.1007/s11071-024-10157-1"
     },
@@ -11173,7 +11213,7 @@
       "year": 2024,
       "date": "2024-04-18",
       "versionStatus": "published",
-      "citedBy": 13,
+      "citedBy": 14,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.1088/1361-6501/ad3d75"
     },
@@ -11318,7 +11358,7 @@
       "year": 2024,
       "date": "2024-03-25",
       "versionStatus": "published",
-      "citedBy": 11,
+      "citedBy": 12,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/act13040121"
     },
@@ -11362,7 +11402,7 @@
       "year": 2024,
       "date": "2024-03-23",
       "versionStatus": "published",
-      "citedBy": 30,
+      "citedBy": 31,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/app14072706"
     },
@@ -11422,7 +11462,7 @@
       "year": 2024,
       "date": "2024-03-13",
       "versionStatus": "published",
-      "citedBy": 77,
+      "citedBy": 78,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s24061831"
     },
@@ -11895,7 +11935,7 @@
       "year": 2024,
       "date": "2024-01-16",
       "versionStatus": "published",
-      "citedBy": 100,
+      "citedBy": 101,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3934/mbe.2024105"
     },
@@ -12070,7 +12110,7 @@
       "year": 2024,
       "date": "2024-01-01",
       "versionStatus": "published",
-      "citedBy": 32,
+      "citedBy": 33,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2024.3390234"
     },
@@ -12153,7 +12193,7 @@
       "year": 2024,
       "date": "2024-01-01",
       "versionStatus": "published",
-      "citedBy": 20,
+      "citedBy": 21,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2024.3381618"
     },
@@ -12886,7 +12926,7 @@
       "year": 2023,
       "date": "2023-11-17",
       "versionStatus": "published",
-      "citedBy": 38,
+      "citedBy": 39,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines11111029"
     },
@@ -13762,7 +13802,7 @@
       "year": 2023,
       "date": "2023-06-24",
       "versionStatus": "published",
-      "citedBy": 37,
+      "citedBy": 39,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines11070678"
     },
@@ -14522,7 +14562,7 @@
       "year": 2023,
       "date": "2023-02-07",
       "versionStatus": "accepted",
-      "citedBy": 116,
+      "citedBy": 117,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.1016/j.ymssp.2023.110171"
     },
@@ -14648,7 +14688,7 @@
       "year": 2023,
       "date": "2023-01-01",
       "versionStatus": "published",
-      "citedBy": 497,
+      "citedBy": 499,
       "oaStatus": "hybrid",
       "url": "https://doi.org/10.1016/j.aei.2023.101877"
     },
@@ -16832,7 +16872,7 @@
       "year": 2022,
       "date": "2022-05-06",
       "versionStatus": "published",
-      "citedBy": 20,
+      "citedBy": 21,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines10050338"
     },
@@ -17567,7 +17607,7 @@
       "year": 2021,
       "date": "2021-12-18",
       "versionStatus": "published",
-      "citedBy": 71,
+      "citedBy": 72,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s21248453"
     },
