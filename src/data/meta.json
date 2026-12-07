@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-06T18:44:44Z",
-  "total": 872,
-  "windowStart": "2021-12-06",
-  "windowEnd": "2026-12-06",
-  "lastSuccessfulRunAt": "2026-12-06T18:44:43Z",
+  "generatedAt": "2026-12-07T23:50:45Z",
+  "total": 873,
+  "windowStart": "2021-12-07",
+  "windowEnd": "2026-12-07",
+  "lastSuccessfulRunAt": "2026-12-07T23:50:45Z",
   "years": [
     {
       "year": 2027,
@@ -11,7 +11,7 @@
     },
     {
       "year": 2026,
-      "count": 257
+      "count": 258
     },
     {
       "year": 2025,
@@ -57,7 +57,7 @@
     },
     {
       "name": "Scientific Reports",
-      "count": 45
+      "count": 46
     },
     {
       "name": "Electronics",
