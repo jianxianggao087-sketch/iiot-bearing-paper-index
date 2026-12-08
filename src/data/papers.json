@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T23:50:45Z",
-  "windowStart": "2021-12-07",
+  "generatedAt": "2026-12-08T18:21:18Z",
+  "windowStart": "2021-12-08",
   "total": 873,
   "papers": [
     {
@@ -2490,7 +2490,7 @@
       "year": 2026,
       "date": "2026-07-06",
       "versionStatus": "published",
-      "citedBy": 7,
+      "citedBy": 8,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/app16136762"
     },
@@ -4383,7 +4383,7 @@
       "year": 2026,
       "date": "2026-01-21",
       "versionStatus": "published",
-      "citedBy": 6,
+      "citedBy": 7,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1016/j.cjme.2025.100204"
     },
@@ -5274,7 +5274,7 @@
       "year": 2025,
       "date": "2025-12-29",
       "versionStatus": "published",
-      "citedBy": 11,
+      "citedBy": 12,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1038/s41598-025-28332-8"
     },
@@ -6957,7 +6957,7 @@
       "year": 2025,
       "date": "2025-07-11",
       "versionStatus": "published",
-      "citedBy": 42,
+      "citedBy": 43,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s25144348"
     },
@@ -7554,7 +7554,7 @@
       "year": 2025,
       "date": "2025-05-22",
       "versionStatus": "published",
-      "citedBy": 38,
+      "citedBy": 39,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.1088/1361-6501/add7fb"
     },
@@ -8321,7 +8321,7 @@
       "year": 2025,
       "date": "2025-03-01",
       "versionStatus": "published",
-      "citedBy": 25,
+      "citedBy": 26,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1093/jcde/qwaf021"
     },
@@ -8426,7 +8426,7 @@
       "year": 2025,
       "date": "2025-02-19",
       "versionStatus": "published",
-      "citedBy": 64,
+      "citedBy": 65,
       "oaStatus": "green",
       "url": "https://doi.org/10.1016/j.ymssp.2024.112266"
     },
@@ -10338,7 +10338,7 @@
       "year": 2024,
       "date": "2024-09-11",
       "versionStatus": "published",
-      "citedBy": 18,
+      "citedBy": 19,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/pr12091951"
     },
@@ -10739,7 +10739,7 @@
       "year": 2024,
       "date": "2024-07-24",
       "versionStatus": "published",
-      "citedBy": 35,
+      "citedBy": 36,
       "oaStatus": "hybrid",
       "url": "https://doi.org/10.1088/1361-6501/ad5f4c"
     },
@@ -10898,7 +10898,7 @@
       "year": 2024,
       "date": "2024-06-27",
       "versionStatus": "published",
-      "citedBy": 11,
+      "citedBy": 12,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s24134186"
     },
@@ -11620,7 +11620,7 @@
       "year": 2024,
       "date": "2024-03-08",
       "versionStatus": "published",
-      "citedBy": 43,
+      "citedBy": 44,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s24061758"
     },
@@ -12036,7 +12036,7 @@
       "year": 2024,
       "date": "2024-01-05",
       "versionStatus": "published",
-      "citedBy": 39,
+      "citedBy": 40,
       "oaStatus": "green",
       "url": "https://doi.org/10.1016/j.ymssp.2023.111077"
     },
@@ -12269,7 +12269,7 @@
       "year": 2024,
       "date": "2024-01-01",
       "versionStatus": "published",
-      "citedBy": 21,
+      "citedBy": 22,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2024.3381618"
     },
@@ -13749,7 +13749,7 @@
       "year": 2023,
       "date": "2023-07-06",
       "versionStatus": "published",
-      "citedBy": 384,
+      "citedBy": 385,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.1016/j.ymssp.2023.110544"
     },
@@ -14162,7 +14162,7 @@
       "year": 2023,
       "date": "2023-05-17",
       "versionStatus": "published",
-      "citedBy": 49,
+      "citedBy": 50,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/pr11051527"
     },
@@ -14763,7 +14763,7 @@
       "year": 2023,
       "date": "2023-01-01",
       "versionStatus": "published",
-      "citedBy": 504,
+      "citedBy": 505,
       "oaStatus": "hybrid",
       "url": "https://doi.org/10.1016/j.aei.2023.101877"
     },
@@ -15262,7 +15262,7 @@
       "year": 2022,
       "date": "2022-12-27",
       "versionStatus": "accepted",
-      "citedBy": 130,
+      "citedBy": 131,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.1016/j.measurement.2022.112408"
     },
@@ -15283,7 +15283,7 @@
       "year": 2022,
       "date": "2022-12-27",
       "versionStatus": "published",
-      "citedBy": 94,
+      "citedBy": 95,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/en16010296"
     },
@@ -15756,7 +15756,7 @@
       "year": 2022,
       "date": "2022-11-01",
       "versionStatus": "published",
-      "citedBy": 21,
+      "citedBy": 22,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1177/16878132221135745"
     },
@@ -16641,7 +16641,7 @@
       "year": 2022,
       "date": "2022-07-01",
       "versionStatus": "published",
-      "citedBy": 91,
+      "citedBy": 92,
       "oaStatus": "diamond",
       "url": "https://doi.org/10.55730/1300-0632.3909"
     },
@@ -17011,7 +17011,7 @@
       "year": 2022,
       "date": "2022-04-26",
       "versionStatus": "published",
-      "citedBy": 54,
+      "citedBy": 55,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s22093314"
     },
@@ -17663,7 +17663,7 @@
       "year": 2021,
       "date": "2021-12-22",
       "versionStatus": "published",
-      "citedBy": 46,
+      "citedBy": 47,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s22010056"
     },
@@ -17722,7 +17722,7 @@
       "year": 2021,
       "date": "2021-12-08",
       "versionStatus": "published",
-      "citedBy": 57,
+      "citedBy": 58,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/app112411663"
     }
