@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T21:57:21Z",
-  "windowStart": "2021-12-08",
-  "total": 873,
+  "generatedAt": "2026-12-09T20:54:53Z",
+  "windowStart": "2021-12-09",
+  "total": 872,
   "papers": [
     {
       "id": "W7221752236",
@@ -1804,7 +1804,7 @@
       "year": 2026,
       "date": "2026-08-19",
       "versionStatus": "published",
-      "citedBy": 2,
+      "citedBy": 3,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/en19163884"
     },
@@ -2431,7 +2431,7 @@
       "year": 2026,
       "date": "2026-07-08",
       "versionStatus": "published",
-      "citedBy": 49,
+      "citedBy": 50,
       "oaStatus": "hybrid",
       "url": "https://doi.org/10.1016/j.ymssp.2026.114640"
     },
@@ -4571,6 +4571,24 @@
       "url": "https://doi.org/10.3901/jme.260097"
     },
     {
+      "id": "W7168372907",
+      "doi": "10.32604/cmes.2026.084403",
+      "title": "Few-Shot Bearing Fault Diagnosis under Joint Fault-Severity and Load Shift: A Leak-Free Cross-Domain Benchmark",
+      "authors": [
+        "Safa Alsafari",
+        "Ayman Yafoz"
+      ],
+      "authorCount": 2,
+      "journal": "Computer Modeling in Engineering & Sciences",
+      "journalIssn": "1526-1492",
+      "year": 2026,
+      "date": "2026-01-01",
+      "versionStatus": "published",
+      "citedBy": 3,
+      "oaStatus": "diamond",
+      "url": "https://doi.org/10.32604/cmes.2026.084403"
+    },
+    {
       "id": "W7124929773",
       "doi": "10.1109/access.2026.3656197",
       "title": "Swin Transformer for Bearing Fault Diagnosis",
@@ -4590,22 +4608,22 @@
       "url": "https://doi.org/10.1109/access.2026.3656197"
     },
     {
-      "id": "W7168372907",
-      "doi": "10.32604/cmes.2026.084403",
-      "title": "Few-Shot Bearing Fault Diagnosis under Joint Fault-Severity and Load Shift: A Leak-Free Cross-Domain Benchmark",
+      "id": "W7165627663",
+      "doi": "10.1109/access.2026.3706391",
+      "title": "A Physics-Informed Single-Source Domain Generalization Framework for Bearing Fault Diagnosis Under Unseen Operating Conditions",
       "authors": [
-        "Safa Alsafari",
-        "Ayman Yafoz"
+        "S K Kim",
+        "Taehyoun Kim"
       ],
       "authorCount": 2,
-      "journal": "Computer Modeling in Engineering & Sciences",
-      "journalIssn": "1526-1492",
+      "journal": "IEEE Access",
+      "journalIssn": "2169-3536",
       "year": 2026,
       "date": "2026-01-01",
       "versionStatus": "published",
       "citedBy": 2,
-      "oaStatus": "diamond",
-      "url": "https://doi.org/10.32604/cmes.2026.084403"
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.1109/access.2026.3706391"
     },
     {
       "id": "W7161707168",
@@ -4643,24 +4661,6 @@
       "citedBy": 1,
       "oaStatus": "diamond",
       "url": "https://doi.org/10.32604/cmc.2026.085769"
-    },
-    {
-      "id": "W7165627663",
-      "doi": "10.1109/access.2026.3706391",
-      "title": "A Physics-Informed Single-Source Domain Generalization Framework for Bearing Fault Diagnosis Under Unseen Operating Conditions",
-      "authors": [
-        "S K Kim",
-        "Taehyoun Kim"
-      ],
-      "authorCount": 2,
-      "journal": "IEEE Access",
-      "journalIssn": "2169-3536",
-      "year": 2026,
-      "date": "2026-01-01",
-      "versionStatus": "published",
-      "citedBy": 1,
-      "oaStatus": "gold",
-      "url": "https://doi.org/10.1109/access.2026.3706391"
     },
     {
       "id": "W7125004090",
@@ -5375,7 +5375,7 @@
       "year": 2025,
       "date": "2025-12-11",
       "versionStatus": "published",
-      "citedBy": 17,
+      "citedBy": 18,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/electronics14244875"
     },
@@ -7778,7 +7778,7 @@
       "year": 2025,
       "date": "2025-04-27",
       "versionStatus": "published",
-      "citedBy": 22,
+      "citedBy": 23,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/app15094828"
     },
@@ -8182,7 +8182,7 @@
       "year": 2025,
       "date": "2025-03-24",
       "versionStatus": "published",
-      "citedBy": 19,
+      "citedBy": 20,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s25072023"
     },
@@ -8321,7 +8321,7 @@
       "year": 2025,
       "date": "2025-03-01",
       "versionStatus": "published",
-      "citedBy": 26,
+      "citedBy": 27,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1093/jcde/qwaf021"
     },
@@ -8445,7 +8445,7 @@
       "year": 2025,
       "date": "2025-02-19",
       "versionStatus": "published",
-      "citedBy": 37,
+      "citedBy": 38,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/app15042240"
     },
@@ -9550,7 +9550,7 @@
       "year": 2024,
       "date": "2024-12-28",
       "versionStatus": "published",
-      "citedBy": 29,
+      "citedBy": 30,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1038/s41598-024-81489-6"
     },
@@ -10431,7 +10431,7 @@
       "year": 2024,
       "date": "2024-08-30",
       "versionStatus": "accepted",
-      "citedBy": 113,
+      "citedBy": 114,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.1016/j.sigpro.2024.109683"
     },
@@ -10490,7 +10490,7 @@
       "year": 2024,
       "date": "2024-08-24",
       "versionStatus": "published",
-      "citedBy": 94,
+      "citedBy": 95,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.1007/s11071-024-10157-1"
     },
@@ -10998,7 +10998,7 @@
       "year": 2024,
       "date": "2024-06-19",
       "versionStatus": "published",
-      "citedBy": 61,
+      "citedBy": 62,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s24123967"
     },
@@ -11098,7 +11098,7 @@
       "year": 2024,
       "date": "2024-05-27",
       "versionStatus": "published",
-      "citedBy": 39,
+      "citedBy": 40,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines12060373"
     },
@@ -11538,7 +11538,7 @@
       "year": 2024,
       "date": "2024-03-13",
       "versionStatus": "published",
-      "citedBy": 81,
+      "citedBy": 82,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s24061831"
     },
@@ -11758,7 +11758,7 @@
       "year": 2024,
       "date": "2024-03-01",
       "versionStatus": "published",
-      "citedBy": 20,
+      "citedBy": 21,
       "oaStatus": "diamond",
       "url": "https://doi.org/10.11591/ijpeds.v15.i1.pp591-602"
     },
@@ -12115,7 +12115,7 @@
       "year": 2024,
       "date": "2024-01-01",
       "versionStatus": "published",
-      "citedBy": 41,
+      "citedBy": 42,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2024.3357113"
     },
@@ -12274,27 +12274,6 @@
       "url": "https://doi.org/10.1109/access.2024.3381618"
     },
     {
-      "id": "W4392824364",
-      "doi": "10.1109/access.2024.3375400",
-      "title": "Rolling Bearing Fault Diagnosis Using Deep Transfer Learning Based on Joint Generalized Sliced Wasserstein Distance",
-      "authors": [
-        "Na Lei",
-        "Jipeng Cui",
-        "Jicheng Han",
-        "Chen Xian",
-        "Youfu Tang"
-      ],
-      "authorCount": 5,
-      "journal": "IEEE Access",
-      "journalIssn": "2169-3536",
-      "year": 2024,
-      "date": "2024-01-01",
-      "versionStatus": "published",
-      "citedBy": 16,
-      "oaStatus": "gold",
-      "url": "https://doi.org/10.1109/access.2024.3375400"
-    },
-    {
       "id": "W4389903308",
       "doi": "10.32604/cmes.2023.031360",
       "title": "Bearing Fault Diagnosis Based on Deep Discriminative Adversarial Domain Adaptation Neural Networks",
@@ -12314,9 +12293,30 @@
       "year": 2024,
       "date": "2024-01-01",
       "versionStatus": "published",
-      "citedBy": 15,
+      "citedBy": 16,
       "oaStatus": "diamond",
       "url": "https://doi.org/10.32604/cmes.2023.031360"
+    },
+    {
+      "id": "W4392824364",
+      "doi": "10.1109/access.2024.3375400",
+      "title": "Rolling Bearing Fault Diagnosis Using Deep Transfer Learning Based on Joint Generalized Sliced Wasserstein Distance",
+      "authors": [
+        "Na Lei",
+        "Jipeng Cui",
+        "Jicheng Han",
+        "Chen Xian",
+        "Youfu Tang"
+      ],
+      "authorCount": 5,
+      "journal": "IEEE Access",
+      "journalIssn": "2169-3536",
+      "year": 2024,
+      "date": "2024-01-01",
+      "versionStatus": "published",
+      "citedBy": 16,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.1109/access.2024.3375400"
     },
     {
       "id": "W4401507715",
@@ -13840,7 +13840,7 @@
       "year": 2023,
       "date": "2023-06-26",
       "versionStatus": "published",
-      "citedBy": 41,
+      "citedBy": 42,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/electronics12132826"
     },
@@ -14084,7 +14084,7 @@
       "year": 2023,
       "date": "2023-05-30",
       "versionStatus": "published",
-      "citedBy": 24,
+      "citedBy": 25,
       "oaStatus": "diamond",
       "url": "https://doi.org/10.5545/sv-jme.2022.459"
     },
@@ -14531,7 +14531,7 @@
       "year": 2023,
       "date": "2023-02-26",
       "versionStatus": "published",
-      "citedBy": 413,
+      "citedBy": 415,
       "oaStatus": "green",
       "url": "https://doi.org/10.1016/j.ress.2023.109186"
     },
@@ -14743,7 +14743,7 @@
       "year": 2023,
       "date": "2023-01-10",
       "versionStatus": "published",
-      "citedBy": 40,
+      "citedBy": 41,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/app13020933"
     },
@@ -16806,7 +16806,7 @@
       "year": 2022,
       "date": "2022-05-23",
       "versionStatus": "published",
-      "citedBy": 108,
+      "citedBy": 109,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s22103936"
     },
@@ -17011,7 +17011,7 @@
       "year": 2022,
       "date": "2022-04-26",
       "versionStatus": "published",
-      "citedBy": 55,
+      "citedBy": 56,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s22093314"
     },
@@ -17706,25 +17706,6 @@
       "citedBy": 43,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines9120345"
-    },
-    {
-      "id": "W4200039664",
-      "doi": "10.3390/app112411663",
-      "title": "Deep Transfer Learning for Machine Diagnosis: From Sound and Music Recognition to Bearing Fault Detection",
-      "authors": [
-        "Eugenio G. M. Brusa",
-        "Cristiana Delprete",
-        "Luigi Gianpio Di Maggio"
-      ],
-      "authorCount": 3,
-      "journal": "Applied Sciences",
-      "journalIssn": "2076-3417",
-      "year": 2021,
-      "date": "2021-12-08",
-      "versionStatus": "published",
-      "citedBy": 58,
-      "oaStatus": "gold",
-      "url": "https://doi.org/10.3390/app112411663"
     }
   ]
 }
