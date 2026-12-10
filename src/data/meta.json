@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-09T20:54:53Z",
-  "total": 872,
-  "windowStart": "2021-12-09",
-  "windowEnd": "2026-12-09",
-  "lastSuccessfulRunAt": "2026-12-09T20:54:53Z",
+  "generatedAt": "2026-12-10T00:55:43Z",
+  "total": 871,
+  "windowStart": "2021-12-10",
+  "windowEnd": "2026-12-10",
+  "lastSuccessfulRunAt": "2026-12-10T00:55:43Z",
   "years": [
     {
       "year": 2027,
@@ -31,7 +31,7 @@
     },
     {
       "year": 2021,
-      "count": 4
+      "count": 3
     }
   ],
   "journals": [
@@ -45,7 +45,7 @@
     },
     {
       "name": "Machines",
-      "count": 53
+      "count": 52
     },
     {
       "name": "IEEE Access",

@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-09T20:54:53Z",
-  "windowStart": "2021-12-09",
-  "total": 872,
+  "generatedAt": "2026-12-10T00:55:43Z",
+  "windowStart": "2021-12-10",
+  "total": 871,
   "papers": [
     {
       "id": "W7221752236",
@@ -17685,27 +17685,6 @@
       "citedBy": 72,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s21248453"
-    },
-    {
-      "id": "W4200410161",
-      "doi": "10.3390/machines9120345",
-      "title": "A Bearing Fault Diagnosis Method Using Multi-Branch Deep Neural Network",
-      "authors": [
-        "Van‐Cuong Nguyen",
-        "Duy-Tang Hoang",
-        "Xuan-Toa Tran",
-        "Mien Van",
-        "Hee‐Jun Kang"
-      ],
-      "authorCount": 5,
-      "journal": "Machines",
-      "journalIssn": "2075-1702",
-      "year": 2021,
-      "date": "2021-12-09",
-      "versionStatus": "published",
-      "citedBy": 43,
-      "oaStatus": "gold",
-      "url": "https://doi.org/10.3390/machines9120345"
     }
   ]
 }
