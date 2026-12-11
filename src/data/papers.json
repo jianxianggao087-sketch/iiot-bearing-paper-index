@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-11T03:33:31Z",
+  "generatedAt": "2026-12-11T23:26:44Z",
   "windowStart": "2021-12-11",
-  "total": 872,
+  "total": 874,
   "papers": [
     {
       "id": "W7221752236",
@@ -224,9 +224,9 @@
       "doi": "10.1088/2631-8695/aec367",
       "title": "PAG-MHA-MobileNet: a lightweight method for bearing fault diagnosis under small samples",
       "authors": [
-        "qiyan zhang",
+        "Qiyan Zhang",
         "Weiyan Tong",
-        "qiang liu",
+        "Qiang Liu",
         "Shien Dong",
         "Hongwei Bai"
       ],
@@ -304,8 +304,8 @@
       "doi": "10.36001/ijphm.2026.v17i2.5068",
       "title": "Rolling Bearing Fault Diagnosis using Time-frequency Image-based Deep Learning Networks",
       "authors": [
-        "Rodrigo  Corrêa Fardin",
-        "Marcus  Lourical Neves Filho",
+        "Rodrigo Corrêa Fardin",
+        "Marcus Lourical Neves Filho",
         "Thomas Walter Rauber",
         "Berilhes Borges Garcia",
         "Flávio Miguel Varejão"
@@ -997,7 +997,7 @@
       "title": "DIGITAL TWIN CONCEPT FOR MONITORING AND DIAGNOSTICS OF CRANK MECHANISM BEARINGS IN MARINE LOW-SPEED DIESEL ENGINES",
       "authors": [
         "V.S. Savchuk",
-        "Y.  Bilousov",
+        "Y. Bilousov",
         "Daria Kurnosenko"
       ],
       "authorCount": 3,
@@ -1590,6 +1590,24 @@
       "url": "https://doi.org/10.3390/machines14091010"
     },
     {
+      "id": "W7212933127",
+      "doi": "10.1063/5.0338492",
+      "title": "A noise-aware three-view time-frequency representation and deep–shallow feature fusion framework for bearing fault diagnosis",
+      "authors": [
+        "Yanfang Li",
+        "Jincui Tan"
+      ],
+      "authorCount": 2,
+      "journal": "AIP Advances",
+      "journalIssn": "2158-3226",
+      "year": 2026,
+      "date": "2026-09-01",
+      "versionStatus": "published",
+      "citedBy": 1,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.1063/5.0338492"
+    },
+    {
       "id": "W7203834428",
       "doi": "10.1088/1361-665x/ae9c7b",
       "title": "A smart structural health diagnosis system for few-shot bearing fault detection using Mamba and edge-attention GNN",
@@ -1610,24 +1628,6 @@
       "citedBy": 0,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.1088/1361-665x/ae9c7b"
-    },
-    {
-      "id": "W7212933127",
-      "doi": "10.1063/5.0338492",
-      "title": "A noise-aware three-view time-frequency representation and deep–shallow feature fusion framework for bearing fault diagnosis",
-      "authors": [
-        "Yanfang Li",
-        "Jincui Tan"
-      ],
-      "authorCount": 2,
-      "journal": "AIP Advances",
-      "journalIssn": "2158-3226",
-      "year": 2026,
-      "date": "2026-09-01",
-      "versionStatus": "published",
-      "citedBy": 0,
-      "oaStatus": "gold",
-      "url": "https://doi.org/10.1063/5.0338492"
     },
     {
       "id": "W7213349569",
@@ -2449,7 +2449,7 @@
       "year": 2026,
       "date": "2026-07-08",
       "versionStatus": "published",
-      "citedBy": 52,
+      "citedBy": 55,
       "oaStatus": "hybrid",
       "url": "https://doi.org/10.1016/j.ymssp.2026.114640"
     },
@@ -2839,7 +2839,7 @@
       "doi": "10.3969/j.issn.1673-3819.2026.03.012",
       "title": "Intelligent state identification of inter axle bearings in ship power systems based on multi-dimensional fusion of data and reality",
       "authors": [
-        "WANG  Changdong, YANG  Jingli, GAO  Tianyu",
+        "WANG Changdong, YANG Jingli, GAO Tianyu",
         "Jingli Yang",
         "GAO Tianyu"
       ],
@@ -2995,7 +2995,7 @@
       "year": 2026,
       "date": "2026-05-22",
       "versionStatus": "published",
-      "citedBy": 10,
+      "citedBy": 11,
       "oaStatus": "hybrid",
       "url": "https://doi.org/10.1177/14759217261441867"
     },
@@ -3573,6 +3573,29 @@
       "url": "https://doi.org/10.3390/en19071717"
     },
     {
+      "id": "W7168272092",
+      "doi": "10.5281/zenodo.21354326",
+      "title": "DEEP LEARNING ARCHITECTURES FOR NON-INTRUSIVE BEARING FAULT DIAGNOSIS IN VFD-OPERATED INDUCTION MOTORS: A COMPARATIVE STUDY",
+      "authors": [
+        "Talha Riaz,Muhammad Shaheer,M Inam-ur-Rehman,Kenneth Amos,Muhammad Najeeb,Minahil Fatima",
+        "Muhammad Shaheer",
+        "M Inam-ur-Rehman",
+        "Kenneth Amos",
+        "Muhammad Najeeb",
+        "Minahil Fatima",
+        "M Farhan"
+      ],
+      "authorCount": 7,
+      "journal": "Policy Research Journal",
+      "journalIssn": "3006-7022",
+      "year": 2026,
+      "date": "2026-03-31",
+      "versionStatus": "published",
+      "citedBy": 0,
+      "oaStatus": "diamond",
+      "url": "https://doi.org/10.5281/zenodo.21354326"
+    },
+    {
       "id": "W7141302786",
       "doi": "10.1007/s40430-026-06390-x",
       "title": "Validated chaos theory for robust bearing fault diagnosis",
@@ -3742,7 +3765,7 @@
       "title": "A Novel Bearing Fault Diagnosis Framework with a Multi-Scale Feature Extraction Module and Efficient Content-Guided Attention Mechanism",
       "authors": [
         "Yaru Liang",
-        "jinxian chen",
+        "Jinxian Chen",
         "Renxin Liu",
         "Huamao Zhou",
         "Nianqian Kang",
@@ -4278,7 +4301,7 @@
       "year": 2026,
       "date": "2026-02-01",
       "versionStatus": "published",
-      "citedBy": 1,
+      "citedBy": 2,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1177/16878132261422392"
     },
@@ -7084,7 +7107,7 @@
       "year": 2025,
       "date": "2025-06-30",
       "versionStatus": "published",
-      "citedBy": 10,
+      "citedBy": 11,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s25134091"
     },
@@ -8463,7 +8486,7 @@
       "year": 2025,
       "date": "2025-02-19",
       "versionStatus": "published",
-      "citedBy": 38,
+      "citedBy": 39,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/app15042240"
     },
@@ -8752,7 +8775,7 @@
       "year": 2025,
       "date": "2025-01-26",
       "versionStatus": "published",
-      "citedBy": 15,
+      "citedBy": 16,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/app15031257"
     },
@@ -8997,7 +9020,7 @@
       "year": 2025,
       "date": "2025-01-01",
       "versionStatus": "published",
-      "citedBy": 29,
+      "citedBy": 30,
       "oaStatus": "diamond",
       "url": "https://doi.org/10.32604/cmc.2025.062625"
     },
@@ -9304,7 +9327,7 @@
         "Han Xu",
         "Yue Lu",
         "Liju Liu",
-        "yunheng chen",
+        "Yunheng Chen",
         "Baozhu Zhao"
       ],
       "authorCount": 10,
@@ -9337,6 +9360,26 @@
       "citedBy": 4,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2025.3567829"
+    },
+    {
+      "id": "W4412586345",
+      "doi": "10.1049/elp2.70053",
+      "title": "A Feature Selection Approach Based on Hybrid Binary Particle Swarm and Whale Optimisation for Bearing Fault Diagnosis",
+      "authors": [
+        "Chun‐Yao Lee",
+        "Truong‐An Le",
+        "Xu‐Heng Hsueh",
+        "Chung‐Hao Huang"
+      ],
+      "authorCount": 4,
+      "journal": "IET Electric Power Applications",
+      "journalIssn": "1751-8660",
+      "year": 2025,
+      "date": "2025-01-01",
+      "versionStatus": "published",
+      "citedBy": 3,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.1049/elp2.70053"
     },
     {
       "id": "W4415624321",
@@ -9374,26 +9417,6 @@
       "citedBy": 3,
       "oaStatus": "gold",
       "url": "https://doi.org/10.23977/jeis.2025.100210"
-    },
-    {
-      "id": "W4412586345",
-      "doi": "10.1049/elp2.70053",
-      "title": "A Feature Selection Approach Based on Hybrid Binary Particle Swarm and Whale Optimisation for Bearing Fault Diagnosis",
-      "authors": [
-        "Chun‐Yao Lee",
-        "Truong‐An Le",
-        "Xu‐Heng Hsueh",
-        "Chung‐Hao Huang"
-      ],
-      "authorCount": 4,
-      "journal": "IET Electric Power Applications",
-      "journalIssn": "1751-8660",
-      "year": 2025,
-      "date": "2025-01-01",
-      "versionStatus": "published",
-      "citedBy": 2,
-      "oaStatus": "gold",
-      "url": "https://doi.org/10.1049/elp2.70053"
     },
     {
       "id": "W4413554929",
@@ -9568,7 +9591,7 @@
       "year": 2024,
       "date": "2024-12-28",
       "versionStatus": "published",
-      "citedBy": 30,
+      "citedBy": 29,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1038/s41598-024-81489-6"
     },
@@ -9669,7 +9692,7 @@
       "year": 2024,
       "date": "2024-12-17",
       "versionStatus": "published",
-      "citedBy": 73,
+      "citedBy": 74,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines12120927"
     },
@@ -10036,6 +10059,27 @@
       "citedBy": 6,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3389/fmech.2024.1456618"
+    },
+    {
+      "id": "W7215567622",
+      "doi": "10.5281/zenodo.14047136",
+      "title": "BEARING FAULT DETECTION VIA CONVOLUTIONAL NEURAL NETWORKS USING LOW-COST MEMS ACCELEROMETERS",
+      "authors": [
+        "Lucas Almeida Willenshofer",
+        "Caique Movio Pereira de Souza",
+        "Rogério Daniel Dantas",
+        "Vanessa Seriacopi",
+        "Wilson Carlos da Silva"
+      ],
+      "authorCount": 5,
+      "journal": "Caleidoscópio",
+      "journalIssn": "2447-6331",
+      "year": 2024,
+      "date": "2024-11-05",
+      "versionStatus": "published",
+      "citedBy": 1,
+      "oaStatus": "diamond",
+      "url": "https://doi.org/10.5281/zenodo.14047136"
     },
     {
       "id": "W4403896620",
@@ -10777,7 +10821,7 @@
       "year": 2024,
       "date": "2024-07-11",
       "versionStatus": "published",
-      "citedBy": 36,
+      "citedBy": 37,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/info15070399"
     },
@@ -10878,7 +10922,7 @@
       "year": 2024,
       "date": "2024-07-02",
       "versionStatus": "published",
-      "citedBy": 23,
+      "citedBy": 22,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/lubricants12070239"
     },
@@ -10975,7 +11019,7 @@
       "year": 2024,
       "date": "2024-06-25",
       "versionStatus": "published",
-      "citedBy": 15,
+      "citedBy": 14,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.1088/1361-6501/ad5460"
     },
@@ -11057,7 +11101,7 @@
       "year": 2024,
       "date": "2024-06-04",
       "versionStatus": "published",
-      "citedBy": 54,
+      "citedBy": 53,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.1088/1361-6501/ad4fb3"
     },
@@ -11368,7 +11412,7 @@
       "year": 2024,
       "date": "2024-04-13",
       "versionStatus": "published",
-      "citedBy": 17,
+      "citedBy": 16,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/app14083289"
     },
@@ -11411,7 +11455,7 @@
       "year": 2024,
       "date": "2024-04-01",
       "versionStatus": "published",
-      "citedBy": 16,
+      "citedBy": 17,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.1063/5.0191209"
     },
@@ -11452,7 +11496,7 @@
       "year": 2024,
       "date": "2024-03-25",
       "versionStatus": "published",
-      "citedBy": 12,
+      "citedBy": 13,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/act13040121"
     },
@@ -11659,7 +11703,7 @@
       "year": 2024,
       "date": "2024-03-07",
       "versionStatus": "published",
-      "citedBy": 9,
+      "citedBy": 8,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/app14062253"
     },
@@ -12054,7 +12098,7 @@
       "year": 2024,
       "date": "2024-01-05",
       "versionStatus": "published",
-      "citedBy": 40,
+      "citedBy": 39,
       "oaStatus": "green",
       "url": "https://doi.org/10.1016/j.ymssp.2023.111077"
     },
@@ -12115,7 +12159,7 @@
       "year": 2024,
       "date": "2024-01-01",
       "versionStatus": "published",
-      "citedBy": 44,
+      "citedBy": 45,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2024.3399670"
     },
@@ -12477,25 +12521,6 @@
       "url": "https://doi.org/10.3934/era.2024292"
     },
     {
-      "id": "W4405907145",
-      "doi": "10.1109/access.2024.3520624",
-      "title": "Contextual Knowledge-Informed Deep Domain Generalization for Bearing Fault Diagnosis",
-      "authors": [
-        "Adam Lundström",
-        "Mattias O’Nils",
-        "Faisal Z. Qureshi"
-      ],
-      "authorCount": 3,
-      "journal": "IEEE Access",
-      "journalIssn": "2169-3536",
-      "year": 2024,
-      "date": "2024-01-01",
-      "versionStatus": "published",
-      "citedBy": 6,
-      "oaStatus": "gold",
-      "url": "https://doi.org/10.1109/access.2024.3520624"
-    },
-    {
       "id": "W4400770593",
       "doi": "10.1109/access.2024.3430512",
       "title": "LiteFDNet: A Lightweight Network for Current Sensor-Based Bearing Fault Diagnosis",
@@ -12536,6 +12561,25 @@
       "citedBy": 5,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2024.3424476"
+    },
+    {
+      "id": "W4405907145",
+      "doi": "10.1109/access.2024.3520624",
+      "title": "Contextual Knowledge-Informed Deep Domain Generalization for Bearing Fault Diagnosis",
+      "authors": [
+        "Adam Lundström",
+        "Mattias O’Nils",
+        "Faisal Z. Qureshi"
+      ],
+      "authorCount": 3,
+      "journal": "IEEE Access",
+      "journalIssn": "2169-3536",
+      "year": 2024,
+      "date": "2024-01-01",
+      "versionStatus": "published",
+      "citedBy": 5,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.1109/access.2024.3520624"
     },
     {
       "id": "W4402677230",
@@ -12627,7 +12671,7 @@
       "year": 2023,
       "date": "2023-12-28",
       "versionStatus": "published",
-      "citedBy": 12,
+      "citedBy": 11,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines12010018"
     },
@@ -13019,7 +13063,7 @@
       "year": 2023,
       "date": "2023-11-17",
       "versionStatus": "published",
-      "citedBy": 40,
+      "citedBy": 41,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines11111029"
     },
@@ -13690,7 +13734,7 @@
       "year": 2023,
       "date": "2023-07-24",
       "versionStatus": "published",
-      "citedBy": 51,
+      "citedBy": 50,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s23146645"
     },
@@ -13726,7 +13770,7 @@
       "year": 2023,
       "date": "2023-07-17",
       "versionStatus": "published",
-      "citedBy": 45,
+      "citedBy": 46,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines11070746"
     },
@@ -13767,7 +13811,7 @@
       "year": 2023,
       "date": "2023-07-06",
       "versionStatus": "published",
-      "citedBy": 385,
+      "citedBy": 386,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.1016/j.ymssp.2023.110544"
     },
@@ -14159,7 +14203,7 @@
       "year": 2023,
       "date": "2023-05-24",
       "versionStatus": "published",
-      "citedBy": 84,
+      "citedBy": 83,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.1088/1361-6501/acd5ef"
     },
@@ -14326,7 +14370,7 @@
       "year": 2023,
       "date": "2023-04-21",
       "versionStatus": "published",
-      "citedBy": 23,
+      "citedBy": 24,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/met13040822"
     },
@@ -14549,7 +14593,7 @@
       "year": 2023,
       "date": "2023-02-26",
       "versionStatus": "published",
-      "citedBy": 416,
+      "citedBy": 415,
       "oaStatus": "green",
       "url": "https://doi.org/10.1016/j.ress.2023.109186"
     },
@@ -14631,7 +14675,7 @@
       "year": 2023,
       "date": "2023-02-09",
       "versionStatus": "published",
-      "citedBy": 34,
+      "citedBy": 33,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/app13042220"
     },
@@ -14655,7 +14699,7 @@
       "year": 2023,
       "date": "2023-02-07",
       "versionStatus": "accepted",
-      "citedBy": 120,
+      "citedBy": 118,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.1016/j.ymssp.2023.110171"
     },
@@ -14781,7 +14825,7 @@
       "year": 2023,
       "date": "2023-01-01",
       "versionStatus": "published",
-      "citedBy": 505,
+      "citedBy": 504,
       "oaStatus": "hybrid",
       "url": "https://doi.org/10.1016/j.aei.2023.101877"
     },
@@ -14896,7 +14940,7 @@
       "year": 2023,
       "date": "2023-01-01",
       "versionStatus": "published",
-      "citedBy": 61,
+      "citedBy": 59,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2023.3332243"
     },
@@ -14921,7 +14965,7 @@
       "year": 2023,
       "date": "2023-01-01",
       "versionStatus": "published",
-      "citedBy": 57,
+      "citedBy": 55,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2023.3326367"
     },
@@ -15647,7 +15691,7 @@
       "year": 2022,
       "date": "2022-11-16",
       "versionStatus": "published",
-      "citedBy": 32,
+      "citedBy": 33,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s22228870"
     },
@@ -15690,7 +15734,7 @@
       "year": 2022,
       "date": "2022-11-12",
       "versionStatus": "published",
-      "citedBy": 71,
+      "citedBy": 72,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s22228760"
     },
@@ -16394,7 +16438,7 @@
       "year": 2022,
       "date": "2022-08-23",
       "versionStatus": "published",
-      "citedBy": 99,
+      "citedBy": 100,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1016/j.egyr.2022.08.041"
     },
@@ -16659,7 +16703,7 @@
       "year": 2022,
       "date": "2022-07-01",
       "versionStatus": "published",
-      "citedBy": 92,
+      "citedBy": 94,
       "oaStatus": "diamond",
       "url": "https://doi.org/10.55730/1300-0632.3909"
     },
@@ -16824,7 +16868,7 @@
       "year": 2022,
       "date": "2022-05-23",
       "versionStatus": "published",
-      "citedBy": 109,
+      "citedBy": 108,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s22103936"
     },
@@ -17265,7 +17309,7 @@
       "year": 2022,
       "date": "2022-02-12",
       "versionStatus": "published",
-      "citedBy": 172,
+      "citedBy": 170,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s22041410"
     },
