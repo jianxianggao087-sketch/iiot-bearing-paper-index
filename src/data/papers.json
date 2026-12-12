@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T03:24:51Z",
+  "generatedAt": "2026-12-12T22:08:26Z",
   "windowStart": "2021-12-12",
   "total": 874,
   "papers": [
@@ -66,26 +66,6 @@
       "url": "https://doi.org/10.1088/2631-8695/aecaa2"
     },
     {
-      "id": "W7242296998",
-      "doi": "10.1088/2631-8695/aec9c3",
-      "title": "DBK-Mamba : A physical information enhanced Dual-Branch KAN-Mamba network for rolling bearing fault diagnosis",
-      "authors": [
-        "Tian Gen",
-        "Haibing Yuan",
-        "Jiarui Zhou",
-        "Guo Bingqing"
-      ],
-      "authorCount": 4,
-      "journal": "Engineering Research Express",
-      "journalIssn": "2631-8695",
-      "year": 2026,
-      "date": "2026-12-02",
-      "versionStatus": "published",
-      "citedBy": 0,
-      "oaStatus": "bronze",
-      "url": "https://doi.org/10.1088/2631-8695/aec9c3"
-    },
-    {
       "id": "W7248825937",
       "doi": "10.3969/j.issn.2096-9066.2026.088",
       "title": "Research on Bearing Fault Diagnosis Based on Improved ECO-FMD and CNN-BiLSTM-Attention",
@@ -120,6 +100,26 @@
       "citedBy": 0,
       "oaStatus": "gold",
       "url": "https://doi.org/10.31185/wjes.v14.i4.1028"
+    },
+    {
+      "id": "W7242296998",
+      "doi": "10.1088/2631-8695/aec9c3",
+      "title": "DBK-Mamba: a physical information enhanced dual-branch KAN-Mamba network for rolling bearing fault diagnosis",
+      "authors": [
+        "Tian Gen",
+        "Haibing Yuan",
+        "Jiarui Zhou",
+        "Guo Bingqing"
+      ],
+      "authorCount": 4,
+      "journal": "Engineering Research Express",
+      "journalIssn": "2631-8695",
+      "year": 2026,
+      "date": "2026-12-01",
+      "versionStatus": "published",
+      "citedBy": 0,
+      "oaStatus": "bronze",
+      "url": "https://doi.org/10.1088/2631-8695/aec9c3"
     },
     {
       "id": "W7240224786",
@@ -1498,7 +1498,7 @@
       "year": 2026,
       "date": "2026-09-12",
       "versionStatus": "published",
-      "citedBy": 1,
+      "citedBy": 2,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/e28091020"
     },
@@ -1727,7 +1727,7 @@
       "year": 2026,
       "date": "2026-08-28",
       "versionStatus": "published",
-      "citedBy": 1,
+      "citedBy": 2,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/electronics15173896"
     },
@@ -1926,7 +1926,7 @@
       "year": 2026,
       "date": "2026-08-14",
       "versionStatus": "published",
-      "citedBy": 1,
+      "citedBy": 2,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s26165148"
     },
@@ -2673,6 +2673,24 @@
       "url": "https://doi.org/10.3390/machines14060698"
     },
     {
+      "id": "W7164910060",
+      "doi": "10.3390/s26123829",
+      "title": "IoT-Driven Robust Bearing Fault Diagnosis for Induction Motors Under Operating-Condition Shift",
+      "authors": [
+        "Şükrü Mustafa Kaya",
+        "Alireza Esmaili JOBANI"
+      ],
+      "authorCount": 2,
+      "journal": "Sensors",
+      "journalIssn": "1424-8220",
+      "year": 2026,
+      "date": "2026-06-16",
+      "versionStatus": "published",
+      "citedBy": 2,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.3390/s26123829"
+    },
+    {
       "id": "W7165689524",
       "doi": "10.11113/jurnalteknologi.v88.24553",
       "title": "A REVIEW OF BEARING FAULT DETECTION, DIAGNOSIS AND PROGNOSTICS",
@@ -2691,24 +2709,6 @@
       "citedBy": 2,
       "oaStatus": "diamond",
       "url": "https://doi.org/10.11113/jurnalteknologi.v88.24553"
-    },
-    {
-      "id": "W7164910060",
-      "doi": "10.3390/s26123829",
-      "title": "IoT-Driven Robust Bearing Fault Diagnosis for Induction Motors Under Operating-Condition Shift",
-      "authors": [
-        "Şükrü Mustafa Kaya",
-        "Alireza Esmaili JOBANI"
-      ],
-      "authorCount": 2,
-      "journal": "Sensors",
-      "journalIssn": "1424-8220",
-      "year": 2026,
-      "date": "2026-06-16",
-      "versionStatus": "published",
-      "citedBy": 1,
-      "oaStatus": "gold",
-      "url": "https://doi.org/10.3390/s26123829"
     },
     {
       "id": "W7164753959",
@@ -2812,7 +2812,7 @@
       "year": 2026,
       "date": "2026-06-01",
       "versionStatus": "published",
-      "citedBy": 4,
+      "citedBy": 5,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines14060629"
     },
@@ -2933,7 +2933,7 @@
       "year": 2026,
       "date": "2026-05-28",
       "versionStatus": "published",
-      "citedBy": 1,
+      "citedBy": 2,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/wevj17060285"
     },
@@ -3796,7 +3796,7 @@
       "year": 2026,
       "date": "2026-03-11",
       "versionStatus": "published",
-      "citedBy": 8,
+      "citedBy": 9,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/app16062660"
     },
@@ -4235,7 +4235,7 @@
         "Hang Liu"
       ],
       "authorCount": 2,
-      "journal": "Computers and artificial intelligence.",
+      "journal": "Computers and Artificial Intelligence",
       "journalIssn": "3006-371X",
       "year": 2026,
       "date": "2026-02-05",
@@ -5356,7 +5356,7 @@
       "year": 2025,
       "date": "2025-12-28",
       "versionStatus": "published",
-      "citedBy": 5,
+      "citedBy": 6,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/lubricants14010012"
     },
@@ -6105,7 +6105,7 @@
         "Yulong He",
         "Jiarui Liu",
         "Zhaoruikun Sun",
-        "Guofeng Fu",
+        "Fu Guofeng",
         "Liping Meng"
       ],
       "authorCount": 7,
@@ -6297,7 +6297,7 @@
       "year": 2025,
       "date": "2025-10-01",
       "versionStatus": "published",
-      "citedBy": 4,
+      "citedBy": 5,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/app151910631"
     },
@@ -6317,7 +6317,7 @@
       "year": 2025,
       "date": "2025-10-01",
       "versionStatus": "published",
-      "citedBy": 2,
+      "citedBy": 3,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1063/5.0302187"
     },
@@ -6689,7 +6689,7 @@
       "year": 2025,
       "date": "2025-08-12",
       "versionStatus": "published",
-      "citedBy": 29,
+      "citedBy": 30,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1038/s41598-025-12370-3"
     },
@@ -7964,7 +7964,7 @@
       "year": 2025,
       "date": "2025-04-15",
       "versionStatus": "published",
-      "citedBy": 50,
+      "citedBy": 51,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1038/s41598-025-96137-w"
     },
@@ -8243,7 +8243,7 @@
       "year": 2025,
       "date": "2025-03-17",
       "versionStatus": "published",
-      "citedBy": 22,
+      "citedBy": 23,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s25061851"
     },
@@ -8342,7 +8342,7 @@
       "year": 2025,
       "date": "2025-03-03",
       "versionStatus": "published",
-      "citedBy": 7,
+      "citedBy": 8,
       "oaStatus": "diamond",
       "url": "https://doi.org/10.54097/594q8441"
     },
@@ -8647,7 +8647,7 @@
       "year": 2025,
       "date": "2025-02-01",
       "versionStatus": "published",
-      "citedBy": 107,
+      "citedBy": 108,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1063/5.0255451"
     },
@@ -8796,7 +8796,7 @@
       "year": 2025,
       "date": "2025-01-26",
       "versionStatus": "published",
-      "citedBy": 11,
+      "citedBy": 12,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s25030752"
     },
@@ -9020,7 +9020,7 @@
       "year": 2025,
       "date": "2025-01-01",
       "versionStatus": "published",
-      "citedBy": 30,
+      "citedBy": 31,
       "oaStatus": "diamond",
       "url": "https://doi.org/10.32604/cmc.2025.062625"
     },
@@ -9855,7 +9855,7 @@
         "Abdullah Muhammad Yasir"
       ],
       "authorCount": 6,
-      "journal": "Scientia. Technology, science and society.",
+      "journal": "Scientia. Technology, Science and Society",
       "journalIssn": "3083-5577",
       "year": 2024,
       "date": "2024-12-01",
@@ -9973,7 +9973,7 @@
         "Yi Jiang"
       ],
       "authorCount": 1,
-      "journal": "Journal of advances in engineering and technology.",
+      "journal": "Journal of advances in engineering and technology",
       "journalIssn": "3005-7493",
       "year": 2024,
       "date": "2024-11-20",
@@ -10016,7 +10016,7 @@
       "year": 2024,
       "date": "2024-11-09",
       "versionStatus": "published",
-      "citedBy": 11,
+      "citedBy": 12,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines12110792"
     },
@@ -10552,7 +10552,7 @@
       "year": 2024,
       "date": "2024-08-24",
       "versionStatus": "published",
-      "citedBy": 95,
+      "citedBy": 96,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.1007/s11071-024-10157-1"
     },
@@ -10698,7 +10698,7 @@
       "year": 2024,
       "date": "2024-07-29",
       "versionStatus": "published",
-      "citedBy": 110,
+      "citedBy": 111,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1016/j.heliyon.2024.e35407"
     },
@@ -11434,7 +11434,7 @@
       "year": 2024,
       "date": "2024-04-04",
       "versionStatus": "published",
-      "citedBy": 7,
+      "citedBy": 8,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/sym16040432"
     },
@@ -11682,7 +11682,7 @@
       "year": 2024,
       "date": "2024-03-08",
       "versionStatus": "published",
-      "citedBy": 44,
+      "citedBy": 45,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s24061758"
     },
@@ -13752,7 +13752,7 @@
       "year": 2023,
       "date": "2023-07-21",
       "versionStatus": "published",
-      "citedBy": 56,
+      "citedBy": 57,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s23146587"
     },
@@ -13770,7 +13770,7 @@
       "year": 2023,
       "date": "2023-07-17",
       "versionStatus": "published",
-      "citedBy": 46,
+      "citedBy": 47,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines11070746"
     },
@@ -14528,7 +14528,7 @@
       "year": 2023,
       "date": "2023-03-15",
       "versionStatus": "published",
-      "citedBy": 104,
+      "citedBy": 105,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s23063157"
     },
@@ -14699,7 +14699,7 @@
       "year": 2023,
       "date": "2023-02-07",
       "versionStatus": "accepted",
-      "citedBy": 118,
+      "citedBy": 119,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.1016/j.ymssp.2023.110171"
     },
@@ -15522,7 +15522,7 @@
       "year": 2022,
       "date": "2022-12-01",
       "versionStatus": "published",
-      "citedBy": 7,
+      "citedBy": 8,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines10121145"
     },
@@ -17175,7 +17175,7 @@
       "year": 2022,
       "date": "2022-03-24",
       "versionStatus": "published",
-      "citedBy": 18,
+      "citedBy": 19,
       "oaStatus": "diamond",
       "url": "https://doi.org/10.2478/ama-2022-0017"
     },
@@ -17744,7 +17744,7 @@
       "year": 2021,
       "date": "2021-12-18",
       "versionStatus": "published",
-      "citedBy": 72,
+      "citedBy": 73,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s21248453"
     }
