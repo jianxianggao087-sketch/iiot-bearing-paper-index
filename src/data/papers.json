@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T02:02:16Z",
+  "generatedAt": "2026-12-13T21:30:42Z",
   "windowStart": "2021-12-13",
   "total": 874,
   "papers": [
@@ -2449,7 +2449,7 @@
       "year": 2026,
       "date": "2026-07-08",
       "versionStatus": "published",
-      "citedBy": 55,
+      "citedBy": 57,
       "oaStatus": "hybrid",
       "url": "https://doi.org/10.1016/j.ymssp.2026.114640"
     },
@@ -2817,6 +2817,23 @@
       "url": "https://doi.org/10.3390/machines14060629"
     },
     {
+      "id": "W7164989353",
+      "doi": "10.1049/aie2.70014",
+      "title": "A Physics‐Aware Lightweight Transformer Network for Intelligent Bearing Fault Diagnosis Under Variable Operating Conditions",
+      "authors": [
+        "Ali Sayghe"
+      ],
+      "authorCount": 1,
+      "journal": "Artificial Intelligence for Engineering",
+      "journalIssn": "3067-2481",
+      "year": 2026,
+      "date": "2026-06-01",
+      "versionStatus": "published",
+      "citedBy": 1,
+      "oaStatus": "hybrid",
+      "url": "https://doi.org/10.1049/aie2.70014"
+    },
+    {
       "id": "W7163151397",
       "doi": "10.64388/irev9i12-1718555",
       "title": "Shaft Voltage and Current Phenomena in Turbo generators: Case Study of Post-Overhauling Bearing Anomaly at a 210 MW KWU Turbine Set: Case Study of Post-Overhauling Bearing Anomaly at a 210 MW KWU Turbine Set",
@@ -2852,23 +2869,6 @@
       "citedBy": 0,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3969/j.issn.1673-3819.2026.03.012"
-    },
-    {
-      "id": "W7164989353",
-      "doi": "10.1049/aie2.70014",
-      "title": "A Physics‐Aware Lightweight Transformer Network for Intelligent Bearing Fault Diagnosis Under Variable Operating Conditions",
-      "authors": [
-        "Ali Sayghe"
-      ],
-      "authorCount": 1,
-      "journal": "Artificial Intelligence for Engineering",
-      "journalIssn": "3067-2481",
-      "year": 2026,
-      "date": "2026-06-01",
-      "versionStatus": "published",
-      "citedBy": 0,
-      "oaStatus": "hybrid",
-      "url": "https://doi.org/10.1049/aie2.70014"
     },
     {
       "id": "W7163019485",
@@ -5657,7 +5657,7 @@
       "year": 2025,
       "date": "2025-11-23",
       "versionStatus": "published",
-      "citedBy": 12,
+      "citedBy": 13,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/app152312431"
     },
@@ -6772,7 +6772,7 @@
       "year": 2025,
       "date": "2025-08-06",
       "versionStatus": "published",
-      "citedBy": 25,
+      "citedBy": 26,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1016/j.rineng.2025.106165"
     },
@@ -6933,7 +6933,7 @@
       "year": 2025,
       "date": "2025-07-20",
       "versionStatus": "published",
-      "citedBy": 21,
+      "citedBy": 22,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1038/s41598-025-12533-2"
     },
@@ -7595,7 +7595,7 @@
       "year": 2025,
       "date": "2025-05-22",
       "versionStatus": "published",
-      "citedBy": 39,
+      "citedBy": 40,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.1088/1361-6501/add7fb"
     },
@@ -7864,25 +7864,6 @@
       "url": "https://doi.org/10.3390/s25092678"
     },
     {
-      "id": "W4409766768",
-      "doi": "10.3390/machines13050357",
-      "title": "Streamlined Bearing Fault Detection Using Artificial Intelligence in Permanent Magnet Synchronous Motors",
-      "authors": [
-        "Javier de las Morenas",
-        "Lidia María Belmonte",
-        "Rafael Morales"
-      ],
-      "authorCount": 3,
-      "journal": "Machines",
-      "journalIssn": "2075-1702",
-      "year": 2025,
-      "date": "2025-04-24",
-      "versionStatus": "published",
-      "citedBy": 13,
-      "oaStatus": "gold",
-      "url": "https://doi.org/10.3390/machines13050357"
-    },
-    {
       "id": "W4409735506",
       "doi": "10.1038/s41598-025-98963-4",
       "title": "A novel temporal classification prototype network for few-shot bearing fault detection",
@@ -7900,9 +7881,28 @@
       "year": 2025,
       "date": "2025-04-24",
       "versionStatus": "published",
-      "citedBy": 12,
+      "citedBy": 13,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1038/s41598-025-98963-4"
+    },
+    {
+      "id": "W4409766768",
+      "doi": "10.3390/machines13050357",
+      "title": "Streamlined Bearing Fault Detection Using Artificial Intelligence in Permanent Magnet Synchronous Motors",
+      "authors": [
+        "Javier de las Morenas",
+        "Lidia María Belmonte",
+        "Rafael Morales"
+      ],
+      "authorCount": 3,
+      "journal": "Machines",
+      "journalIssn": "2075-1702",
+      "year": 2025,
+      "date": "2025-04-24",
+      "versionStatus": "published",
+      "citedBy": 13,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.3390/machines13050357"
     },
     {
       "id": "W4409593382",
@@ -8647,7 +8647,7 @@
       "year": 2025,
       "date": "2025-02-01",
       "versionStatus": "published",
-      "citedBy": 108,
+      "citedBy": 109,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1063/5.0255451"
     },
@@ -8955,7 +8955,7 @@
       "year": 2025,
       "date": "2025-01-08",
       "versionStatus": "published",
-      "citedBy": 24,
+      "citedBy": 25,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s25020325"
     },
@@ -9591,7 +9591,7 @@
       "year": 2024,
       "date": "2024-12-28",
       "versionStatus": "published",
-      "citedBy": 29,
+      "citedBy": 30,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1038/s41598-024-81489-6"
     },
@@ -9797,7 +9797,7 @@
       "year": 2024,
       "date": "2024-12-07",
       "versionStatus": "published",
-      "citedBy": 18,
+      "citedBy": 19,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s24237831"
     },
@@ -12073,7 +12073,7 @@
       "year": 2024,
       "date": "2024-01-16",
       "versionStatus": "published",
-      "citedBy": 105,
+      "citedBy": 106,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3934/mbe.2024105"
     },
@@ -12902,7 +12902,7 @@
       "year": 2023,
       "date": "2023-12-08",
       "versionStatus": "published",
-      "citedBy": 33,
+      "citedBy": 34,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.1088/1361-6501/ad11c7"
     },
@@ -13364,7 +13364,7 @@
       "year": 2023,
       "date": "2023-09-08",
       "versionStatus": "published",
-      "citedBy": 22,
+      "citedBy": 23,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/lubricants11090383"
     },
@@ -14914,7 +14914,7 @@
       "year": 2023,
       "date": "2023-01-01",
       "versionStatus": "published",
-      "citedBy": 70,
+      "citedBy": 71,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2023.3241367"
     },
@@ -15734,7 +15734,7 @@
       "year": 2022,
       "date": "2022-11-12",
       "versionStatus": "published",
-      "citedBy": 72,
+      "citedBy": 73,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s22228760"
     },
@@ -16742,7 +16742,7 @@
       "year": 2022,
       "date": "2022-06-30",
       "versionStatus": "published",
-      "citedBy": 109,
+      "citedBy": 110,
       "oaStatus": "gold",
       "url": "https://doi.org/10.21595/jve.2022.22271"
     },
@@ -17156,7 +17156,7 @@
       "year": 2022,
       "date": "2022-03-31",
       "versionStatus": "published",
-      "citedBy": 42,
+      "citedBy": 43,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.1088/1361-6501/ac57ef"
     },
