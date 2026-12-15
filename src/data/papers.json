@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T01:56:57Z",
-  "windowStart": "2021-12-14",
+  "generatedAt": "2026-12-15T01:36:47Z",
+  "windowStart": "2021-12-15",
   "total": 874,
   "papers": [
     {
@@ -571,7 +571,7 @@
       "date": "2026-11-04",
       "versionStatus": "published",
       "citedBy": 0,
-      "oaStatus": "hybrid",
+      "oaStatus": "bronze",
       "url": "https://doi.org/10.1088/1361-6501/aeb4e1"
     },
     {
@@ -3077,7 +3077,7 @@
       "date": "2026-05-15",
       "versionStatus": "published",
       "citedBy": 1,
-      "oaStatus": "hybrid",
+      "oaStatus": "bronze",
       "url": "https://doi.org/10.1088/1361-6501/ae693e"
     },
     {
@@ -6956,7 +6956,7 @@
       "year": 2025,
       "date": "2025-07-17",
       "versionStatus": "published",
-      "citedBy": 7,
+      "citedBy": 8,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines13070618"
     },
@@ -14350,7 +14350,7 @@
       "year": 2023,
       "date": "2023-04-26",
       "versionStatus": "published",
-      "citedBy": 27,
+      "citedBy": 28,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s23094295"
     },
