@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-16T04:45:47Z",
+  "generatedAt": "2026-12-16T17:12:40Z",
   "windowStart": "2021-12-16",
-  "total": 915,
+  "total": 919,
   "papers": [
     {
       "id": "W7221752236",
@@ -24,6 +24,69 @@
       "citedBy": 0,
       "oaStatus": "diamond",
       "url": "https://doi.org/10.32604/cmc.2026.089325"
+    },
+    {
+      "id": "W7252453162",
+      "doi": "10.1038/s41598-026-83774-y",
+      "title": "General framework for gearbox bearing fault diagnosis based on visual state space model and feature perturbation",
+      "authors": [
+        "Gang Lan",
+        "Minghui Liang",
+        "Hao Wei"
+      ],
+      "authorCount": 3,
+      "journal": "Scientific Reports",
+      "journalIssn": "2045-2322",
+      "year": 2026,
+      "date": "2026-12-15",
+      "versionStatus": "published",
+      "citedBy": 0,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.1038/s41598-026-83774-y"
+    },
+    {
+      "id": "W7252436318",
+      "doi": "10.1177/01423312261510442",
+      "title": "Research on bearing fault diagnosis based on BWO-VMD and CNN-BiLSTM under strong noise conditions",
+      "authors": [
+        "Shuo Wang",
+        "Zhaohong Wu",
+        "Chang Liu",
+        "Gang Cheng"
+      ],
+      "authorCount": 4,
+      "journal": "Transactions of the Institute of Measurement and Control",
+      "journalIssn": "0142-3312",
+      "year": 2026,
+      "date": "2026-12-15",
+      "versionStatus": "published",
+      "citedBy": 0,
+      "oaStatus": "bronze",
+      "url": "https://doi.org/10.1177/01423312261510442"
+    },
+    {
+      "id": "W7252482446",
+      "doi": "10.3390/vibration9040093",
+      "title": "Prototype-Augmented Edge-Labeling Graph Neural Network for Cross-Condition Few-Shot Bearing Fault Diagnosis",
+      "authors": [
+        "Yonghua Jiang",
+        "Dongliang Yang",
+        "Linjie Zheng",
+        "Chao Tang",
+        "Zhihao Lin",
+        "Siyu Liu",
+        "Zhilin Dong",
+        "Weidong Jiao"
+      ],
+      "authorCount": 8,
+      "journal": "Vibration",
+      "journalIssn": "2571-631X",
+      "year": 2026,
+      "date": "2026-12-14",
+      "versionStatus": "published",
+      "citedBy": 0,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.3390/vibration9040093"
     },
     {
       "id": "W7213668218",
@@ -64,6 +127,25 @@
       "citedBy": 0,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.1088/2631-8695/aecaa2"
+    },
+    {
+      "id": "W7252440013",
+      "doi": "10.1016/j.array.2026.101657",
+      "title": "Bearing-Frequency-Guided Multimodal Transfer Learning for Bearing Fault Diagnosis under Load Shifts",
+      "authors": [
+        "Tasfiq E. Alam",
+        "Md Manjurul Ahsan",
+        "Shivakumar Raman"
+      ],
+      "authorCount": 3,
+      "journal": "Array",
+      "journalIssn": "2590-0056",
+      "year": 2026,
+      "date": "2026-12-01",
+      "versionStatus": "published",
+      "citedBy": 0,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.1016/j.array.2026.101657"
     },
     {
       "id": "W7248825937",
@@ -616,6 +698,24 @@
       "url": "https://doi.org/10.1088/1361-6501/aeb4e1"
     },
     {
+      "id": "W7208715981",
+      "doi": "10.1016/j.array.2026.101432",
+      "title": "Multi-domain vibration analysis and ensemble classification for rolling element bearing fault diagnosis: A controlled laboratory study with explicit validity conditions",
+      "authors": [
+        "Hassan Karimi",
+        "Alireza Hashemi"
+      ],
+      "authorCount": 2,
+      "journal": "Array",
+      "journalIssn": "2590-0056",
+      "year": 2026,
+      "date": "2026-11-04",
+      "versionStatus": "published",
+      "citedBy": 0,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.1016/j.array.2026.101432"
+    },
+    {
       "id": "W7225175609",
       "doi": "10.54254/2755-2721/2026.ld38567",
       "title": "Post Training Quantization of a Compact 1D CNN for Bearing Fault Diagnosis",
@@ -776,24 +876,6 @@
       "citedBy": 0,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines14111275"
-    },
-    {
-      "id": "W7208715981",
-      "doi": "10.1016/j.array.2026.101432",
-      "title": "Multi-Domain Vibration Analysis and Ensemble Classification for Rolling Element Bearing Fault Diagnosis: A Controlled Laboratory Study with Explicit Validity Conditions",
-      "authors": [
-        "Hassan Karimi",
-        "Alireza Hashemi"
-      ],
-      "authorCount": 2,
-      "journal": "Array",
-      "journalIssn": "2590-0056",
-      "year": 2026,
-      "date": "2026-11-01",
-      "versionStatus": "published",
-      "citedBy": 0,
-      "oaStatus": "gold",
-      "url": "https://doi.org/10.1016/j.array.2026.101432"
     },
     {
       "id": "W7224833784",
@@ -1885,6 +1967,25 @@
       "url": "https://doi.org/10.54254/2977-3903/2026.36264"
     },
     {
+      "id": "W7203625708",
+      "doi": "10.3390/app16168175",
+      "title": "An Industrial Case Study of Rolling-Element Bearing Condition Monitoring Using CEEMDAN-Based Hilbert Spectral Analysis Cross-Checked Against Fourier Spectra",
+      "authors": [
+        "Christos Tsiafis",
+        "Constantine David",
+        "Apostolos Korlos"
+      ],
+      "authorCount": 3,
+      "journal": "Applied Sciences",
+      "journalIssn": "2076-3417",
+      "year": 2026,
+      "date": "2026-08-17",
+      "versionStatus": "published",
+      "citedBy": 1,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.3390/app16168175"
+    },
+    {
       "id": "W7203646599",
       "doi": "10.7717/peerj-cs.4075",
       "title": "Dirichlet-weighted composite data synthesis for robust transfer learning in high-speed railway bearing fault diagnosis",
@@ -1909,25 +2010,6 @@
       "citedBy": 0,
       "oaStatus": "gold",
       "url": "https://doi.org/10.7717/peerj-cs.4075"
-    },
-    {
-      "id": "W7203625708",
-      "doi": "10.3390/app16168175",
-      "title": "An Industrial Case Study of Rolling-Element Bearing Condition Monitoring Using CEEMDAN-Based Hilbert Spectral Analysis Cross-Checked Against Fourier Spectra",
-      "authors": [
-        "Christos Tsiafis",
-        "Constantine David",
-        "Apostolos Korlos"
-      ],
-      "authorCount": 3,
-      "journal": "Applied Sciences",
-      "journalIssn": "2076-3417",
-      "year": 2026,
-      "date": "2026-08-17",
-      "versionStatus": "published",
-      "citedBy": 0,
-      "oaStatus": "gold",
-      "url": "https://doi.org/10.3390/app16168175"
     },
     {
       "id": "W7203584112",
@@ -2510,7 +2592,7 @@
       "year": 2026,
       "date": "2026-07-08",
       "versionStatus": "published",
-      "citedBy": 58,
+      "citedBy": 60,
       "oaStatus": "hybrid",
       "url": "https://doi.org/10.1016/j.ymssp.2026.114640"
     },
@@ -3146,6 +3228,27 @@
       "url": "https://doi.org/10.3390/app16104968"
     },
     {
+      "id": "W7161415416",
+      "doi": "10.1007/s44443-026-00803-6",
+      "title": "DBDA-net: An interpretable multi-source domain adaptive model for bearing fault diagnosis using dual-end vibration signals",
+      "authors": [
+        "Ziang Du",
+        "Yu Liu",
+        "Zhaoqiang Wang",
+        "Congbao Tian",
+        "Qian Zhang"
+      ],
+      "authorCount": 5,
+      "journal": "Journal of King Saud University - Computer and Information Sciences",
+      "journalIssn": "1319-1578",
+      "year": 2026,
+      "date": "2026-05-16",
+      "versionStatus": "published",
+      "citedBy": 1,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.1007/s44443-026-00803-6"
+    },
+    {
       "id": "W7161276457",
       "doi": "10.1016/j.ymssp.2026.114371",
       "title": "UNFIT monitoring of roller bearing degradation: A new event-based concept for early defect detection",
@@ -3163,27 +3266,6 @@
       "citedBy": 1,
       "oaStatus": "hybrid",
       "url": "https://doi.org/10.1016/j.ymssp.2026.114371"
-    },
-    {
-      "id": "W7161415416",
-      "doi": "10.1007/s44443-026-00803-6",
-      "title": "DBDA-net: An interpretable multi-source domain adaptive model for bearing fault diagnosis using dual-end vibration signals",
-      "authors": [
-        "Ziang Du",
-        "Yu Liu",
-        "Zhaoqiang Wang",
-        "Congbao Tian",
-        "Qian Zhang"
-      ],
-      "authorCount": 5,
-      "journal": "Journal of King Saud University - Computer and Information Sciences",
-      "journalIssn": "1319-1578",
-      "year": 2026,
-      "date": "2026-05-16",
-      "versionStatus": "published",
-      "citedBy": 0,
-      "oaStatus": "gold",
-      "url": "https://doi.org/10.1007/s44443-026-00803-6"
     },
     {
       "id": "W7160377128",
@@ -6491,7 +6573,7 @@
       "year": 2025,
       "date": "2025-10-07",
       "versionStatus": "published",
-      "citedBy": 34,
+      "citedBy": 35,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1038/s41598-025-22683-y"
     },
@@ -7702,7 +7784,7 @@
       "year": 2025,
       "date": "2025-06-14",
       "versionStatus": "published",
-      "citedBy": 40,
+      "citedBy": 41,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1016/j.mlwa.2025.100682"
     },
@@ -8033,7 +8115,7 @@
       "year": 2025,
       "date": "2025-05-21",
       "versionStatus": "published",
-      "citedBy": 16,
+      "citedBy": 17,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/electronics14102090"
     },
@@ -8195,7 +8277,7 @@
       "year": 2025,
       "date": "2025-05-02",
       "versionStatus": "published",
-      "citedBy": 15,
+      "citedBy": 16,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3389/fphy.2025.1546620"
     },
@@ -8259,7 +8341,7 @@
       "year": 2025,
       "date": "2025-04-25",
       "versionStatus": "published",
-      "citedBy": 114,
+      "citedBy": 115,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s25092712"
     },
@@ -8929,7 +9011,7 @@
       "year": 2025,
       "date": "2025-02-19",
       "versionStatus": "published",
-      "citedBy": 66,
+      "citedBy": 67,
       "oaStatus": "green",
       "url": "https://doi.org/10.1016/j.ymssp.2024.112266"
     },
@@ -9551,6 +9633,25 @@
       "url": "https://doi.org/10.1109/access.2025.3548549"
     },
     {
+      "id": "W4411142926",
+      "doi": "10.1109/access.2025.3577672",
+      "title": "Bearing Fault Diagnosis in Induction Motors Using Low-Cost Triaxial ADXL355 Accelerometer and a Hybrid CWT-DCNN-LSTM Model",
+      "authors": [
+        "Muhammad Ahsan",
+        "José Rodríguez",
+        "Mohamed Abdelrahem"
+      ],
+      "authorCount": 3,
+      "journal": "IEEE Access",
+      "journalIssn": "2169-3536",
+      "year": 2025,
+      "date": "2025-01-01",
+      "versionStatus": "published",
+      "citedBy": 17,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.1109/access.2025.3577672"
+    },
+    {
       "id": "W4409563519",
       "doi": "10.1155/stc/6498371",
       "title": "One‐Dimensional Deep Convolutional Neural Network‐Based Intelligent Fault Diagnosis Method for Bearings Under Unbalanced Health and High‐Class Health States",
@@ -9569,25 +9670,6 @@
       "citedBy": 16,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1155/stc/6498371"
-    },
-    {
-      "id": "W4411142926",
-      "doi": "10.1109/access.2025.3577672",
-      "title": "Bearing Fault Diagnosis in Induction Motors Using Low-Cost Triaxial ADXL355 Accelerometer and a Hybrid CWT-DCNN-LSTM Model",
-      "authors": [
-        "Muhammad Ahsan",
-        "José Rodríguez",
-        "Mohamed Abdelrahem"
-      ],
-      "authorCount": 3,
-      "journal": "IEEE Access",
-      "journalIssn": "2169-3536",
-      "year": 2025,
-      "date": "2025-01-01",
-      "versionStatus": "published",
-      "citedBy": 16,
-      "oaStatus": "gold",
-      "url": "https://doi.org/10.1109/access.2025.3577672"
     },
     {
       "id": "W4408675797",
@@ -11835,7 +11917,7 @@
       "year": 2024,
       "date": "2024-04-24",
       "versionStatus": "published",
-      "citedBy": 8,
+      "citedBy": 9,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1016/j.hspr.2024.04.003"
     },
@@ -12291,7 +12373,7 @@
       "year": 2024,
       "date": "2024-03-07",
       "versionStatus": "published",
-      "citedBy": 8,
+      "citedBy": 10,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/app14062253"
     },
@@ -12855,7 +12937,7 @@
       "year": 2024,
       "date": "2024-01-01",
       "versionStatus": "published",
-      "citedBy": 35,
+      "citedBy": 36,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2024.3408628"
     },
@@ -13688,7 +13770,7 @@
       "year": 2023,
       "date": "2023-11-21",
       "versionStatus": "published",
-      "citedBy": 54,
+      "citedBy": 55,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s23239311"
     },
@@ -13851,7 +13933,7 @@
       "year": 2023,
       "date": "2023-10-25",
       "versionStatus": "published",
-      "citedBy": 26,
+      "citedBy": 27,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s23218703"
     },
@@ -13990,7 +14072,7 @@
       "year": 2023,
       "date": "2023-09-23",
       "versionStatus": "published",
-      "citedBy": 9,
+      "citedBy": 10,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/app131910606"
     },
@@ -14479,7 +14561,7 @@
       "year": 2023,
       "date": "2023-07-17",
       "versionStatus": "published",
-      "citedBy": 47,
+      "citedBy": 48,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines11070746"
     },
@@ -14650,7 +14732,7 @@
       "year": 2023,
       "date": "2023-06-25",
       "versionStatus": "published",
-      "citedBy": 22,
+      "citedBy": 23,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s23135897"
     },
@@ -15643,7 +15725,7 @@
       "year": 2023,
       "date": "2023-01-01",
       "versionStatus": "published",
-      "citedBy": 119,
+      "citedBy": 120,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2023.3283466"
     },
@@ -16691,7 +16773,7 @@
       "year": 2022,
       "date": "2022-10-28",
       "versionStatus": "published",
-      "citedBy": 11,
+      "citedBy": 12,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1177/00202940221092109"
     },

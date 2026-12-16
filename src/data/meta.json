@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-16T04:45:47Z",
-  "total": 915,
+  "generatedAt": "2026-12-16T17:12:40Z",
+  "total": 919,
   "windowStart": "2021-12-16",
   "windowEnd": "2026-12-16",
-  "lastSuccessfulRunAt": "2026-12-16T04:45:47Z",
+  "lastSuccessfulRunAt": "2026-12-16T17:12:40Z",
   "years": [
     {
       "year": 2027,
@@ -11,7 +11,7 @@
     },
     {
       "year": 2026,
-      "count": 275
+      "count": 279
     },
     {
       "year": 2025,
@@ -57,7 +57,7 @@
     },
     {
       "name": "Scientific Reports",
-      "count": 48
+      "count": 49
     },
     {
       "name": "Electronics",
@@ -172,6 +172,10 @@
       "count": 4
     },
     {
+      "name": "Array",
+      "count": 4
+    },
+    {
       "name": "Expert Systems with Applications",
       "count": 4
     },
@@ -188,6 +192,10 @@
       "count": 4
     },
     {
+      "name": "Vibration",
+      "count": 4
+    },
+    {
       "name": "World Electric Vehicle Journal",
       "count": 4
     },
@@ -201,10 +209,6 @@
     },
     {
       "name": "Applied and Computational Engineering",
-      "count": 3
-    },
-    {
-      "name": "Array",
       "count": 3
     },
     {
@@ -237,10 +241,6 @@
     },
     {
       "name": "Micromachines",
-      "count": 3
-    },
-    {
-      "name": "Vibration",
       "count": 3
     },
     {
@@ -401,6 +401,10 @@
     },
     {
       "name": "Structural Control and Health Monitoring",
+      "count": 2
+    },
+    {
+      "name": "Transactions of the Institute of Measurement and Control",
       "count": 2
     },
     {
