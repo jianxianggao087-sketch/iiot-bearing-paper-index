@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-15T07:42:30Z",
-  "windowStart": "2021-12-15",
-  "total": 874,
+  "generatedAt": "2026-12-16T02:18:00Z",
+  "windowStart": "2021-12-16",
+  "total": 915,
   "papers": [
     {
       "id": "W7221752236",
@@ -16,7 +16,7 @@
         "Xianbao Zhou"
       ],
       "authorCount": 6,
-      "journal": "Computers, materials & continua/Computers, materials & continua (Print)",
+      "journal": "Computers, Materials & Continua",
       "journalIssn": "1546-2218",
       "year": 2027,
       "date": "2027-01-01",
@@ -241,6 +241,25 @@
       "url": "https://doi.org/10.1088/2631-8695/aec367"
     },
     {
+      "id": "W7239863005",
+      "doi": "10.1038/s41598-026-81855-6",
+      "title": "A multi-scale temporal convolutional patch transformer for intelligent fault diagnosis of rolling bearings",
+      "authors": [
+        "Peng-Juan Liu",
+        "Jin-dou Ma",
+        "Jia-xin Li"
+      ],
+      "authorCount": 3,
+      "journal": "Scientific Reports",
+      "journalIssn": "2045-2322",
+      "year": 2026,
+      "date": "2026-11-25",
+      "versionStatus": "published",
+      "citedBy": 0,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.1038/s41598-026-81855-6"
+    },
+    {
       "id": "W7240540992",
       "doi": "10.65405/0xpyys30",
       "title": "A Recording-Level Assessment of Vibration-Based Bearing Fault Classification in Induction Motors",
@@ -339,6 +358,28 @@
       "citedBy": 0,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1016/j.rineng.2026.114047"
+    },
+    {
+      "id": "W7236376935",
+      "doi": "10.63313/ajet.9077",
+      "title": "Intelligent Fault Diagnosis of High-Speed Train Bearings Based on Wide-Kernel CNN and CORAL Transfer Learning",
+      "authors": [
+        "Jincheng Li",
+        "Xiye Luo",
+        "Taoyu Wang",
+        "Zhichao Hu",
+        "Yuhao Ma",
+        "Xu Jie"
+      ],
+      "authorCount": 6,
+      "journal": "Academic Journal of Emerging Technologies",
+      "journalIssn": "3104-4417",
+      "year": 2026,
+      "date": "2026-11-18",
+      "versionStatus": "published",
+      "citedBy": 0,
+      "oaStatus": "hybrid",
+      "url": "https://doi.org/10.63313/ajet.9077"
     },
     {
       "id": "W7225770705",
@@ -1206,7 +1247,7 @@
         "M. I. Sinossi"
       ],
       "authorCount": 3,
-      "journal": "Journal of the Egyptian Society of Tribology /Journal of the Egyptian Society of Tribology",
+      "journal": "Journal of the Egyptian Society of Tribology",
       "journalIssn": "2090-5882",
       "year": 2026,
       "date": "2026-10-01",
@@ -2216,6 +2257,26 @@
       "url": "https://doi.org/10.1088/2631-8695/ae9832"
     },
     {
+      "id": "W7171775374",
+      "doi": "10.3390/pr14152452",
+      "title": "Self-Supervised CNN–Transformer Anomaly Detection for Bearing Health Monitoring",
+      "authors": [
+        "Syed Itrat Hussain Zaidi",
+        "Alex Shenfield",
+        "Hongwei Zhang",
+        "Augustine Ikpehai"
+      ],
+      "authorCount": 4,
+      "journal": "Processes",
+      "journalIssn": "2227-9717",
+      "year": 2026,
+      "date": "2026-07-30",
+      "versionStatus": "published",
+      "citedBy": 4,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.3390/pr14152452"
+    },
+    {
       "id": "W7171860626",
       "doi": "10.3390/mi17080918",
       "title": "Research on Deep Learning-Based Method for Bearing Fault Diagnosis in TENG Under Wear Conditions",
@@ -2449,7 +2510,7 @@
       "year": 2026,
       "date": "2026-07-08",
       "versionStatus": "published",
-      "citedBy": 57,
+      "citedBy": 58,
       "oaStatus": "hybrid",
       "url": "https://doi.org/10.1016/j.ymssp.2026.114640"
     },
@@ -2573,6 +2634,28 @@
       "url": "https://doi.org/10.29354/diag/224876"
     },
     {
+      "id": "W7166532270",
+      "doi": "10.20855/ijav.2026.31.22222",
+      "title": "A Multisensor Fault Diagnosis Method for Rolling Bearings Based on Improved Feature Mode Decomposition and Feature-Fused Images",
+      "authors": [
+        "Qiang Li",
+        "Jieyu Cui",
+        "Tao Nie",
+        "Jiayi Liu",
+        "Jiayi Wang",
+        "Jiahao Jiang"
+      ],
+      "authorCount": 6,
+      "journal": "The International Journal of Acoustics and Vibration",
+      "journalIssn": "1027-5851",
+      "year": 2026,
+      "date": "2026-06-29",
+      "versionStatus": "published",
+      "citedBy": 0,
+      "oaStatus": "bronze",
+      "url": "https://doi.org/10.20855/ijav.2026.31.22222"
+    },
+    {
       "id": "W7166339553",
       "doi": "10.1038/s41598-026-59000-0",
       "title": "Interpretable bearing fault diagnosis based on wavelet scattering network, PCA dimensionality reduction and PLUKAN network",
@@ -2653,6 +2736,28 @@
       "url": "https://doi.org/10.65731/ama/2026-0039"
     },
     {
+      "id": "W7165422806",
+      "doi": "10.3390/machines14060701",
+      "title": "A Joint Fault Diagnosis and Severity Prediction Framework for Rolling Bearings Using PPCA-EMD and 1DCNN-BiGRU",
+      "authors": [
+        "Hao Wangshen",
+        "Chunhui Zhu",
+        "Dongliang Zou",
+        "C J Li",
+        "Shenglin Song",
+        "Shilong Zhang"
+      ],
+      "authorCount": 6,
+      "journal": "Machines",
+      "journalIssn": "2075-1702",
+      "year": 2026,
+      "date": "2026-06-18",
+      "versionStatus": "published",
+      "citedBy": 0,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.3390/machines14060701"
+    },
+    {
       "id": "W7165169202",
       "doi": "10.3390/machines14060698",
       "title": "A Bearing Fault Diagnosis Method Integrating the SWT and MCNN−RIME−KELM Hybrid Model",
@@ -2686,7 +2791,7 @@
       "year": 2026,
       "date": "2026-06-16",
       "versionStatus": "published",
-      "citedBy": 2,
+      "citedBy": 3,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s26123829"
     },
@@ -3022,6 +3127,25 @@
       "url": "https://doi.org/10.3390/s26113288"
     },
     {
+      "id": "W7161628523",
+      "doi": "10.3390/app16104968",
+      "title": "A Dual-Channel Fault Diagnosis Method for Rolling Bearings Based on VMD-BiGRU and GADF-ResNet-CBAM",
+      "authors": [
+        "Maoyuan Niu",
+        "Xiaojing Wan",
+        "Yuzhou Sheng"
+      ],
+      "authorCount": 3,
+      "journal": "Applied Sciences",
+      "journalIssn": "2076-3417",
+      "year": 2026,
+      "date": "2026-05-16",
+      "versionStatus": "published",
+      "citedBy": 2,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.3390/app16104968"
+    },
+    {
       "id": "W7161276457",
       "doi": "10.1016/j.ymssp.2026.114371",
       "title": "UNFIT monitoring of roller bearing degradation: A new event-based concept for early defect detection",
@@ -3079,6 +3203,25 @@
       "citedBy": 1,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.1088/1361-6501/ae693e"
+    },
+    {
+      "id": "W7161312109",
+      "doi": "10.21595/jve.2026.25850",
+      "title": "Fault diagnosis of automotive transmission bearings based on improved CNN and transformer",
+      "authors": [
+        "Zhaoming Huang",
+        "Xuhui Yang",
+        "Can Guo"
+      ],
+      "authorCount": 3,
+      "journal": "Journal of Vibroengineering",
+      "journalIssn": "1392-8716",
+      "year": 2026,
+      "date": "2026-05-15",
+      "versionStatus": "published",
+      "citedBy": 0,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.21595/jve.2026.25850"
     },
     {
       "id": "W7160988924",
@@ -3436,6 +3579,24 @@
       "url": "https://doi.org/10.3390/vibration9020028"
     },
     {
+      "id": "W7154240409",
+      "doi": "10.3390/electronics15081631",
+      "title": "Rolling Bearing Acoustic-Vibration Fusion Fault Diagnosis Based on Heterogeneous Modal Perception and Knowledge Distillation",
+      "authors": [
+        "Jing Huang",
+        "Jiaen Tong"
+      ],
+      "authorCount": 2,
+      "journal": "Electronics",
+      "journalIssn": "2079-9292",
+      "year": 2026,
+      "date": "2026-04-14",
+      "versionStatus": "published",
+      "citedBy": 6,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.3390/electronics15081631"
+    },
+    {
       "id": "W7153120571",
       "doi": "10.1038/s41598-026-42592-y",
       "title": "Comparative analysis of deep learning algorithms for rolling element bearing fault classification under variable loads and speeds",
@@ -3495,6 +3656,25 @@
       "url": "https://doi.org/10.3390/machines14040412"
     },
     {
+      "id": "W7151484145",
+      "doi": "10.24423/engtrans.2026.3649",
+      "title": "A Small-Sample Fault Diagnosis Method for Rolling Bearings Based on Balanced Distribution Adaptation and Support Vector Machine",
+      "authors": [
+        "Dong Chen",
+        "Mingshan Zhang",
+        "Yaguang Gao"
+      ],
+      "authorCount": 3,
+      "journal": "Engineering Transactions",
+      "journalIssn": "0867-888X",
+      "year": 2026,
+      "date": "2026-04-07",
+      "versionStatus": "published",
+      "citedBy": 0,
+      "oaStatus": "diamond",
+      "url": "https://doi.org/10.24423/engtrans.2026.3649"
+    },
+    {
       "id": "W7151395683",
       "doi": "10.1038/s41598-026-47235-w",
       "title": "ITDFNet: a multi-dimensional fusion image and temporal dual-branch network for bearing fault diagnosis",
@@ -3550,6 +3730,26 @@
       "citedBy": 1,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines14040388"
+    },
+    {
+      "id": "W7161173696",
+      "doi": "10.12422/j.issn.1672-6952.2026.02.007",
+      "title": "KAN⁃Transformer Fault Diagnosis Method for Rotating Machinery Bearings Based on Physical Attention Mechanism",
+      "authors": [
+        "Kui Zhang",
+        "Yongfei YAN",
+        "Xingang WANG",
+        "Yun YANG"
+      ],
+      "authorCount": 4,
+      "journal": "Journal of Liaoning University of Petroleum & Chemical Technology",
+      "journalIssn": "1672-6952",
+      "year": 2026,
+      "date": "2026-04-01",
+      "versionStatus": "published",
+      "citedBy": 0,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.12422/j.issn.1672-6952.2026.02.007"
     },
     {
       "id": "W7147422382",
@@ -4001,6 +4201,27 @@
       "url": "https://doi.org/10.21595/jve.2026.25842"
     },
     {
+      "id": "W7131633028",
+      "doi": "10.3390/electronics15050950",
+      "title": "Fault Diagnosis of Rolling Bearings Based on VMD-NR Modal Decomposition and Multi-Feature Fusion",
+      "authors": [
+        "Ziheng Li",
+        "Jiadong Sun",
+        "Deji Chen",
+        "Pei Shi",
+        "Xiu’e Su"
+      ],
+      "authorCount": 5,
+      "journal": "Electronics",
+      "journalIssn": "2079-9292",
+      "year": 2026,
+      "date": "2026-02-26",
+      "versionStatus": "published",
+      "citedBy": 4,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.3390/electronics15050950"
+    },
+    {
       "id": "W7131287614",
       "doi": "10.21595/jve.2026.25314",
       "title": "Lightweight rolling bearing fault diagnosis via dense connectivity and adaptive soft thresholding",
@@ -4346,6 +4567,27 @@
       "url": "https://doi.org/10.3390/app16031407"
     },
     {
+      "id": "W7126231866",
+      "doi": "10.71146/kjmr810",
+      "title": "NOVEL APPROACH FOR FAULT DIAGNOSIS OF HIGH-SPEED TRAIN BEARINGS USING TRANSFORMER MODELS OPTIMIZED BY AQUILA OPTIMIZER AND LIGHT GRADIENT BOOSTING MACHINE",
+      "authors": [
+        "Ali Nawaz Sanjrani",
+        "Asad Raza",
+        "Nouman Qadeer Soomro",
+        "Zahid",
+        "Attaullah Narejo"
+      ],
+      "authorCount": 5,
+      "journal": "Kashf Journal of Multidisciplinary Research",
+      "journalIssn": "3007-1992",
+      "year": 2026,
+      "date": "2026-01-28",
+      "versionStatus": "published",
+      "citedBy": 0,
+      "oaStatus": "hybrid",
+      "url": "https://doi.org/10.71146/kjmr810"
+    },
+    {
       "id": "W7125526685",
       "doi": "10.1007/s00170-025-17349-y",
       "title": "Real-time intelligent bearing fault diagnosis based on dual path three-folded residual network",
@@ -4427,6 +4669,28 @@
       "citedBy": 7,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1016/j.cjme.2025.100204"
+    },
+    {
+      "id": "W7123363178",
+      "doi": "10.3390/machines14010092",
+      "title": "Fault Diagnosis of Gearbox Bearings Based on Multi-Feature Fusion Dual-Channel CNN-Transformer-CAM",
+      "authors": [
+        "Lihai Chen",
+        "Yonghui He",
+        "Ao Tan",
+        "Xiaolong Bai",
+        "Zhenshui Li",
+        "Xiaoqiang Wang"
+      ],
+      "authorCount": 6,
+      "journal": "Machines",
+      "journalIssn": "2075-1702",
+      "year": 2026,
+      "date": "2026-01-13",
+      "versionStatus": "published",
+      "citedBy": 4,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.3390/machines14010092"
     },
     {
       "id": "W7123361575",
@@ -4521,7 +4785,7 @@
         "Xingkui Zhang"
       ],
       "authorCount": 5,
-      "journal": "Computers, materials & continua/Computers, materials & continua (Print)",
+      "journal": "Computers, Materials & Continua",
       "journalIssn": "1546-2218",
       "year": 2026,
       "date": "2026-01-01",
@@ -4694,7 +4958,7 @@
         "Yıldırım ÖZÜPAK"
       ],
       "authorCount": 3,
-      "journal": "Computers, materials & continua/Computers, materials & continua (Print)",
+      "journal": "Computers, Materials & Continua",
       "journalIssn": "1546-2218",
       "year": 2026,
       "date": "2026-01-01",
@@ -4827,6 +5091,43 @@
       "citedBy": 1,
       "oaStatus": "diamond",
       "url": "https://doi.org/10.1504/ijsise.2026.152504"
+    },
+    {
+      "id": "W7221026322",
+      "doi": "10.18178/ijmerr.15.5.514-528",
+      "title": "A Few-shot Learning Based Light-weight Deep Learning Model for Detecting Bearing Crack Size Using Vibration Sensor Data",
+      "authors": [
+        "Farhan Md. Siraj",
+        "Syed Tasnimul Karim Ayon",
+        "Mahe Zabin",
+        "Jia Uddin"
+      ],
+      "authorCount": 4,
+      "journal": "International Journal of Mechanical Engineering and Robotics Research",
+      "journalIssn": "2278-0149",
+      "year": 2026,
+      "date": "2026-01-01",
+      "versionStatus": "published",
+      "citedBy": 0,
+      "oaStatus": "diamond",
+      "url": "https://doi.org/10.18178/ijmerr.15.5.514-528"
+    },
+    {
+      "id": "W7251131223",
+      "doi": "10.14270/ijce2026.a00271.9",
+      "title": "LSTM-SP-RF: A Dual-stream Feature Fusion and Comparative Study for Bearing Fault Diagnosis",
+      "authors": [
+        "Mahmud Ebrahim Assen"
+      ],
+      "authorCount": 1,
+      "journal": "International Journal of Comprehensive Engineering",
+      "journalIssn": "2186-2656",
+      "year": 2026,
+      "date": "2026-01-01",
+      "versionStatus": "published",
+      "citedBy": 0,
+      "oaStatus": "bronze",
+      "url": "https://doi.org/10.14270/ijce2026.a00271.9"
     },
     {
       "id": "W7203953795",
@@ -6257,7 +6558,7 @@
       "year": 2025,
       "date": "2025-10-02",
       "versionStatus": "published",
-      "citedBy": 33,
+      "citedBy": 34,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines13100902"
     },
@@ -6468,6 +6769,24 @@
       "url": "https://doi.org/10.3390/a18090576"
     },
     {
+      "id": "W4415140917",
+      "doi": "10.54097/01avec07",
+      "title": "Application of Transformer Based on Escape Optimization Algorithm to the Faulty Bearing Classification Problem",
+      "authors": [
+        "Zhangqi Song",
+        "Chenlu Zhao"
+      ],
+      "authorCount": 2,
+      "journal": "Highlights in Science Engineering and Technology",
+      "journalIssn": "2791-0210",
+      "year": 2025,
+      "date": "2025-09-08",
+      "versionStatus": "published",
+      "citedBy": 0,
+      "oaStatus": "diamond",
+      "url": "https://doi.org/10.54097/01avec07"
+    },
+    {
       "id": "W4414071651",
       "doi": "10.1177/14759217251363600",
       "title": "An interpretable transfer learning method for bearing diagnosis across different systems, faults, and signal types",
@@ -6631,6 +6950,45 @@
       "url": "https://doi.org/10.1016/j.array.2025.100498"
     },
     {
+      "id": "W4413779595",
+      "doi": "10.3390/s25175338",
+      "title": "Fault Diagnosis of Rolling Bearings Based on HFMD and Dual-Branch Parallel Network Under Acoustic Signals",
+      "authors": [
+        "Hengdi Wang",
+        "Haokui Wang",
+        "Jizhan Xie"
+      ],
+      "authorCount": 3,
+      "journal": "Sensors",
+      "journalIssn": "1424-8220",
+      "year": 2025,
+      "date": "2025-08-28",
+      "versionStatus": "published",
+      "citedBy": 9,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.3390/s25175338"
+    },
+    {
+      "id": "W4413757659",
+      "doi": "10.3390/pr13092742",
+      "title": "Fault Diagnosis of Rolling Bearing Acoustic Signal Under Strong Noise Based on WAA-FMD and LGAF-Swin Transformer",
+      "authors": [
+        "Hengdi Wang",
+        "H. F. Wang",
+        "Jizhan Xie",
+        "Zikui Ma"
+      ],
+      "authorCount": 4,
+      "journal": "Processes",
+      "journalIssn": "2227-9717",
+      "year": 2025,
+      "date": "2025-08-27",
+      "versionStatus": "published",
+      "citedBy": 6,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.3390/pr13092742"
+    },
+    {
       "id": "W4413477607",
       "doi": "10.21595/jve.2025.24934",
       "title": "Bearing fault diagnosis based on multi-scale spectral images and convolutional neural network",
@@ -6650,6 +7008,27 @@
       "citedBy": 16,
       "oaStatus": "gold",
       "url": "https://doi.org/10.21595/jve.2025.24934"
+    },
+    {
+      "id": "W4413308376",
+      "doi": "10.3390/machines13080737",
+      "title": "A Comparative Study of Time–Frequency Representations for Bearing and Rotating Fault Diagnosis Using Vision Transformer",
+      "authors": [
+        "Ahmet Orhan",
+        "Nikolay Yordanov",
+        "Merve Ertarğın",
+        "Marin Zhilevski",
+        "Mikho Mikhov"
+      ],
+      "authorCount": 5,
+      "journal": "Machines",
+      "journalIssn": "2075-1702",
+      "year": 2025,
+      "date": "2025-08-19",
+      "versionStatus": "published",
+      "citedBy": 44,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.3390/machines13080737"
     },
     {
       "id": "W4413316024",
@@ -7068,6 +7447,23 @@
       "url": "https://doi.org/10.1088/2631-8695/ade849"
     },
     {
+      "id": "W4413402218",
+      "doi": "10.54097/qfj5xs82",
+      "title": "Intelligent Fault Diagnosis Method for Rolling Bearings Based on SSA-CNN-Transformer",
+      "authors": [
+        "Jinyuan Hu"
+      ],
+      "authorCount": 1,
+      "journal": "Highlights in Science Engineering and Technology",
+      "journalIssn": "2791-0210",
+      "year": 2025,
+      "date": "2025-07-02",
+      "versionStatus": "published",
+      "citedBy": 0,
+      "oaStatus": "diamond",
+      "url": "https://doi.org/10.54097/qfj5xs82"
+    },
+    {
       "id": "W4411868859",
       "doi": "10.1038/s41598-025-04620-1",
       "title": "Bearing fault diagnosis for variable operating conditions based on KAN convolution and dual branch fusion attention",
@@ -7329,6 +7725,29 @@
       "citedBy": 3,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.1088/1361-6501/addf69"
+    },
+    {
+      "id": "W4411057630",
+      "doi": "10.3390/s25113571",
+      "title": "Remaining Useful Life Prediction for Rolling Bearings Based on TCN–Transformer Networks Using Vibration Signals",
+      "authors": [
+        "Xiaochao Jin",
+        "Yaping Vera Ji",
+        "Shiteng Li",
+        "Kaiming Lv",
+        "Jiabin Xu",
+        "Haonan Jiang",
+        "Shengnan Fu"
+      ],
+      "authorCount": 7,
+      "journal": "Sensors",
+      "journalIssn": "1424-8220",
+      "year": 2025,
+      "date": "2025-06-05",
+      "versionStatus": "published",
+      "citedBy": 48,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.3390/s25113571"
     },
     {
       "id": "W4411048313",
@@ -7756,7 +8175,7 @@
       "year": 2025,
       "date": "2025-05-05",
       "versionStatus": "published",
-      "citedBy": 20,
+      "citedBy": 21,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1038/s41598-025-00573-7"
     },
@@ -8104,7 +8523,7 @@
         "Hoang Thi Yen"
       ],
       "authorCount": 5,
-      "journal": "International Journal of Power Electronics and Drive Systems/International Journal of Electrical and Computer Engineering",
+      "journal": "International Journal of Electrical and Computer Engineering",
       "journalIssn": "2722-256X",
       "year": 2025,
       "date": "2025-04-01",
@@ -8112,6 +8531,29 @@
       "citedBy": 3,
       "oaStatus": "diamond",
       "url": "https://doi.org/10.11591/ijece.v15i2.pp1656-1669"
+    },
+    {
+      "id": "W4409030453",
+      "doi": "10.3390/machines13040287",
+      "title": "Research on Fault Diagnosis of UAV Rotor Motor Bearings Based on WPT-CEEMD-CNN-LSTM",
+      "authors": [
+        "Xianyi Shang",
+        "Wei Li",
+        "Fang Yuan",
+        "Haifeng Zhi",
+        "Zhilong Gao",
+        "Min Guo",
+        "Bo Xin"
+      ],
+      "authorCount": 7,
+      "journal": "Machines",
+      "journalIssn": "2075-1702",
+      "year": 2025,
+      "date": "2025-03-31",
+      "versionStatus": "published",
+      "citedBy": 28,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.3390/machines13040287"
     },
     {
       "id": "W4408918749",
@@ -8226,6 +8668,26 @@
       "citedBy": 20,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s25072023"
+    },
+    {
+      "id": "W4408778437",
+      "doi": "10.1038/s41598-025-92838-4",
+      "title": "An intelligent fault diagnosis model for bearings with adaptive hyperparameter tuning in multi-condition and limited sample scenarios",
+      "authors": [
+        "Jianqiao Li",
+        "Zhihao Huang",
+        "Liang Jiang",
+        "Yonghong Zhang"
+      ],
+      "authorCount": 4,
+      "journal": "Scientific Reports",
+      "journalIssn": "2045-2322",
+      "year": 2025,
+      "date": "2025-03-24",
+      "versionStatus": "published",
+      "citedBy": 15,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.1038/s41598-025-92838-4"
     },
     {
       "id": "W4408534938",
@@ -8841,6 +9303,29 @@
       "url": "https://doi.org/10.21595/jve.2024.24621"
     },
     {
+      "id": "W4406672308",
+      "doi": "10.3390/math13030334",
+      "title": "Hybrid CNN-BiLSTM-MHSA Model for Accurate Fault Diagnosis of Rotor Motor Bearings",
+      "authors": [
+        "Zi-Zhen Yang",
+        "Wei Li",
+        "Fang Yuan",
+        "Haifeng Zhi",
+        "Min Guo",
+        "Bo Xin",
+        "Zhilong Gao"
+      ],
+      "authorCount": 7,
+      "journal": "Mathematics",
+      "journalIssn": "2227-7390",
+      "year": 2025,
+      "date": "2025-01-21",
+      "versionStatus": "published",
+      "citedBy": 35,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.3390/math13030334"
+    },
+    {
       "id": "W4406743361",
       "doi": "10.54097/ax9dcm05",
       "title": "Rolling Bearing Fault Diagnosis Based on CBAM-WDCNN",
@@ -9015,7 +9500,7 @@
         "Wenzhuo Zhao"
       ],
       "authorCount": 6,
-      "journal": "Computers, materials & continua/Computers, materials & continua (Print)",
+      "journal": "Computers, Materials & Continua",
       "journalIssn": "1546-2218",
       "year": 2025,
       "date": "2025-01-01",
@@ -9023,6 +9508,27 @@
       "citedBy": 31,
       "oaStatus": "diamond",
       "url": "https://doi.org/10.32604/cmc.2025.062625"
+    },
+    {
+      "id": "W4413344144",
+      "doi": "10.1109/access.2025.3600235",
+      "title": "GAN-Based Data Augmentation for Fault Diagnosis and Prognosis of Rolling Bearings: A Literature Review",
+      "authors": [
+        "Md. Sulyman Islam Sifat",
+        "Md Alamgir Kabir",
+        "M. M. Manjurul Islam",
+        "Atiq Ur Rehman",
+        "Amine Bermak"
+      ],
+      "authorCount": 5,
+      "journal": "IEEE Access",
+      "journalIssn": "2169-3536",
+      "year": 2025,
+      "date": "2025-01-01",
+      "versionStatus": "published",
+      "citedBy": 26,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.1109/access.2025.3600235"
     },
     {
       "id": "W4408542481",
@@ -9094,7 +9600,7 @@
         "Zhaozhe Zhou"
       ],
       "authorCount": 4,
-      "journal": "Computers, materials & continua/Computers, materials & continua (Print)",
+      "journal": "Computers, Materials & Continua",
       "journalIssn": "1546-2218",
       "year": 2025,
       "date": "2025-01-01",
@@ -9159,7 +9665,7 @@
         "Yu Jiong Gu"
       ],
       "authorCount": 5,
-      "journal": "Computers, materials & continua/Computers, materials & continua (Print)",
+      "journal": "Computers, Materials & Continua",
       "journalIssn": "1546-2218",
       "year": 2025,
       "date": "2025-01-01",
@@ -9210,6 +9716,27 @@
       "citedBy": 9,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2025.3548693"
+    },
+    {
+      "id": "W4412885852",
+      "doi": "10.32604/cmc.2025.068157",
+      "title": "A Causal-Transformer Based Meta-Learning Method for Few-Shot Fault Diagnosis in CNC Machine Tool Bearings",
+      "authors": [
+        "Youlong Lyu",
+        "Ying Chu",
+        "Qingpeng Qiu",
+        "Jie Zhang",
+        "Jutao Guo"
+      ],
+      "authorCount": 5,
+      "journal": "Computers, Materials & Continua",
+      "journalIssn": "1546-2218",
+      "year": 2025,
+      "date": "2025-01-01",
+      "versionStatus": "published",
+      "citedBy": 8,
+      "oaStatus": "diamond",
+      "url": "https://doi.org/10.32604/cmc.2025.068157"
     },
     {
       "id": "W4413359342",
@@ -9417,6 +9944,27 @@
       "citedBy": 3,
       "oaStatus": "gold",
       "url": "https://doi.org/10.23977/jeis.2025.100210"
+    },
+    {
+      "id": "W4414201971",
+      "doi": "10.1590/1679-7825/e8697",
+      "title": "An improved CS - Transformer for fault diagnosis of rotating machinery bearings under strong noise conditions",
+      "authors": [
+        "Xinxin Li",
+        "Jian Tang",
+        "Jing Zhang",
+        "Pengfei Pang",
+        "Yinchuan Hou"
+      ],
+      "authorCount": 5,
+      "journal": "Latin American Journal of Solids and Structures",
+      "journalIssn": "1679-7817",
+      "year": 2025,
+      "date": "2025-01-01",
+      "versionStatus": "published",
+      "citedBy": 1,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.1590/1679-7825/e8697"
     },
     {
       "id": "W4413554929",
@@ -10576,6 +11124,27 @@
       "url": "https://doi.org/10.1016/j.eswa.2024.125137"
     },
     {
+      "id": "W4401613089",
+      "doi": "10.3390/s24165285",
+      "title": "A Novel Intelligent Fault Diagnosis Method for Bearings with Multi-Source Data and Improved GASA",
+      "authors": [
+        "Qingming Hu",
+        "Xinjie Fu",
+        "Yanqi Guan",
+        "Qingtao Wu",
+        "Shang Liu"
+      ],
+      "authorCount": 5,
+      "journal": "Sensors",
+      "journalIssn": "1424-8220",
+      "year": 2024,
+      "date": "2024-08-15",
+      "versionStatus": "published",
+      "citedBy": 9,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.3390/s24165285"
+    },
+    {
       "id": "W4401592248",
       "doi": "10.1007/s13042-024-02319-9",
       "title": "The impact of random parameter distribution on RVFL model performance in bearing fault diagnosis",
@@ -10739,7 +11308,7 @@
       "year": 2024,
       "date": "2024-07-26",
       "versionStatus": "published",
-      "citedBy": 49,
+      "citedBy": 50,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s24154855"
     },
@@ -11163,6 +11732,25 @@
       "citedBy": 40,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines12060373"
+    },
+    {
+      "id": "W4398781923",
+      "doi": "10.3390/s24113384",
+      "title": "The Fault Diagnosis of Rolling Bearings Is Conducted by Employing a Dual-Branch Convolutional Capsule Neural Network",
+      "authors": [
+        "Wanjie Lu",
+        "Jieyu Liu",
+        "Fanhao Lin"
+      ],
+      "authorCount": 3,
+      "journal": "Sensors",
+      "journalIssn": "1424-8220",
+      "year": 2024,
+      "date": "2024-05-24",
+      "versionStatus": "published",
+      "citedBy": 11,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.3390/s24113384"
     },
     {
       "id": "W4398783918",
@@ -11815,7 +12403,7 @@
         "Issam Harida"
       ],
       "authorCount": 3,
-      "journal": "International Journal of Power Electronics and Drive Systems/International Journal of Electrical and Computer Engineering",
+      "journal": "International Journal of Electrical and Computer Engineering",
       "journalIssn": "2722-256X",
       "year": 2024,
       "date": "2024-03-01",
@@ -12078,6 +12666,24 @@
       "url": "https://doi.org/10.3934/mbe.2024105"
     },
     {
+      "id": "W4391031219",
+      "doi": "10.47869/tcsj.75.1.1",
+      "title": "Fault classification of the rolling bearing based on minimax entropy domain adaption augmented with signal generation algorithm",
+      "authors": [
+        "Van Trang Phung",
+        "Nguyen Thanh Lich"
+      ],
+      "authorCount": 2,
+      "journal": "The Transport and Communications Science Journal",
+      "journalIssn": "1859-2724",
+      "year": 2024,
+      "date": "2024-01-15",
+      "versionStatus": "published",
+      "citedBy": 0,
+      "oaStatus": "diamond",
+      "url": "https://doi.org/10.47869/tcsj.75.1.1"
+    },
+    {
       "id": "W4390629112",
       "doi": "10.1016/j.ymssp.2023.111077",
       "title": "A novel drum-shaped metastructure aided weak signal enhancement method for bearing fault diagnosis",
@@ -12123,6 +12729,24 @@
       "citedBy": 62,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2024.3380438"
+    },
+    {
+      "id": "W4397013298",
+      "doi": "10.32604/cmc.2024.049665",
+      "title": "Fault Diagnosis Method of Rolling Bearing Based on MSCNN-LSTM",
+      "authors": [
+        "Chunming Wu",
+        "Shupeng Zheng"
+      ],
+      "authorCount": 2,
+      "journal": "Computers, Materials & Continua",
+      "journalIssn": "1546-2218",
+      "year": 2024,
+      "date": "2024-01-01",
+      "versionStatus": "published",
+      "citedBy": 50,
+      "oaStatus": "diamond",
+      "url": "https://doi.org/10.32604/cmc.2024.049665"
     },
     {
       "id": "W4401327937",
@@ -12177,7 +12801,7 @@
       "year": 2024,
       "date": "2024-01-01",
       "versionStatus": "published",
-      "citedBy": 42,
+      "citedBy": 43,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2024.3357113"
     },
@@ -12336,6 +12960,29 @@
       "url": "https://doi.org/10.1109/access.2024.3381618"
     },
     {
+      "id": "W4392669380",
+      "doi": "10.32604/sdhm.2023.041522",
+      "title": "Intelligent Fault Diagnosis Method of Rolling Bearings Based on Transfer Residual Swin Transformer with Shifted Windows",
+      "authors": [
+        "Haomiao Wang",
+        "Jinxi Wang",
+        "Qingmei Sui",
+        "Faye Zhang",
+        "Yibin Li",
+        "Mingshun Jiang",
+        "Phanasindh Paitekul"
+      ],
+      "authorCount": 7,
+      "journal": "Structural durability & health monitoring",
+      "journalIssn": "1930-2983",
+      "year": 2024,
+      "date": "2024-01-01",
+      "versionStatus": "published",
+      "citedBy": 17,
+      "oaStatus": "diamond",
+      "url": "https://doi.org/10.32604/sdhm.2023.041522"
+    },
+    {
       "id": "W4389903308",
       "doi": "10.32604/cmes.2023.031360",
       "title": "Bearing Fault Diagnosis Based on Deep Discriminative Adversarial Domain Adaptation Neural Networks",
@@ -12360,6 +13007,27 @@
       "url": "https://doi.org/10.32604/cmes.2023.031360"
     },
     {
+      "id": "W4401507715",
+      "doi": "10.1109/access.2024.3441232",
+      "title": "A Lightweight Rolling Bearing Fault Diagnosis Method Based on Multiscale Depth-Wise Separable Convolutions and Network Pruning",
+      "authors": [
+        "Qingming Hu",
+        "Xinjie Fu",
+        "Dandan Sun",
+        "Donghui Xu",
+        "Yanqi Guan"
+      ],
+      "authorCount": 5,
+      "journal": "IEEE Access",
+      "journalIssn": "2169-3536",
+      "year": 2024,
+      "date": "2024-01-01",
+      "versionStatus": "published",
+      "citedBy": 16,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.1109/access.2024.3441232"
+    },
+    {
       "id": "W4392824364",
       "doi": "10.1109/access.2024.3375400",
       "title": "Rolling Bearing Fault Diagnosis Using Deep Transfer Learning Based on Joint Generalized Sliced Wasserstein Distance",
@@ -12379,27 +13047,6 @@
       "citedBy": 16,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2024.3375400"
-    },
-    {
-      "id": "W4401507715",
-      "doi": "10.1109/access.2024.3441232",
-      "title": "A Lightweight Rolling Bearing Fault Diagnosis Method Based on Multiscale Depth-Wise Separable Convolutions and Network Pruning",
-      "authors": [
-        "Qingming Hu",
-        "Xinjie Fu",
-        "Dandan Sun",
-        "Donghui Xu",
-        "Yanqi Guan"
-      ],
-      "authorCount": 5,
-      "journal": "IEEE Access",
-      "journalIssn": "2169-3536",
-      "year": 2024,
-      "date": "2024-01-01",
-      "versionStatus": "published",
-      "citedBy": 15,
-      "oaStatus": "gold",
-      "url": "https://doi.org/10.1109/access.2024.3441232"
     },
     {
       "id": "W4391993351",
@@ -12615,6 +13262,27 @@
       "citedBy": 3,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1155/2024/7262611"
+    },
+    {
+      "id": "W4405777121",
+      "doi": "10.62756/jmsi.1674-8042.2024055",
+      "title": "Fault diagnosis method of AC motor rolling bearing based on heterogeneous data fusion of current and infrared image",
+      "authors": [
+        "Peijin Liu",
+        "Zichen GUO",
+        "HE Lin",
+        "Dongyang Yan",
+        "Xiangrui ZHANG"
+      ],
+      "authorCount": 5,
+      "journal": "Journal of Measurement Science and Instrumentation",
+      "journalIssn": "1674-8042",
+      "year": 2024,
+      "date": "2024-01-01",
+      "versionStatus": "published",
+      "citedBy": 1,
+      "oaStatus": "diamond",
+      "url": "https://doi.org/10.62756/jmsi.1674-8042.2024055"
     },
     {
       "id": "W4393053396",
@@ -12883,6 +13551,26 @@
       "citedBy": 1,
       "oaStatus": "diamond",
       "url": "https://doi.org/10.62051/kvmd5645"
+    },
+    {
+      "id": "W4389538225",
+      "doi": "10.3390/fractalfract7120875",
+      "title": "The Early Diagnosis of Rolling Bearings’ Faults Using Fractional Fourier Transform Information Fusion and a Lightweight Neural Network",
+      "authors": [
+        "Fengyun Xie",
+        "Gang Li",
+        "Chengjie Song",
+        "Minghua Song"
+      ],
+      "authorCount": 4,
+      "journal": "Fractal and Fractional",
+      "journalIssn": "2504-3110",
+      "year": 2023,
+      "date": "2023-12-10",
+      "versionStatus": "published",
+      "citedBy": 17,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.3390/fractalfract7120875"
     },
     {
       "id": "W4389274728",
@@ -13346,6 +14034,27 @@
       "citedBy": 16,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.1088/1361-6501/acf23d"
+    },
+    {
+      "id": "W4386542125",
+      "doi": "10.3390/s23187764",
+      "title": "Intelligent Fault Diagnosis of Rolling Element Bearings Based on Modified AlexNet",
+      "authors": [
+        "Mohammad Mohiuddin",
+        "Md. Saiful Islam",
+        "Shirajul Islam",
+        "Md Sipon Miah",
+        "Mingbo Niu"
+      ],
+      "authorCount": 5,
+      "journal": "Sensors",
+      "journalIssn": "1424-8220",
+      "year": 2023,
+      "date": "2023-09-08",
+      "versionStatus": "published",
+      "citedBy": 36,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.3390/s23187764"
     },
     {
       "id": "W4386541736",
@@ -13887,6 +14596,26 @@
       "url": "https://doi.org/10.3390/data8070115"
     },
     {
+      "id": "W4382403155",
+      "doi": "10.3390/app13137593",
+      "title": "Fault Diagnosis Method of Rolling Bearing Based on CBAM_ResNet and ACON Activation Function",
+      "authors": [
+        "Haihua Qin",
+        "Jiafang Pan",
+        "Jian Li",
+        "Faguo Huang"
+      ],
+      "authorCount": 4,
+      "journal": "Applied Sciences",
+      "journalIssn": "2076-3417",
+      "year": 2023,
+      "date": "2023-06-27",
+      "versionStatus": "published",
+      "citedBy": 15,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.3390/app13137593"
+    },
+    {
       "id": "W4382280213",
       "doi": "10.3390/electronics12132826",
       "title": "Novelty Detection and Fault Diagnosis Method for Bearing Faults Based on the Hybrid Deep Autoencoder Network",
@@ -14108,6 +14837,30 @@
       "citedBy": 28,
       "oaStatus": "diamond",
       "url": "https://doi.org/10.37965/jdmd.2023.260"
+    },
+    {
+      "id": "W4379800196",
+      "doi": "10.3390/machines11060632",
+      "title": "Accurate Recognition Method for Rolling Bearing Failure of Mine Hoist in Strong Noise Environment",
+      "authors": [
+        "Chunyang Liu",
+        "Yuxuan Ban",
+        "Hongyu Li",
+        "Nan Guo",
+        "Xiqiang Ma",
+        "Fang Yang",
+        "Xin Sui",
+        "Yan Huang"
+      ],
+      "authorCount": 8,
+      "journal": "Machines",
+      "journalIssn": "2075-1702",
+      "year": 2023,
+      "date": "2023-06-06",
+      "versionStatus": "published",
+      "citedBy": 12,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.3390/machines11060632"
     },
     {
       "id": "W4379386219",
@@ -14533,6 +15286,26 @@
       "url": "https://doi.org/10.3390/s23063157"
     },
     {
+      "id": "W4323565748",
+      "doi": "10.3390/app13063413",
+      "title": "A Novel Fault Diagnosis of a Rolling Bearing Method Based on Variational Mode Decomposition and an Artificial Neural Network",
+      "authors": [
+        "Xiaobei Liang",
+        "Jinyong Yao",
+        "Weifang Zhang",
+        "Yanrong Wang"
+      ],
+      "authorCount": 4,
+      "journal": "Applied Sciences",
+      "journalIssn": "2076-3417",
+      "year": 2023,
+      "date": "2023-03-08",
+      "versionStatus": "published",
+      "citedBy": 31,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.3390/app13063413"
+    },
+    {
       "id": "W4318035654",
       "doi": "10.1088/1361-6501/acb609",
       "title": "A recursive multi-head graph attention residual network for high-speed train wheelset bearing fault diagnosis",
@@ -14634,7 +15407,7 @@
       "year": 2023,
       "date": "2023-02-17",
       "versionStatus": "published",
-      "citedBy": 23,
+      "citedBy": 24,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines11020304"
     },
@@ -15187,7 +15960,7 @@
         "Xiaorui Wang"
       ],
       "authorCount": 6,
-      "journal": "Computers, materials & continua/Computers, materials & continua (Print)",
+      "journal": "Computers, Materials & Continua",
       "journalIssn": "1546-2218",
       "year": 2023,
       "date": "2023-01-01",
@@ -15903,6 +16676,26 @@
       "url": "https://doi.org/10.1016/j.knosys.2022.110070"
     },
     {
+      "id": "W4307711558",
+      "doi": "10.1177/00202940221092109",
+      "title": "Rolling bearing intelligent fault diagnosis method based on IPSO-WCNN",
+      "authors": [
+        "Ronghua Chen",
+        "Yingkui Gu",
+        "Kuan Wu",
+        "Cheng Li"
+      ],
+      "authorCount": 4,
+      "journal": "Measurement and Control",
+      "journalIssn": "0020-2940",
+      "year": 2022,
+      "date": "2022-10-28",
+      "versionStatus": "published",
+      "citedBy": 11,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.1177/00202940221092109"
+    },
+    {
       "id": "W4307195077",
       "doi": "10.1088/1361-6501/ac9078",
       "title": "Bearing fault diagnosis method using a spatio-temporal neural network based on feature transfer learning",
@@ -16004,7 +16797,7 @@
       "year": 2022,
       "date": "2022-10-18",
       "versionStatus": "published",
-      "citedBy": 19,
+      "citedBy": 20,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines10100948"
     },
@@ -16623,8 +17416,8 @@
       "year": 2022,
       "date": "2022-07-08",
       "versionStatus": "published",
-      "citedBy": 134,
-      "oaStatus": "bronze",
+      "citedBy": 135,
+      "oaStatus": "green",
       "url": "https://doi.org/10.1016/j.measurement.2022.111597"
     },
     {
@@ -16832,6 +17625,29 @@
       "citedBy": 19,
       "oaStatus": "green",
       "url": "https://doi.org/10.1016/j.measurement.2022.111499"
+    },
+    {
+      "id": "W4281762392",
+      "doi": "10.1177/14613484221104639",
+      "title": "Fault diagnosis of rolling bearing based on singular spectrum analysis and wide convolution kernel neural network",
+      "authors": [
+        "Rui Zhu",
+        "Mingxin Wang",
+        "Siyu Xu",
+        "Kai Li",
+        "Qingpeng Han",
+        "Xin Tong",
+        "Keyuan He"
+      ],
+      "authorCount": 7,
+      "journal": "Journal of low frequency noise, vibration and active control",
+      "journalIssn": "0263-0923",
+      "year": 2022,
+      "date": "2022-05-30",
+      "versionStatus": "published",
+      "citedBy": 20,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.1177/14613484221104639"
     },
     {
       "id": "W4281721937",
@@ -17073,7 +17889,7 @@
       "year": 2022,
       "date": "2022-04-26",
       "versionStatus": "published",
-      "citedBy": 56,
+      "citedBy": 57,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s22093314"
     },
@@ -17159,6 +17975,26 @@
       "citedBy": 43,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.1088/1361-6501/ac57ef"
+    },
+    {
+      "id": "W4220666519",
+      "doi": "10.3390/s22072490",
+      "title": "Condition Monitoring of Ball Bearings Based on Machine Learning with Synthetically Generated Data",
+      "authors": [
+        "Matthias Kahr",
+        "Gabor Kovács",
+        "Markus Loinig",
+        "H. Brückl"
+      ],
+      "authorCount": 4,
+      "journal": "Sensors",
+      "journalIssn": "1424-8220",
+      "year": 2022,
+      "date": "2022-03-24",
+      "versionStatus": "published",
+      "citedBy": 45,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.3390/s22072490"
     },
     {
       "id": "W4229019115",
@@ -17526,7 +18362,7 @@
         "Mengyu Chang"
       ],
       "authorCount": 4,
-      "journal": "Computers, materials & continua/Computers, materials & continua (Print)",
+      "journal": "Computers, Materials & Continua",
       "journalIssn": "1546-2218",
       "year": 2022,
       "date": "2022-01-01",
