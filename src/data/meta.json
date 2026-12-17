@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-16T19:56:03Z",
-  "total": 919,
-  "windowStart": "2021-12-16",
-  "windowEnd": "2026-12-16",
-  "lastSuccessfulRunAt": "2026-12-16T19:56:03Z",
+  "generatedAt": "2026-12-17T12:59:40Z",
+  "total": 921,
+  "windowStart": "2021-12-17",
+  "windowEnd": "2026-12-17",
+  "lastSuccessfulRunAt": "2026-12-17T12:59:40Z",
   "years": [
     {
       "year": 2027,
@@ -11,7 +11,7 @@
     },
     {
       "year": 2026,
-      "count": 279
+      "count": 281
     },
     {
       "year": 2025,
@@ -53,7 +53,7 @@
     },
     {
       "name": "Measurement Science and Technology",
-      "count": 49
+      "count": 50
     },
     {
       "name": "Scientific Reports",
@@ -357,6 +357,10 @@
     },
     {
       "name": "Journal of Instrumentation",
+      "count": 2
+    },
+    {
+      "name": "Journal of low frequency noise, vibration and active control",
       "count": 2
     },
     {

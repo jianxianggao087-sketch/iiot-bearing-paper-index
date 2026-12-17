@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-16T19:56:03Z",
-  "windowStart": "2021-12-16",
-  "total": 919,
+  "generatedAt": "2026-12-17T12:59:40Z",
+  "windowStart": "2021-12-17",
+  "total": 921,
   "papers": [
     {
       "id": "W7221752236",
@@ -24,6 +24,47 @@
       "citedBy": 0,
       "oaStatus": "diamond",
       "url": "https://doi.org/10.32604/cmc.2026.089325"
+    },
+    {
+      "id": "W7252619436",
+      "doi": "10.1177/14613484261517566",
+      "title": "Interactive dynamic multi-scale network with cross-scale feature exchange for vibration-based bearing fault diagnosis",
+      "authors": [
+        "Yifei Li",
+        "Menghan Chen",
+        "Bing Li",
+        "Yuxuan Zhang",
+        "Suhang Yang",
+        "Yuchen Lu"
+      ],
+      "authorCount": 6,
+      "journal": "Journal of low frequency noise, vibration and active control",
+      "journalIssn": "0263-0923",
+      "year": 2026,
+      "date": "2026-12-16",
+      "versionStatus": "published",
+      "citedBy": 0,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.1177/14613484261517566"
+    },
+    {
+      "id": "W7252441146",
+      "doi": "10.1088/1361-6501/aecec2",
+      "title": "Q-MERCR: Qwen-guided multi-evidence robust correlation reasoning for noise-robust bearing fault diagnosis",
+      "authors": [
+        "Xiongrong Deng",
+        "Xiaoqin Tan",
+        "Quansi Huang"
+      ],
+      "authorCount": 3,
+      "journal": "Measurement Science and Technology",
+      "journalIssn": "0957-0233",
+      "year": 2026,
+      "date": "2026-12-15",
+      "versionStatus": "published",
+      "citedBy": 0,
+      "oaStatus": "bronze",
+      "url": "https://doi.org/10.1088/1361-6501/aecec2"
     },
     {
       "id": "W7252453162",
@@ -2592,7 +2633,7 @@
       "year": 2026,
       "date": "2026-07-08",
       "versionStatus": "published",
-      "citedBy": 60,
+      "citedBy": 61,
       "oaStatus": "hybrid",
       "url": "https://doi.org/10.1016/j.ymssp.2026.114640"
     },
@@ -4644,7 +4685,7 @@
       "year": 2026,
       "date": "2026-01-30",
       "versionStatus": "published",
-      "citedBy": 11,
+      "citedBy": 12,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/app16031407"
     },
@@ -5819,7 +5860,7 @@
       "year": 2025,
       "date": "2025-12-04",
       "versionStatus": "published",
-      "citedBy": 5,
+      "citedBy": 6,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/instruments9040033"
     },
@@ -6040,7 +6081,7 @@
       "year": 2025,
       "date": "2025-11-23",
       "versionStatus": "published",
-      "citedBy": 13,
+      "citedBy": 14,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/app152312431"
     },
@@ -6062,7 +6103,7 @@
       "year": 2025,
       "date": "2025-11-20",
       "versionStatus": "published",
-      "citedBy": 7,
+      "citedBy": 9,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/e27111178"
     },
@@ -6259,7 +6300,7 @@
       "year": 2025,
       "date": "2025-10-29",
       "versionStatus": "published",
-      "citedBy": 12,
+      "citedBy": 13,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1038/s41598-025-21665-4"
     },
@@ -6474,7 +6515,7 @@
       "year": 2025,
       "date": "2025-10-17",
       "versionStatus": "published",
-      "citedBy": 11,
+      "citedBy": 12,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines13100960"
     },
@@ -6573,7 +6614,7 @@
       "year": 2025,
       "date": "2025-10-07",
       "versionStatus": "published",
-      "citedBy": 35,
+      "citedBy": 36,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1038/s41598-025-22683-y"
     },
@@ -6926,7 +6967,7 @@
       "year": 2025,
       "date": "2025-09-03",
       "versionStatus": "published",
-      "citedBy": 6,
+      "citedBy": 7,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/sym17091438"
     },
@@ -7394,7 +7435,7 @@
       "year": 2025,
       "date": "2025-07-20",
       "versionStatus": "published",
-      "citedBy": 22,
+      "citedBy": 23,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1038/s41598-025-12533-2"
     },
@@ -7784,7 +7825,7 @@
       "year": 2025,
       "date": "2025-06-14",
       "versionStatus": "published",
-      "citedBy": 41,
+      "citedBy": 42,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1016/j.mlwa.2025.100682"
     },
@@ -8012,7 +8053,7 @@
       "year": 2025,
       "date": "2025-05-28",
       "versionStatus": "published",
-      "citedBy": 50,
+      "citedBy": 51,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1038/s41598-025-02439-4"
     },
@@ -8341,7 +8382,7 @@
       "year": 2025,
       "date": "2025-04-25",
       "versionStatus": "published",
-      "citedBy": 115,
+      "citedBy": 116,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s25092712"
     },
@@ -8549,7 +8590,7 @@
       "year": 2025,
       "date": "2025-04-10",
       "versionStatus": "published",
-      "citedBy": 89,
+      "citedBy": 91,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1038/s41598-025-95895-x"
     },
@@ -8847,7 +8888,7 @@
       "year": 2025,
       "date": "2025-03-07",
       "versionStatus": "published",
-      "citedBy": 23,
+      "citedBy": 24,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines13030216"
     },
@@ -9427,6 +9468,26 @@
       "url": "https://doi.org/10.54097/ax9dcm05"
     },
     {
+      "id": "W4406639428",
+      "doi": "10.3390/app15020921",
+      "title": "MCRCNet: A Bearing Fault Diagnosis Method for Unknown Faults Based on Transfer Learning",
+      "authors": [
+        "Guangyuan Xu",
+        "Ruifeng Guo",
+        "Zhenyu Yin",
+        "Feiqing Zhang"
+      ],
+      "authorCount": 4,
+      "journal": "Applied Sciences",
+      "journalIssn": "2076-3417",
+      "year": 2025,
+      "date": "2025-01-18",
+      "versionStatus": "published",
+      "citedBy": 6,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.3390/app15020921"
+    },
+    {
       "id": "W4406618146",
       "doi": "10.3390/act14010039",
       "title": "Normalization-Guided and Gradient-Weighted Unsupervised Domain Adaptation Network for Transfer Diagnosis of Rolling Bearing Faults Under Class Imbalance",
@@ -9444,26 +9505,6 @@
       "citedBy": 6,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/act14010039"
-    },
-    {
-      "id": "W4406639428",
-      "doi": "10.3390/app15020921",
-      "title": "MCRCNet: A Bearing Fault Diagnosis Method for Unknown Faults Based on Transfer Learning",
-      "authors": [
-        "Guangyuan Xu",
-        "Ruifeng Guo",
-        "Zhenyu Yin",
-        "Feiqing Zhang"
-      ],
-      "authorCount": 4,
-      "journal": "Applied Sciences",
-      "journalIssn": "2076-3417",
-      "year": 2025,
-      "date": "2025-01-18",
-      "versionStatus": "published",
-      "citedBy": 5,
-      "oaStatus": "gold",
-      "url": "https://doi.org/10.3390/app15020921"
     },
     {
       "id": "W4406347354",
@@ -9522,7 +9563,7 @@
       "year": 2025,
       "date": "2025-01-08",
       "versionStatus": "published",
-      "citedBy": 25,
+      "citedBy": 26,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s25020325"
     },
@@ -10322,7 +10363,7 @@
       "year": 2024,
       "date": "2024-12-17",
       "versionStatus": "published",
-      "citedBy": 74,
+      "citedBy": 75,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines12120927"
     },
@@ -10786,7 +10827,7 @@
       "year": 2024,
       "date": "2024-10-19",
       "versionStatus": "published",
-      "citedBy": 3,
+      "citedBy": 4,
       "oaStatus": "gold",
       "url": "https://doi.org/10.17531/ein/194673"
     },
@@ -10904,7 +10945,7 @@
       "year": 2024,
       "date": "2024-09-30",
       "versionStatus": "published",
-      "citedBy": 7,
+      "citedBy": 8,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.20855/ijav.2024.29.32064"
     },
@@ -11307,7 +11348,7 @@
       "year": 2024,
       "date": "2024-08-07",
       "versionStatus": "published",
-      "citedBy": 7,
+      "citedBy": 8,
       "oaStatus": "green",
       "url": "https://doi.org/10.1177/14759217241261926"
     },
@@ -11711,7 +11752,7 @@
       "year": 2024,
       "date": "2024-06-19",
       "versionStatus": "published",
-      "citedBy": 62,
+      "citedBy": 64,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s24123967"
     },
@@ -11956,7 +11997,7 @@
       "year": 2024,
       "date": "2024-04-23",
       "versionStatus": "published",
-      "citedBy": 22,
+      "citedBy": 23,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s24092674"
     },
@@ -12166,7 +12207,7 @@
       "year": 2024,
       "date": "2024-03-25",
       "versionStatus": "published",
-      "citedBy": 13,
+      "citedBy": 14,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/act13040121"
     },
@@ -12883,7 +12924,7 @@
       "year": 2024,
       "date": "2024-01-01",
       "versionStatus": "published",
-      "citedBy": 43,
+      "citedBy": 44,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2024.3357113"
     },
@@ -13208,6 +13249,28 @@
       "url": "https://doi.org/10.1016/j.ifacol.2024.07.309"
     },
     {
+      "id": "W4404596032",
+      "doi": "10.3934/era.2024292",
+      "title": "Resnet-1DCNN-REA bearing fault diagnosis method based on multi-source and multi-modal information fusion",
+      "authors": [
+        "Xu Chen",
+        "Wenbing Chang",
+        "Yongxiang Li",
+        "Zhao He",
+        "Xiang Ma",
+        "Shenghan Zhou"
+      ],
+      "authorCount": 6,
+      "journal": "Electronic Research Archive",
+      "journalIssn": "2688-1594",
+      "year": 2024,
+      "date": "2024-01-01",
+      "versionStatus": "published",
+      "citedBy": 8,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.3934/era.2024292"
+    },
+    {
       "id": "W4402155198",
       "doi": "10.1155/2024/9263724",
       "title": "Bearing Fault Diagnosis under Transient Conditions: Using Variational Mode Decomposition and the Symmetrized Dot Pattern‐Based Convolutional Neural Network Model",
@@ -13226,28 +13289,6 @@
       "citedBy": 8,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1155/2024/9263724"
-    },
-    {
-      "id": "W4404596032",
-      "doi": "10.3934/era.2024292",
-      "title": "Resnet-1DCNN-REA bearing fault diagnosis method based on multi-source and multi-modal information fusion",
-      "authors": [
-        "Xu Chen",
-        "Wenbing Chang",
-        "Yongxiang Li",
-        "Zhao He",
-        "Xiang Ma",
-        "Shenghan Zhou"
-      ],
-      "authorCount": 6,
-      "journal": "Electronic Research Archive",
-      "journalIssn": "2688-1594",
-      "year": 2024,
-      "date": "2024-01-01",
-      "versionStatus": "published",
-      "citedBy": 7,
-      "oaStatus": "gold",
-      "url": "https://doi.org/10.3934/era.2024292"
     },
     {
       "id": "W4400770593",
@@ -13546,7 +13587,7 @@
       "year": 2023,
       "date": "2023-12-16",
       "versionStatus": "published",
-      "citedBy": 65,
+      "citedBy": 66,
       "oaStatus": "hybrid",
       "url": "https://doi.org/10.1016/j.engappai.2023.107690"
     },
@@ -14216,7 +14257,7 @@
       "year": 2023,
       "date": "2023-08-30",
       "versionStatus": "published",
-      "citedBy": 19,
+      "citedBy": 20,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/e25091278"
     },
@@ -14561,7 +14602,7 @@
       "year": 2023,
       "date": "2023-07-17",
       "versionStatus": "published",
-      "citedBy": 48,
+      "citedBy": 49,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines11070746"
     },
@@ -14732,7 +14773,7 @@
       "year": 2023,
       "date": "2023-06-25",
       "versionStatus": "published",
-      "citedBy": 23,
+      "citedBy": 24,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s23135897"
     },
@@ -15489,7 +15530,7 @@
       "year": 2023,
       "date": "2023-02-17",
       "versionStatus": "published",
-      "citedBy": 24,
+      "citedBy": 25,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines11020304"
     },
@@ -15509,7 +15550,7 @@
       "year": 2023,
       "date": "2023-02-13",
       "versionStatus": "published",
-      "citedBy": 27,
+      "citedBy": 28,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines11020279"
     },
@@ -15680,7 +15721,7 @@
       "year": 2023,
       "date": "2023-01-01",
       "versionStatus": "published",
-      "citedBy": 504,
+      "citedBy": 507,
       "oaStatus": "hybrid",
       "url": "https://doi.org/10.1016/j.aei.2023.101877"
     },
@@ -17154,7 +17195,7 @@
       "year": 2022,
       "date": "2022-09-14",
       "versionStatus": "published",
-      "citedBy": 21,
+      "citedBy": 22,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/e24091295"
     },
@@ -17336,7 +17377,7 @@
       "year": 2022,
       "date": "2022-08-03",
       "versionStatus": "published",
-      "citedBy": 65,
+      "citedBy": 66,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s22155793"
     },
@@ -17930,7 +17971,7 @@
       "year": 2022,
       "date": "2022-05-04",
       "versionStatus": "published",
-      "citedBy": 58,
+      "citedBy": 59,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/en15093340"
     },
