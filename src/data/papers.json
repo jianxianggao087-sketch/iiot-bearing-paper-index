@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-17T16:38:27Z",
-  "windowStart": "2021-12-17",
-  "total": 921,
+  "generatedAt": "2026-12-18T12:42:03Z",
+  "windowStart": "2021-12-18",
+  "total": 922,
   "papers": [
     {
       "id": "W7221752236",
@@ -24,6 +24,24 @@
       "citedBy": 0,
       "oaStatus": "diamond",
       "url": "https://doi.org/10.32604/cmc.2026.089325"
+    },
+    {
+      "id": "W7252686551",
+      "doi": "10.3390/en19246208",
+      "title": "Shaft Voltage and Bearing Currents in Statically Excited Turbo-Generators: A Critical Review of Coupling Mechanisms, Field Evidence, and Mitigation",
+      "authors": [
+        "Katudi Oupa Mailula",
+        "Akshay Kumar Saha"
+      ],
+      "authorCount": 2,
+      "journal": "Energies",
+      "journalIssn": "1996-1073",
+      "year": 2026,
+      "date": "2026-12-17",
+      "versionStatus": "published",
+      "citedBy": 0,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.3390/en19246208"
     },
     {
       "id": "W7252619436",
@@ -2252,6 +2270,30 @@
       "url": "https://doi.org/10.3390/s26154890"
     },
     {
+      "id": "W7201950875",
+      "doi": "10.28991/esj-2026-010-04-09",
+      "title": "Fault Signature Maps: A Signal-Level Explainable Artificial Intelligence Framework for Bearing Fault Diagnosis",
+      "authors": [
+        "Toto Suharto",
+        "Kadarsah Suryadi",
+        "Bermawi Priyatna Iskandar",
+        "Bambang Riyanto Trilaksono",
+        "Dito Eka Cahya",
+        "Thomhert Suprapto Siadari",
+        "Ekki Rinaldi",
+        "Andreas Tjendra"
+      ],
+      "authorCount": 8,
+      "journal": "Emerging Science Journal",
+      "journalIssn": "2610-9182",
+      "year": 2026,
+      "date": "2026-08-01",
+      "versionStatus": "published",
+      "citedBy": 1,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.28991/esj-2026-010-04-09"
+    },
+    {
       "id": "W7196923113",
       "doi": "10.19678/j.issn.1000-3428.0070483",
       "title": "Bearing Fault Diagnosis Based on Multiple-Constraint Modal-Invariant Graph Convolutional Fusion Network",
@@ -2331,30 +2373,6 @@
       "citedBy": 0,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.1088/1361-665x/ae8f91"
-    },
-    {
-      "id": "W7201950875",
-      "doi": "10.28991/esj-2026-010-04-09",
-      "title": "Fault Signature Maps: A Signal-Level Explainable Artificial Intelligence Framework for Bearing Fault Diagnosis",
-      "authors": [
-        "Toto Suharto",
-        "Kadarsah Suryadi",
-        "Bermawi Priyatna Iskandar",
-        "Bambang Riyanto Trilaksono",
-        "Dito Eka Cahya",
-        "Thomhert Suprapto Siadari",
-        "Ekki Rinaldi",
-        "Andreas Tjendra"
-      ],
-      "authorCount": 8,
-      "journal": "Emerging Science Journal",
-      "journalIssn": "2610-9182",
-      "year": 2026,
-      "date": "2026-08-01",
-      "versionStatus": "published",
-      "citedBy": 0,
-      "oaStatus": "gold",
-      "url": "https://doi.org/10.28991/esj-2026-010-04-09"
     },
     {
       "id": "W7202172782",
@@ -2633,7 +2651,7 @@
       "year": 2026,
       "date": "2026-07-08",
       "versionStatus": "published",
-      "citedBy": 61,
+      "citedBy": 62,
       "oaStatus": "hybrid",
       "url": "https://doi.org/10.1016/j.ymssp.2026.114640"
     },
@@ -2925,7 +2943,7 @@
       "authors": [
         "Mohd Sufian Othman",
         "Mohd Syahril Ramadhan Mohd Saufi",
-        "M. Salman Leong",
+        "Mohd Salman Leong",
         "Zair Asrar Ahmad"
       ],
       "authorCount": 4,
@@ -3179,7 +3197,7 @@
       "year": 2026,
       "date": "2026-05-28",
       "versionStatus": "published",
-      "citedBy": 0,
+      "citedBy": 1,
       "oaStatus": "diamond",
       "url": "https://doi.org/10.31763/ijrcs.v6i3.2811"
     },
@@ -3245,7 +3263,7 @@
       "year": 2026,
       "date": "2026-05-22",
       "versionStatus": "published",
-      "citedBy": 4,
+      "citedBy": 5,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s26113288"
     },
@@ -3534,7 +3552,7 @@
       "year": 2026,
       "date": "2026-04-29",
       "versionStatus": "published",
-      "citedBy": 0,
+      "citedBy": 1,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1038/s41598-026-50621-z"
     },
@@ -4302,7 +4320,7 @@
       "year": 2026,
       "date": "2026-02-28",
       "versionStatus": "published",
-      "citedBy": 3,
+      "citedBy": 4,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1016/j.fraope.2026.100553"
     },
@@ -4665,7 +4683,7 @@
       "year": 2026,
       "date": "2026-01-31",
       "versionStatus": "published",
-      "citedBy": 4,
+      "citedBy": 5,
       "oaStatus": "hybrid",
       "url": "https://doi.org/10.18280/jesa.590101"
     },
@@ -4685,7 +4703,7 @@
       "year": 2026,
       "date": "2026-01-30",
       "versionStatus": "published",
-      "citedBy": 12,
+      "citedBy": 13,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/app16031407"
     },
@@ -4718,7 +4736,7 @@
         "Wei Ren Sia",
         "Mohd Syahril Ramadhan Mohd Saufi",
         "M. Firdaus Isham",
-        "M. Salman Leong"
+        "Mohd Salman Leong"
       ],
       "authorCount": 4,
       "journal": "The International Journal of Advanced Manufacturing Technology",
@@ -4943,7 +4961,7 @@
       "title": "Effective Variable‐Speed Bearing Fault Diagnosis From Motor Current Signals Using Kurtosis‐Guided VMD and Multi‐Branch Convolutional Neural Network",
       "authors": [
         "DJELLOULI Seyyid Ahmed",
-        "M. Djeddi",
+        "Mounir Djeddi",
         "Aissa Kheldoun",
         "Nima Khosravi",
         "Adel Oubelaid"
@@ -6180,7 +6198,7 @@
       "year": 2025,
       "date": "2025-11-12",
       "versionStatus": "published",
-      "citedBy": 21,
+      "citedBy": 22,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s25226920"
     },
@@ -6400,7 +6418,7 @@
       "title": "A Review on Rolling Bearing Fault Diagnosis Techniques based on Deep Learning",
       "authors": [
         "Tao Zhang",
-        "Y. Yu",
+        "Yang Yu",
         "Lianhai Wang",
         "Shaoda Wang"
       ],
@@ -6614,7 +6632,7 @@
       "year": 2025,
       "date": "2025-10-07",
       "versionStatus": "published",
-      "citedBy": 36,
+      "citedBy": 37,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1038/s41598-025-22683-y"
     },
@@ -7138,7 +7156,7 @@
       "title": "A Comparative Study of Time–Frequency Representations for Bearing and Rotating Fault Diagnosis Using Vision Transformer",
       "authors": [
         "Ahmet Orhan",
-        "Nikolay Yordanov",
+        "Nikolay Y. Yordanov",
         "Merve Ertarğın",
         "Marin Zhilevski",
         "Mikho Mikhov"
@@ -7296,7 +7314,7 @@
       "year": 2025,
       "date": "2025-08-06",
       "versionStatus": "published",
-      "citedBy": 4,
+      "citedBy": 5,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/fractalfract9080515"
     },
@@ -8260,7 +8278,7 @@
       "year": 2025,
       "date": "2025-05-09",
       "versionStatus": "published",
-      "citedBy": 45,
+      "citedBy": 46,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1038/s41598-025-99346-5"
     },
@@ -9044,7 +9062,7 @@
         "Alexandre Mauricio",
         "Toby Verwimp",
         "Wim Desmet",
-        "Konstantinos Gryllias"
+        "Konstantinos C. Gryllias"
       ],
       "authorCount": 6,
       "journal": "Mechanical Systems and Signal Processing",
@@ -9232,7 +9250,7 @@
       "year": 2025,
       "date": "2025-02-01",
       "versionStatus": "published",
-      "citedBy": 109,
+      "citedBy": 110,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1063/5.0255451"
     },
@@ -9381,7 +9399,7 @@
       "year": 2025,
       "date": "2025-01-26",
       "versionStatus": "published",
-      "citedBy": 12,
+      "citedBy": 13,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s25030752"
     },
@@ -9468,6 +9486,25 @@
       "url": "https://doi.org/10.54097/ax9dcm05"
     },
     {
+      "id": "W4406618146",
+      "doi": "10.3390/act14010039",
+      "title": "Normalization-Guided and Gradient-Weighted Unsupervised Domain Adaptation Network for Transfer Diagnosis of Rolling Bearing Faults Under Class Imbalance",
+      "authors": [
+        "Hao Luo",
+        "Xinyue Wang",
+        "Li Zhang"
+      ],
+      "authorCount": 3,
+      "journal": "Actuators",
+      "journalIssn": "2076-0825",
+      "year": 2025,
+      "date": "2025-01-18",
+      "versionStatus": "published",
+      "citedBy": 7,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.3390/act14010039"
+    },
+    {
       "id": "W4406639428",
       "doi": "10.3390/app15020921",
       "title": "MCRCNet: A Bearing Fault Diagnosis Method for Unknown Faults Based on Transfer Learning",
@@ -9486,25 +9523,6 @@
       "citedBy": 6,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/app15020921"
-    },
-    {
-      "id": "W4406618146",
-      "doi": "10.3390/act14010039",
-      "title": "Normalization-Guided and Gradient-Weighted Unsupervised Domain Adaptation Network for Transfer Diagnosis of Rolling Bearing Faults Under Class Imbalance",
-      "authors": [
-        "Hao Luo",
-        "Xinyue Wang",
-        "Li Zhang"
-      ],
-      "authorCount": 3,
-      "journal": "Actuators",
-      "journalIssn": "2076-0825",
-      "year": 2025,
-      "date": "2025-01-18",
-      "versionStatus": "published",
-      "citedBy": 6,
-      "oaStatus": "gold",
-      "url": "https://doi.org/10.3390/act14010039"
     },
     {
       "id": "W4406347354",
@@ -9661,7 +9679,7 @@
         "Presley Aduwenye",
         "Charles Nutakor",
         "Lassi Roininen",
-        "Jussi Sopanen"
+        "Jussi T. Sopanen"
       ],
       "authorCount": 4,
       "journal": "IEEE Access",
@@ -10183,7 +10201,7 @@
       "year": 2024,
       "date": "2024-12-30",
       "versionStatus": "published",
-      "citedBy": 20,
+      "citedBy": 21,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1038/s41598-024-83315-5"
     },
@@ -10468,7 +10486,7 @@
       "year": 2024,
       "date": "2024-12-07",
       "versionStatus": "published",
-      "citedBy": 19,
+      "citedBy": 20,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s24237831"
     },
@@ -11531,7 +11549,7 @@
       "year": 2024,
       "date": "2024-07-11",
       "versionStatus": "published",
-      "citedBy": 18,
+      "citedBy": 19,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1080/08839514.2024.2378270"
     },
@@ -11624,7 +11642,7 @@
       "title": "Application of multi-label convolutional neural networks on enhancement of reliability of classification, a case study on bearing fault diagnostics",
       "authors": [
         "Atabak Mostafavi",
-        "A. Friedmann"
+        "Andreas Friedmann"
       ],
       "authorCount": 2,
       "journal": "e-Journal of Nondestructive Testing",
@@ -11752,7 +11770,7 @@
       "year": 2024,
       "date": "2024-06-19",
       "versionStatus": "published",
-      "citedBy": 64,
+      "citedBy": 65,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s24123967"
     },
@@ -12393,7 +12411,7 @@
       "year": 2024,
       "date": "2024-03-08",
       "versionStatus": "published",
-      "citedBy": 45,
+      "citedBy": 46,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s24061758"
     },
@@ -12942,7 +12960,7 @@
       "year": 2024,
       "date": "2024-01-01",
       "versionStatus": "published",
-      "citedBy": 40,
+      "citedBy": 41,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2024.3355268"
     },
@@ -13291,6 +13309,25 @@
       "url": "https://doi.org/10.1155/2024/9263724"
     },
     {
+      "id": "W4405907145",
+      "doi": "10.1109/access.2024.3520624",
+      "title": "Contextual Knowledge-Informed Deep Domain Generalization for Bearing Fault Diagnosis",
+      "authors": [
+        "Adam Lundström",
+        "Mattias O’Nils",
+        "Faisal Z. Qureshi"
+      ],
+      "authorCount": 3,
+      "journal": "IEEE Access",
+      "journalIssn": "2169-3536",
+      "year": 2024,
+      "date": "2024-01-01",
+      "versionStatus": "published",
+      "citedBy": 6,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.1109/access.2024.3520624"
+    },
+    {
       "id": "W4400770593",
       "doi": "10.1109/access.2024.3430512",
       "title": "LiteFDNet: A Lightweight Network for Current Sensor-Based Bearing Fault Diagnosis",
@@ -13331,25 +13368,6 @@
       "citedBy": 5,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2024.3424476"
-    },
-    {
-      "id": "W4405907145",
-      "doi": "10.1109/access.2024.3520624",
-      "title": "Contextual Knowledge-Informed Deep Domain Generalization for Bearing Fault Diagnosis",
-      "authors": [
-        "Adam Lundström",
-        "Mattias O’Nils",
-        "Faisal Z. Qureshi"
-      ],
-      "authorCount": 3,
-      "journal": "IEEE Access",
-      "journalIssn": "2169-3536",
-      "year": 2024,
-      "date": "2024-01-01",
-      "versionStatus": "published",
-      "citedBy": 5,
-      "oaStatus": "gold",
-      "url": "https://doi.org/10.1109/access.2024.3520624"
     },
     {
       "id": "W4402677230",
@@ -13811,7 +13829,7 @@
       "year": 2023,
       "date": "2023-11-21",
       "versionStatus": "published",
-      "citedBy": 55,
+      "citedBy": 56,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s23239311"
     },
@@ -14350,7 +14368,7 @@
       "title": "Instantaneous Square Current Signal Analysis for Motors Using Vision Transformer for the Fault Diagnosis of Rolling Bearings",
       "authors": [
         "Fei Chen",
-        "Xin Zhou",
+        "Xin Maizie Zhou",
         "Binbin Xu",
         "Zheng Rong Yang",
         "Zege Qu"
@@ -14566,7 +14584,7 @@
       "year": 2023,
       "date": "2023-07-24",
       "versionStatus": "published",
-      "citedBy": 50,
+      "citedBy": 51,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s23146645"
     },
@@ -14602,7 +14620,7 @@
       "year": 2023,
       "date": "2023-07-17",
       "versionStatus": "published",
-      "citedBy": 49,
+      "citedBy": 50,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines11070746"
     },
@@ -15145,7 +15163,7 @@
       "year": 2023,
       "date": "2023-05-10",
       "versionStatus": "published",
-      "citedBy": 13,
+      "citedBy": 14,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/su15107836"
     },
@@ -15385,7 +15403,7 @@
       "year": 2023,
       "date": "2023-03-31",
       "versionStatus": "published",
-      "citedBy": 100,
+      "citedBy": 101,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1038/s41598-023-32369-y"
     },
@@ -15489,7 +15507,7 @@
       "year": 2023,
       "date": "2023-02-26",
       "versionStatus": "published",
-      "citedBy": 415,
+      "citedBy": 417,
       "oaStatus": "green",
       "url": "https://doi.org/10.1016/j.ress.2023.109186"
     },
@@ -15595,7 +15613,7 @@
       "year": 2023,
       "date": "2023-02-07",
       "versionStatus": "accepted",
-      "citedBy": 119,
+      "citedBy": 120,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.1016/j.ymssp.2023.110171"
     },
@@ -15721,7 +15739,7 @@
       "year": 2023,
       "date": "2023-01-01",
       "versionStatus": "published",
-      "citedBy": 507,
+      "citedBy": 508,
       "oaStatus": "hybrid",
       "url": "https://doi.org/10.1016/j.aei.2023.101877"
     },
@@ -15766,7 +15784,7 @@
       "year": 2023,
       "date": "2023-01-01",
       "versionStatus": "published",
-      "citedBy": 120,
+      "citedBy": 121,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2023.3283466"
     },
@@ -16161,7 +16179,7 @@
       "year": 2022,
       "date": "2022-12-30",
       "versionStatus": "published",
-      "citedBy": 34,
+      "citedBy": 35,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1007/s40747-022-00925-0"
     },
@@ -17133,7 +17151,7 @@
       "year": 2022,
       "date": "2022-09-27",
       "versionStatus": "published",
-      "citedBy": 10,
+      "citedBy": 11,
       "oaStatus": "hybrid",
       "url": "https://doi.org/10.1155/2022/8913859"
     },
@@ -17377,7 +17395,7 @@
       "year": 2022,
       "date": "2022-08-03",
       "versionStatus": "published",
-      "citedBy": 66,
+      "citedBy": 67,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s22155793"
     },
@@ -17611,7 +17629,7 @@
       "authors": [
         "Yılmaz Kaya",
         "Fatma Kuncan",
-        "H. Metin Ertunç"
+        "Hüseyin Metin Ertunç"
       ],
       "authorCount": 3,
       "journal": "TURKISH JOURNAL OF ELECTRICAL ENGINEERING & COMPUTER SCIENCES",
@@ -17639,7 +17657,7 @@
       "year": 2022,
       "date": "2022-07-01",
       "versionStatus": "published",
-      "citedBy": 28,
+      "citedBy": 29,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1063/5.0095530"
     },
@@ -17807,7 +17825,7 @@
       "year": 2022,
       "date": "2022-05-23",
       "versionStatus": "published",
-      "citedBy": 108,
+      "citedBy": 109,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s22103936"
     },
@@ -18012,7 +18030,7 @@
       "year": 2022,
       "date": "2022-04-26",
       "versionStatus": "published",
-      "citedBy": 57,
+      "citedBy": 58,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s22093314"
     },

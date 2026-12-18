@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-17T16:38:27Z",
-  "total": 921,
-  "windowStart": "2021-12-17",
-  "windowEnd": "2026-12-17",
-  "lastSuccessfulRunAt": "2026-12-17T16:38:27Z",
+  "generatedAt": "2026-12-18T12:42:03Z",
+  "total": 922,
+  "windowStart": "2021-12-18",
+  "windowEnd": "2026-12-18",
+  "lastSuccessfulRunAt": "2026-12-18T12:42:03Z",
   "years": [
     {
       "year": 2027,
@@ -11,7 +11,7 @@
     },
     {
       "year": 2026,
-      "count": 281
+      "count": 282
     },
     {
       "year": 2025,
@@ -88,15 +88,15 @@
       "count": 10
     },
     {
+      "name": "Energies",
+      "count": 10
+    },
+    {
       "name": "Symmetry",
       "count": 10
     },
     {
       "name": "Eksploatacja i Niezawodnosc - Maintenance and Reliability",
-      "count": 9
-    },
-    {
-      "name": "Energies",
       "count": 9
     },
     {
