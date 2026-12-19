@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T16:16:50Z",
-  "windowStart": "2021-12-18",
+  "generatedAt": "2026-12-19T12:01:34Z",
+  "windowStart": "2021-12-19",
   "total": 922,
   "papers": [
     {
@@ -24,6 +24,25 @@
       "citedBy": 0,
       "oaStatus": "diamond",
       "url": "https://doi.org/10.32604/cmc.2026.089325"
+    },
+    {
+      "id": "W7252837110",
+      "doi": "10.1007/s43926-026-00572-8",
+      "title": "A dual-modal edge AI framework for real-time surface inspection and bearing fault diagnosis in conveyor system",
+      "authors": [
+        "Devdutt Patel",
+        "Ashok Kumar Kumawat",
+        "Neem Sagar"
+      ],
+      "authorCount": 3,
+      "journal": "Discover Internet of Things",
+      "journalIssn": "2730-7239",
+      "year": 2026,
+      "date": "2026-12-18",
+      "versionStatus": "published",
+      "citedBy": 0,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.1007/s43926-026-00572-8"
     },
     {
       "id": "W7252686551",
@@ -2651,7 +2670,7 @@
       "year": 2026,
       "date": "2026-07-08",
       "versionStatus": "published",
-      "citedBy": 62,
+      "citedBy": 70,
       "oaStatus": "hybrid",
       "url": "https://doi.org/10.1016/j.ymssp.2026.114640"
     },
@@ -3572,7 +3591,7 @@
       "year": 2026,
       "date": "2026-04-28",
       "versionStatus": "published",
-      "citedBy": 4,
+      "citedBy": 5,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/app16094310"
     },
@@ -6080,7 +6099,7 @@
       "year": 2025,
       "date": "2025-11-24",
       "versionStatus": "published",
-      "citedBy": 5,
+      "citedBy": 6,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1038/s41598-025-25469-4"
     },
@@ -6428,7 +6447,7 @@
       "year": 2025,
       "date": "2025-10-23",
       "versionStatus": "published",
-      "citedBy": 3,
+      "citedBy": 4,
       "oaStatus": "diamond",
       "url": "https://doi.org/10.54691/a0vvv373"
     },
@@ -6845,7 +6864,7 @@
       "year": 2025,
       "date": "2025-09-19",
       "versionStatus": "published",
-      "citedBy": 8,
+      "citedBy": 9,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/electronics14183714"
     },
@@ -6886,7 +6905,7 @@
       "year": 2025,
       "date": "2025-09-16",
       "versionStatus": "published",
-      "citedBy": 20,
+      "citedBy": 21,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s25185758"
     },
@@ -7086,7 +7105,7 @@
       "year": 2025,
       "date": "2025-08-28",
       "versionStatus": "published",
-      "citedBy": 15,
+      "citedBy": 16,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1016/j.array.2025.100498"
     },
@@ -7146,7 +7165,7 @@
       "year": 2025,
       "date": "2025-08-24",
       "versionStatus": "published",
-      "citedBy": 16,
+      "citedBy": 17,
       "oaStatus": "gold",
       "url": "https://doi.org/10.21595/jve.2025.24934"
     },
@@ -7518,7 +7537,7 @@
       "year": 2025,
       "date": "2025-07-11",
       "versionStatus": "published",
-      "citedBy": 43,
+      "citedBy": 44,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s25144348"
     },
@@ -8071,7 +8090,7 @@
       "year": 2025,
       "date": "2025-05-28",
       "versionStatus": "published",
-      "citedBy": 51,
+      "citedBy": 52,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1038/s41598-025-02439-4"
     },
@@ -8174,7 +8193,7 @@
       "year": 2025,
       "date": "2025-05-21",
       "versionStatus": "published",
-      "citedBy": 17,
+      "citedBy": 18,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/electronics14102090"
     },
@@ -8608,7 +8627,7 @@
       "year": 2025,
       "date": "2025-04-10",
       "versionStatus": "published",
-      "citedBy": 91,
+      "citedBy": 92,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1038/s41598-025-95895-x"
     },
@@ -8692,7 +8711,7 @@
       "year": 2025,
       "date": "2025-03-31",
       "versionStatus": "published",
-      "citedBy": 28,
+      "citedBy": 29,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines13040287"
     },
@@ -9250,7 +9269,7 @@
       "year": 2025,
       "date": "2025-02-01",
       "versionStatus": "published",
-      "citedBy": 110,
+      "citedBy": 111,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1063/5.0255451"
     },
@@ -9360,7 +9379,7 @@
       "year": 2025,
       "date": "2025-01-27",
       "versionStatus": "published",
-      "citedBy": 38,
+      "citedBy": 39,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/electronics14030515"
     },
@@ -9462,7 +9481,7 @@
       "year": 2025,
       "date": "2025-01-21",
       "versionStatus": "published",
-      "citedBy": 35,
+      "citedBy": 36,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/math13030334"
     },
@@ -9672,6 +9691,25 @@
       "url": "https://doi.org/10.1109/access.2025.3600235"
     },
     {
+      "id": "W4411142926",
+      "doi": "10.1109/access.2025.3577672",
+      "title": "Bearing Fault Diagnosis in Induction Motors Using Low-Cost Triaxial ADXL355 Accelerometer and a Hybrid CWT-DCNN-LSTM Model",
+      "authors": [
+        "Muhammad Ahsan",
+        "José Rodríguez",
+        "Mohamed Abdelrahem"
+      ],
+      "authorCount": 3,
+      "journal": "IEEE Access",
+      "journalIssn": "2169-3536",
+      "year": 2025,
+      "date": "2025-01-01",
+      "versionStatus": "published",
+      "citedBy": 18,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.1109/access.2025.3577672"
+    },
+    {
       "id": "W4408542481",
       "doi": "10.1109/access.2025.3548549",
       "title": "Parameter-Based Transfer Learning for Bearing Fault Diagnosis Using Small Samples Under Variable Working Conditions",
@@ -9690,25 +9728,6 @@
       "citedBy": 18,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2025.3548549"
-    },
-    {
-      "id": "W4411142926",
-      "doi": "10.1109/access.2025.3577672",
-      "title": "Bearing Fault Diagnosis in Induction Motors Using Low-Cost Triaxial ADXL355 Accelerometer and a Hybrid CWT-DCNN-LSTM Model",
-      "authors": [
-        "Muhammad Ahsan",
-        "José Rodríguez",
-        "Mohamed Abdelrahem"
-      ],
-      "authorCount": 3,
-      "journal": "IEEE Access",
-      "journalIssn": "2169-3536",
-      "year": 2025,
-      "date": "2025-01-01",
-      "versionStatus": "published",
-      "citedBy": 17,
-      "oaStatus": "gold",
-      "url": "https://doi.org/10.1109/access.2025.3577672"
     },
     {
       "id": "W4409563519",
@@ -10320,7 +10339,7 @@
       "year": 2024,
       "date": "2024-12-20",
       "versionStatus": "published",
-      "citedBy": 17,
+      "citedBy": 18,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s24248157"
     },
@@ -10486,7 +10505,7 @@
       "year": 2024,
       "date": "2024-12-07",
       "versionStatus": "published",
-      "citedBy": 20,
+      "citedBy": 21,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s24237831"
     },
@@ -10587,7 +10606,7 @@
       "year": 2024,
       "date": "2024-11-25",
       "versionStatus": "published",
-      "citedBy": 43,
+      "citedBy": 44,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s24237516"
     },
@@ -10667,7 +10686,7 @@
       "year": 2024,
       "date": "2024-11-20",
       "versionStatus": "published",
-      "citedBy": 13,
+      "citedBy": 14,
       "oaStatus": "hybrid",
       "url": "https://doi.org/10.62177/jaet.v1i3.91"
     },
@@ -11069,7 +11088,7 @@
       "year": 2024,
       "date": "2024-09-13",
       "versionStatus": "published",
-      "citedBy": 22,
+      "citedBy": 23,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s24185952"
     },
@@ -11182,7 +11201,7 @@
       "year": 2024,
       "date": "2024-08-30",
       "versionStatus": "accepted",
-      "citedBy": 115,
+      "citedBy": 116,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.1016/j.sigpro.2024.109683"
     },
@@ -11241,7 +11260,7 @@
       "year": 2024,
       "date": "2024-08-24",
       "versionStatus": "published",
-      "citedBy": 96,
+      "citedBy": 97,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.1007/s11071-024-10157-1"
     },
@@ -11531,7 +11550,7 @@
       "year": 2024,
       "date": "2024-07-11",
       "versionStatus": "published",
-      "citedBy": 37,
+      "citedBy": 38,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/info15070399"
     },
@@ -11632,7 +11651,7 @@
       "year": 2024,
       "date": "2024-07-02",
       "versionStatus": "published",
-      "citedBy": 22,
+      "citedBy": 23,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/lubricants12070239"
     },
@@ -12015,7 +12034,7 @@
       "year": 2024,
       "date": "2024-04-23",
       "versionStatus": "published",
-      "citedBy": 23,
+      "citedBy": 24,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s24092674"
     },
@@ -12035,7 +12054,7 @@
       "year": 2024,
       "date": "2024-04-22",
       "versionStatus": "published",
-      "citedBy": 13,
+      "citedBy": 14,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/jphot.2024.3392392"
     },
@@ -12204,7 +12223,7 @@
       "year": 2024,
       "date": "2024-03-29",
       "versionStatus": "published",
-      "citedBy": 16,
+      "citedBy": 18,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/pr12040702"
     },
@@ -12269,7 +12288,7 @@
       "year": 2024,
       "date": "2024-03-23",
       "versionStatus": "published",
-      "citedBy": 31,
+      "citedBy": 32,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/app14072706"
     },
@@ -12411,7 +12430,7 @@
       "year": 2024,
       "date": "2024-03-08",
       "versionStatus": "published",
-      "citedBy": 46,
+      "citedBy": 47,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s24061758"
     },
@@ -12449,7 +12468,7 @@
       "year": 2024,
       "date": "2024-03-06",
       "versionStatus": "published",
-      "citedBy": 13,
+      "citedBy": 14,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1007/s44196-024-00414-x"
     },
@@ -12650,7 +12669,7 @@
       "year": 2024,
       "date": "2024-02-08",
       "versionStatus": "published",
-      "citedBy": 26,
+      "citedBy": 27,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/app14041384"
     },
@@ -12690,7 +12709,7 @@
       "year": 2024,
       "date": "2024-01-31",
       "versionStatus": "published",
-      "citedBy": 22,
+      "citedBy": 25,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/app14031198"
     },
@@ -12802,7 +12821,7 @@
       "year": 2024,
       "date": "2024-01-16",
       "versionStatus": "published",
-      "citedBy": 106,
+      "citedBy": 107,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3934/mbe.2024105"
     },
@@ -12845,7 +12864,7 @@
       "year": 2024,
       "date": "2024-01-05",
       "versionStatus": "published",
-      "citedBy": 39,
+      "citedBy": 40,
       "oaStatus": "green",
       "url": "https://doi.org/10.1016/j.ymssp.2023.111077"
     },
@@ -12867,7 +12886,7 @@
       "year": 2024,
       "date": "2024-01-01",
       "versionStatus": "published",
-      "citedBy": 62,
+      "citedBy": 63,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2024.3380438"
     },
@@ -12885,7 +12904,7 @@
       "year": 2024,
       "date": "2024-01-01",
       "versionStatus": "published",
-      "citedBy": 50,
+      "citedBy": 51,
       "oaStatus": "diamond",
       "url": "https://doi.org/10.32604/cmc.2024.049665"
     },
@@ -12911,6 +12930,24 @@
       "url": "https://doi.org/10.1109/access.2024.3438106"
     },
     {
+      "id": "W4391097125",
+      "doi": "10.1109/access.2024.3357113",
+      "title": "Fault Diagnosis Method for Bearing Based on Attention Mechanism and Multi-Scale Convolutional Neural Network",
+      "authors": [
+        "Qimin Shen",
+        "Zengqiang Zhang"
+      ],
+      "authorCount": 2,
+      "journal": "IEEE Access",
+      "journalIssn": "2169-3536",
+      "year": 2024,
+      "date": "2024-01-01",
+      "versionStatus": "published",
+      "citedBy": 45,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.1109/access.2024.3357113"
+    },
+    {
       "id": "W4396782799",
       "doi": "10.1109/access.2024.3399670",
       "title": "FaultFormer: Pretraining Transformers for Adaptable Bearing Fault Classification",
@@ -12927,24 +12964,6 @@
       "citedBy": 45,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2024.3399670"
-    },
-    {
-      "id": "W4391097125",
-      "doi": "10.1109/access.2024.3357113",
-      "title": "Fault Diagnosis Method for Bearing Based on Attention Mechanism and Multi-Scale Convolutional Neural Network",
-      "authors": [
-        "Qimin Shen",
-        "Zengqiang Zhang"
-      ],
-      "authorCount": 2,
-      "journal": "IEEE Access",
-      "journalIssn": "2169-3536",
-      "year": 2024,
-      "date": "2024-01-01",
-      "versionStatus": "published",
-      "citedBy": 44,
-      "oaStatus": "gold",
-      "url": "https://doi.org/10.1109/access.2024.3357113"
     },
     {
       "id": "W4390939288",
@@ -13035,7 +13054,7 @@
       "year": 2024,
       "date": "2024-01-01",
       "versionStatus": "published",
-      "citedBy": 27,
+      "citedBy": 29,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2024.3404968"
     },
@@ -13058,7 +13077,7 @@
       "year": 2024,
       "date": "2024-01-01",
       "versionStatus": "published",
-      "citedBy": 26,
+      "citedBy": 27,
       "oaStatus": "diamond",
       "url": "https://doi.org/10.32604/cmes.2024.054257"
     },
@@ -13076,7 +13095,7 @@
       "year": 2024,
       "date": "2024-01-01",
       "versionStatus": "published",
-      "citedBy": 22,
+      "citedBy": 23,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/ojies.2024.3417401"
     },
@@ -13349,6 +13368,24 @@
       "url": "https://doi.org/10.1109/access.2024.3430512"
     },
     {
+      "id": "W4402677230",
+      "doi": "10.1155/2024/3376733",
+      "title": "Hierarchical Deep Learning for Bearing Fault Detection in BLDC Motors Using Time‐Frequency Analysis",
+      "authors": [
+        "Ahmed K. Ali",
+        "Wathiq Rafa Abed"
+      ],
+      "authorCount": 2,
+      "journal": "Journal of Electrical and Computer Engineering",
+      "journalIssn": "2090-0147",
+      "year": 2024,
+      "date": "2024-01-01",
+      "versionStatus": "published",
+      "citedBy": 6,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.1155/2024/3376733"
+    },
+    {
       "id": "W4400409716",
       "doi": "10.1109/access.2024.3424476",
       "title": "Mixed Attention Network for Source-Free Domain Adaptation in Bearing Fault Diagnosis",
@@ -13368,24 +13405,6 @@
       "citedBy": 5,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2024.3424476"
-    },
-    {
-      "id": "W4402677230",
-      "doi": "10.1155/2024/3376733",
-      "title": "Hierarchical Deep Learning for Bearing Fault Detection in BLDC Motors Using Time‐Frequency Analysis",
-      "authors": [
-        "Ahmed K. Ali",
-        "Wathiq Rafa Abed"
-      ],
-      "authorCount": 2,
-      "journal": "Journal of Electrical and Computer Engineering",
-      "journalIssn": "2090-0147",
-      "year": 2024,
-      "date": "2024-01-01",
-      "versionStatus": "published",
-      "citedBy": 5,
-      "oaStatus": "gold",
-      "url": "https://doi.org/10.1155/2024/3376733"
     },
     {
       "id": "W4403872292",
@@ -13480,7 +13499,7 @@
       "year": 2023,
       "date": "2023-12-28",
       "versionStatus": "published",
-      "citedBy": 11,
+      "citedBy": 12,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines12010018"
     },
@@ -13544,7 +13563,7 @@
       "year": 2023,
       "date": "2023-12-25",
       "versionStatus": "published",
-      "citedBy": 31,
+      "citedBy": 33,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2023.3347345"
     },
@@ -13605,7 +13624,7 @@
       "year": 2023,
       "date": "2023-12-16",
       "versionStatus": "published",
-      "citedBy": 66,
+      "citedBy": 68,
       "oaStatus": "hybrid",
       "url": "https://doi.org/10.1016/j.engappai.2023.107690"
     },
@@ -13647,7 +13666,7 @@
       "year": 2023,
       "date": "2023-12-14",
       "versionStatus": "published",
-      "citedBy": 23,
+      "citedBy": 24,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines11121089"
     },
@@ -14255,7 +14274,7 @@
       "year": 2023,
       "date": "2023-08-31",
       "versionStatus": "published",
-      "citedBy": 10,
+      "citedBy": 11,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s23177567"
     },
@@ -14358,7 +14377,7 @@
       "year": 2023,
       "date": "2023-08-19",
       "versionStatus": "published",
-      "citedBy": 18,
+      "citedBy": 19,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/electronics12163515"
     },
@@ -14379,7 +14398,7 @@
       "year": 2023,
       "date": "2023-08-17",
       "versionStatus": "published",
-      "citedBy": 17,
+      "citedBy": 18,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/app13169349"
     },
@@ -14620,7 +14639,7 @@
       "year": 2023,
       "date": "2023-07-17",
       "versionStatus": "published",
-      "citedBy": 50,
+      "citedBy": 51,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines11070746"
     },
@@ -14732,7 +14751,7 @@
       "year": 2023,
       "date": "2023-06-28",
       "versionStatus": "published",
-      "citedBy": 21,
+      "citedBy": 22,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/data8070115"
     },
@@ -14929,7 +14948,7 @@
       "year": 2023,
       "date": "2023-06-10",
       "versionStatus": "published",
-      "citedBy": 26,
+      "citedBy": 27,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s23125487"
     },
@@ -15020,7 +15039,7 @@
       "year": 2023,
       "date": "2023-06-05",
       "versionStatus": "published",
-      "citedBy": 49,
+      "citedBy": 50,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s23115334"
     },
@@ -15058,7 +15077,7 @@
       "year": 2023,
       "date": "2023-05-28",
       "versionStatus": "published",
-      "citedBy": 9,
+      "citedBy": 10,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s23115134"
     },
@@ -15264,7 +15283,7 @@
       "year": 2023,
       "date": "2023-04-21",
       "versionStatus": "published",
-      "citedBy": 24,
+      "citedBy": 25,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/met13040822"
     },
@@ -15403,7 +15422,7 @@
       "year": 2023,
       "date": "2023-03-31",
       "versionStatus": "published",
-      "citedBy": 101,
+      "citedBy": 102,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1038/s41598-023-32369-y"
     },
@@ -15507,7 +15526,7 @@
       "year": 2023,
       "date": "2023-02-26",
       "versionStatus": "published",
-      "citedBy": 417,
+      "citedBy": 419,
       "oaStatus": "green",
       "url": "https://doi.org/10.1016/j.ress.2023.109186"
     },
@@ -15613,7 +15632,7 @@
       "year": 2023,
       "date": "2023-02-07",
       "versionStatus": "accepted",
-      "citedBy": 120,
+      "citedBy": 121,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.1016/j.ymssp.2023.110171"
     },
@@ -15739,7 +15758,7 @@
       "year": 2023,
       "date": "2023-01-01",
       "versionStatus": "published",
-      "citedBy": 508,
+      "citedBy": 510,
       "oaStatus": "hybrid",
       "url": "https://doi.org/10.1016/j.aei.2023.101877"
     },
@@ -15763,7 +15782,7 @@
       "year": 2023,
       "date": "2023-01-01",
       "versionStatus": "published",
-      "citedBy": 162,
+      "citedBy": 163,
       "oaStatus": "hybrid",
       "url": "https://doi.org/10.1109/ticps.2023.3298879"
     },
@@ -15784,7 +15803,7 @@
       "year": 2023,
       "date": "2023-01-01",
       "versionStatus": "published",
-      "citedBy": 121,
+      "citedBy": 122,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2023.3283466"
     },
@@ -16374,7 +16393,7 @@
       "year": 2022,
       "date": "2022-12-09",
       "versionStatus": "published",
-      "citedBy": 35,
+      "citedBy": 36,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/math10244683"
     },
@@ -16542,7 +16561,7 @@
       "year": 2022,
       "date": "2022-11-19",
       "versionStatus": "published",
-      "citedBy": 41,
+      "citedBy": 42,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1186/s13677-022-00350-1"
     },
@@ -16561,7 +16580,7 @@
       "year": 2022,
       "date": "2022-11-17",
       "versionStatus": "published",
-      "citedBy": 94,
+      "citedBy": 95,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s22228906"
     },
@@ -16648,7 +16667,7 @@
       "year": 2022,
       "date": "2022-11-12",
       "versionStatus": "published",
-      "citedBy": 73,
+      "citedBy": 74,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s22228760"
     },
@@ -17372,7 +17391,7 @@
       "year": 2022,
       "date": "2022-08-23",
       "versionStatus": "published",
-      "citedBy": 100,
+      "citedBy": 101,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1016/j.egyr.2022.08.041"
     },
@@ -17395,7 +17414,7 @@
       "year": 2022,
       "date": "2022-08-03",
       "versionStatus": "published",
-      "citedBy": 67,
+      "citedBy": 68,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s22155793"
     },
@@ -17699,7 +17718,7 @@
       "year": 2022,
       "date": "2022-06-28",
       "versionStatus": "published",
-      "citedBy": 44,
+      "citedBy": 45,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s22134881"
     },
@@ -17825,7 +17844,7 @@
       "year": 2022,
       "date": "2022-05-23",
       "versionStatus": "published",
-      "citedBy": 109,
+      "citedBy": 110,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s22103936"
     },
@@ -17844,7 +17863,7 @@
       "year": 2022,
       "date": "2022-05-20",
       "versionStatus": "published",
-      "citedBy": 105,
+      "citedBy": 107,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s22103878"
     },
@@ -18286,7 +18305,7 @@
       "year": 2022,
       "date": "2022-02-12",
       "versionStatus": "published",
-      "citedBy": 170,
+      "citedBy": 171,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s22041410"
     },
@@ -18705,25 +18724,6 @@
       "citedBy": 47,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s22010056"
-    },
-    {
-      "id": "W4200045774",
-      "doi": "10.3390/s21248453",
-      "title": "A Deep Autoencoder-Based Convolution Neural Network Framework for Bearing Fault Classification in Induction Motors",
-      "authors": [
-        "Rafia Nishat Toma",
-        "Farzin Piltan",
-        "Jong-Myon Kim"
-      ],
-      "authorCount": 3,
-      "journal": "Sensors",
-      "journalIssn": "1424-8220",
-      "year": 2021,
-      "date": "2021-12-18",
-      "versionStatus": "published",
-      "citedBy": 73,
-      "oaStatus": "gold",
-      "url": "https://doi.org/10.3390/s21248453"
     }
   ]
 }

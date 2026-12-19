@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-18T16:16:50Z",
+  "generatedAt": "2026-12-19T12:01:34Z",
   "total": 922,
-  "windowStart": "2021-12-18",
-  "windowEnd": "2026-12-18",
-  "lastSuccessfulRunAt": "2026-12-18T16:16:50Z",
+  "windowStart": "2021-12-19",
+  "windowEnd": "2026-12-19",
+  "lastSuccessfulRunAt": "2026-12-19T12:01:34Z",
   "years": [
     {
       "year": 2027,
@@ -11,7 +11,7 @@
     },
     {
       "year": 2026,
-      "count": 282
+      "count": 283
     },
     {
       "year": 2025,
@@ -31,13 +31,13 @@
     },
     {
       "year": 2021,
-      "count": 3
+      "count": 2
     }
   ],
   "journals": [
     {
       "name": "Sensors",
-      "count": 97
+      "count": 96
     },
     {
       "name": "Machines",
