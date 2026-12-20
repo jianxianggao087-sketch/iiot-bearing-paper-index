@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-19T15:29:02Z",
-  "total": 922,
-  "windowStart": "2021-12-19",
-  "windowEnd": "2026-12-19",
-  "lastSuccessfulRunAt": "2026-12-19T15:29:02Z",
+  "generatedAt": "2026-12-20T12:11:54Z",
+  "total": 923,
+  "windowStart": "2021-12-20",
+  "windowEnd": "2026-12-20",
+  "lastSuccessfulRunAt": "2026-12-20T12:11:54Z",
   "years": [
     {
       "year": 2027,
@@ -11,7 +11,7 @@
     },
     {
       "year": 2026,
-      "count": 283
+      "count": 284
     },
     {
       "year": 2025,

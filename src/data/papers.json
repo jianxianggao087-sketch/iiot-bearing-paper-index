@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-19T15:29:02Z",
-  "windowStart": "2021-12-19",
-  "total": 922,
+  "generatedAt": "2026-12-20T12:11:54Z",
+  "windowStart": "2021-12-20",
+  "total": 923,
   "papers": [
     {
       "id": "W7221752236",
@@ -83,6 +83,23 @@
       "citedBy": 0,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1177/14613484261517566"
+    },
+    {
+      "id": "W7253035993",
+      "doi": "10.6919/icje.202612_12(12).0021",
+      "title": "Research on Fault Diagnosis Method of Rolling Bearings based on CNN-Transformer",
+      "authors": [
+        "Chunxiu Huang"
+      ],
+      "authorCount": 1,
+      "journal": "International Core Journal of Engineering",
+      "journalIssn": "2414-1895",
+      "year": 2026,
+      "date": "2026-12-15",
+      "versionStatus": "published",
+      "citedBy": 0,
+      "oaStatus": "hybrid",
+      "url": "https://doi.org/10.6919/icje.202612_12(12).0021"
     },
     {
       "id": "W7252441146",
@@ -3332,7 +3349,7 @@
       "title": "UNFIT monitoring of roller bearing degradation: A new event-based concept for early defect detection",
       "authors": [
         "Neil Watson",
-        "J.C. Ji",
+        "Jinchen Ji",
         "Xiaojun Chang"
       ],
       "authorCount": 3,
@@ -3752,7 +3769,7 @@
       "year": 2026,
       "date": "2026-04-14",
       "versionStatus": "published",
-      "citedBy": 6,
+      "citedBy": 7,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/electronics15081631"
     },
@@ -4419,7 +4436,7 @@
       "year": 2026,
       "date": "2026-02-23",
       "versionStatus": "published",
-      "citedBy": 5,
+      "citedBy": 6,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines14020251"
     },
@@ -4763,7 +4780,7 @@
       "year": 2026,
       "date": "2026-01-23",
       "versionStatus": "published",
-      "citedBy": 7,
+      "citedBy": 8,
       "oaStatus": "hybrid",
       "url": "https://doi.org/10.1007/s00170-025-17349-y"
     },
@@ -11260,7 +11277,7 @@
       "year": 2024,
       "date": "2024-08-24",
       "versionStatus": "published",
-      "citedBy": 97,
+      "citedBy": 98,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.1007/s11071-024-10157-1"
     },
@@ -12034,7 +12051,7 @@
       "year": 2024,
       "date": "2024-04-23",
       "versionStatus": "published",
-      "citedBy": 24,
+      "citedBy": 25,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s24092674"
     },
@@ -12508,7 +12525,7 @@
       "year": 2024,
       "date": "2024-03-03",
       "versionStatus": "published",
-      "citedBy": 7,
+      "citedBy": 8,
       "oaStatus": "diamond",
       "url": "https://doi.org/10.36001/ijphm.2024.v15i1.3799"
     },
@@ -12727,7 +12744,7 @@
       "year": 2024,
       "date": "2024-01-25",
       "versionStatus": "published",
-      "citedBy": 13,
+      "citedBy": 14,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s24030776"
     },
@@ -12821,7 +12838,7 @@
       "year": 2024,
       "date": "2024-01-16",
       "versionStatus": "published",
-      "citedBy": 107,
+      "citedBy": 108,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3934/mbe.2024105"
     },
@@ -12904,7 +12921,7 @@
       "year": 2024,
       "date": "2024-01-01",
       "versionStatus": "published",
-      "citedBy": 51,
+      "citedBy": 52,
       "oaStatus": "diamond",
       "url": "https://doi.org/10.32604/cmc.2024.049665"
     },
@@ -12930,6 +12947,24 @@
       "url": "https://doi.org/10.1109/access.2024.3438106"
     },
     {
+      "id": "W4396782799",
+      "doi": "10.1109/access.2024.3399670",
+      "title": "FaultFormer: Pretraining Transformers for Adaptable Bearing Fault Classification",
+      "authors": [
+        "Anthony Zhou",
+        "Amir Barati Farimani"
+      ],
+      "authorCount": 2,
+      "journal": "IEEE Access",
+      "journalIssn": "2169-3536",
+      "year": 2024,
+      "date": "2024-01-01",
+      "versionStatus": "published",
+      "citedBy": 46,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.1109/access.2024.3399670"
+    },
+    {
       "id": "W4391097125",
       "doi": "10.1109/access.2024.3357113",
       "title": "Fault Diagnosis Method for Bearing Based on Attention Mechanism and Multi-Scale Convolutional Neural Network",
@@ -12946,24 +12981,6 @@
       "citedBy": 45,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2024.3357113"
-    },
-    {
-      "id": "W4396782799",
-      "doi": "10.1109/access.2024.3399670",
-      "title": "FaultFormer: Pretraining Transformers for Adaptable Bearing Fault Classification",
-      "authors": [
-        "Anthony Zhou",
-        "Amir Barati Farimani"
-      ],
-      "authorCount": 2,
-      "journal": "IEEE Access",
-      "journalIssn": "2169-3536",
-      "year": 2024,
-      "date": "2024-01-01",
-      "versionStatus": "published",
-      "citedBy": 45,
-      "oaStatus": "gold",
-      "url": "https://doi.org/10.1109/access.2024.3399670"
     },
     {
       "id": "W4390939288",
@@ -14639,7 +14656,7 @@
       "year": 2023,
       "date": "2023-07-17",
       "versionStatus": "published",
-      "citedBy": 51,
+      "citedBy": 52,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines11070746"
     },
@@ -14751,7 +14768,7 @@
       "year": 2023,
       "date": "2023-06-28",
       "versionStatus": "published",
-      "citedBy": 22,
+      "citedBy": 23,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/data8070115"
     },
@@ -15441,7 +15458,7 @@
       "year": 2023,
       "date": "2023-03-15",
       "versionStatus": "published",
-      "citedBy": 105,
+      "citedBy": 106,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s23063157"
     },
