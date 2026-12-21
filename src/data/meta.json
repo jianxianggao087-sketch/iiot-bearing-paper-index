@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-20T15:42:14Z",
+  "generatedAt": "2026-12-21T15:14:31Z",
   "total": 923,
-  "windowStart": "2021-12-20",
-  "windowEnd": "2026-12-20",
-  "lastSuccessfulRunAt": "2026-12-20T15:42:14Z",
+  "windowStart": "2021-12-21",
+  "windowEnd": "2026-12-21",
+  "lastSuccessfulRunAt": "2026-12-21T15:14:31Z",
   "years": [
     {
       "year": 2027,
@@ -156,7 +156,7 @@
       "count": 5
     },
     {
-      "name": "Journal of Dynamics Monitoring and Diagnostics",
+      "name": "Journal of Dynamics, Monitoring and Diagnostics",
       "count": 5
     },
     {

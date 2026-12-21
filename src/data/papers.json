@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T15:42:14Z",
-  "windowStart": "2021-12-20",
+  "generatedAt": "2026-12-21T15:14:31Z",
+  "windowStart": "2021-12-21",
   "total": 923,
   "papers": [
     {
@@ -2198,7 +2198,7 @@
         "Xiaojian Yi"
       ],
       "authorCount": 5,
-      "journal": "Journal of Dynamics Monitoring and Diagnostics",
+      "journal": "Journal of Dynamics, Monitoring and Diagnostics",
       "journalIssn": "2831-5308",
       "year": 2026,
       "date": "2026-08-12",
@@ -2334,7 +2334,7 @@
       "doi": "10.19678/j.issn.1000-3428.0070483",
       "title": "Bearing Fault Diagnosis Based on Multiple-Constraint Modal-Invariant Graph Convolutional Fusion Network",
       "authors": [
-        "WANG Zhongmei, NIE Pengxuan, LIU Jianhua, WU Haibo, ZHENG Liang",
+        "WANG Zhongmei",
         "Pengxuan Nie",
         "LIU Jianhua",
         "WU Haibo",
@@ -2527,7 +2527,7 @@
         "Yun Kong"
       ],
       "authorCount": 8,
-      "journal": "Journal of Dynamics Monitoring and Diagnostics",
+      "journal": "Journal of Dynamics, Monitoring and Diagnostics",
       "journalIssn": "2831-5308",
       "year": 2026,
       "date": "2026-07-28",
@@ -3138,7 +3138,7 @@
       "doi": "10.3969/j.issn.1673-3819.2026.03.012",
       "title": "Intelligent state identification of inter axle bearings in ship power systems based on multi-dimensional fusion of data and reality",
       "authors": [
-        "WANG Changdong, YANG Jingli, GAO Tianyu",
+        "WANG Changdong",
         "Jingli Yang",
         "GAO Tianyu"
       ],
@@ -3483,7 +3483,7 @@
       "doi": "10.19678/j.issn.1000-3428.0070297",
       "title": "Dual-Channel Rolling Bearing Fault Diagnosis Method Based on ACNN-LFSwin Transformer",
       "authors": [
-        "HUO Jiuyuan, LI Xin, CHANG Chen, ZHANG Yaonan",
+        "HUO Jiuyuan",
         "LI Xin",
         "CHANG Chen",
         "ZHANG Yaonan"
@@ -3526,7 +3526,7 @@
         "Z. Duan"
       ],
       "authorCount": 2,
-      "journal": "Journal of Engineering Project and Production Management",
+      "journal": "Journal of Engineering, Project, and Production Management",
       "journalIssn": "2221-6529",
       "year": 2026,
       "date": "2026-05-01",
@@ -3954,7 +3954,7 @@
       "doi": "10.5281/zenodo.21354326",
       "title": "DEEP LEARNING ARCHITECTURES FOR NON-INTRUSIVE BEARING FAULT DIAGNOSIS IN VFD-OPERATED INDUCTION MOTORS: A COMPARATIVE STUDY",
       "authors": [
-        "Talha Riaz,Muhammad Shaheer,M Inam-ur-Rehman,Kenneth Amos,Muhammad Najeeb,Minahil Fatima",
+        "Talha Riaz",
         "Muhammad Shaheer",
         "M Inam-ur-Rehman",
         "Kenneth Amos",
@@ -7203,7 +7203,7 @@
       "year": 2025,
       "date": "2025-08-19",
       "versionStatus": "published",
-      "citedBy": 44,
+      "citedBy": 45,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines13080737"
     },
@@ -7739,7 +7739,7 @@
         "M. K. Kysarin"
       ],
       "authorCount": 1,
-      "journal": "Radio Electronics Computer Science Control",
+      "journal": "Radio Electronics, Computer Science, Control",
       "journalIssn": "1607-3274",
       "year": 2025,
       "date": "2025-06-29",
@@ -7979,7 +7979,7 @@
         "Duncan Shitubi"
       ],
       "authorCount": 4,
-      "journal": "Engineering Technology & Applied Science Research",
+      "journal": "Engineering, Technology & Applied Science Research",
       "journalIssn": "1792-8036",
       "year": 2025,
       "date": "2025-06-04",
@@ -8352,7 +8352,7 @@
       "year": 2025,
       "date": "2025-05-05",
       "versionStatus": "published",
-      "citedBy": 21,
+      "citedBy": 39,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1038/s41598-025-00573-7"
     },
@@ -11105,7 +11105,7 @@
       "year": 2024,
       "date": "2024-09-13",
       "versionStatus": "published",
-      "citedBy": 23,
+      "citedBy": 24,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s24185952"
     },
@@ -11806,7 +11806,7 @@
       "year": 2024,
       "date": "2024-06-19",
       "versionStatus": "published",
-      "citedBy": 65,
+      "citedBy": 66,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s24123967"
     },
@@ -13781,7 +13781,7 @@
         "Xiaodong Li"
       ],
       "authorCount": 3,
-      "journal": "Journal of Dynamics Monitoring and Diagnostics",
+      "journal": "Journal of Dynamics, Monitoring and Diagnostics",
       "journalIssn": "2831-5308",
       "year": 2023,
       "date": "2023-12-08",
@@ -15006,7 +15006,7 @@
         "He Li"
       ],
       "authorCount": 7,
-      "journal": "Journal of Dynamics Monitoring and Diagnostics",
+      "journal": "Journal of Dynamics, Monitoring and Diagnostics",
       "journalIssn": "2831-5308",
       "year": 2023,
       "date": "2023-06-06",
@@ -15458,7 +15458,7 @@
       "year": 2023,
       "date": "2023-03-15",
       "versionStatus": "published",
-      "citedBy": 106,
+      "citedBy": 107,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s23063157"
     },
@@ -15649,7 +15649,7 @@
       "year": 2023,
       "date": "2023-02-07",
       "versionStatus": "accepted",
-      "citedBy": 121,
+      "citedBy": 122,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.1016/j.ymssp.2023.110171"
     },
@@ -15864,7 +15864,7 @@
       "year": 2023,
       "date": "2023-01-01",
       "versionStatus": "published",
-      "citedBy": 71,
+      "citedBy": 73,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2023.3241367"
     },
@@ -16332,7 +16332,7 @@
       "year": 2022,
       "date": "2022-12-21",
       "versionStatus": "published",
-      "citedBy": 18,
+      "citedBy": 19,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1093/tse/tdac050"
     },
@@ -16954,7 +16954,7 @@
       "year": 2022,
       "date": "2022-10-21",
       "versionStatus": "published",
-      "citedBy": 24,
+      "citedBy": 25,
       "oaStatus": "gold",
       "url": "https://doi.org/10.21595/jve.2022.22796"
     },
@@ -17092,7 +17092,7 @@
       "doi": "10.16183/j.cnki.jsjtu.2021.161",
       "title": "Intelligent Bearing Fault Diagnosis Based on Adaptive Deep Belief Network Under Variable Working Conditions",
       "authors": [
-        "MA Hangyu, ZHOU Di, WEI Yujie, WU Wei, PAN Ershun",
+        "MA Hangyu",
         "ZHOU Di",
         "WEI Yujie",
         "WU Wei",
@@ -17553,7 +17553,7 @@
       "year": 2022,
       "date": "2022-07-21",
       "versionStatus": "published",
-      "citedBy": 38,
+      "citedBy": 39,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/pr10071426"
     },
@@ -18101,7 +18101,7 @@
         "Ting Ai"
       ],
       "authorCount": 3,
-      "journal": "Journal of Dynamics Monitoring and Diagnostics",
+      "journal": "Journal of Dynamics, Monitoring and Diagnostics",
       "journalIssn": "2831-5308",
       "year": 2022,
       "date": "2022-04-12",
