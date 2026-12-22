@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-21T19:50:09Z",
-  "windowStart": "2021-12-21",
-  "total": 923,
+  "generatedAt": "2026-12-22T13:57:55Z",
+  "windowStart": "2021-12-22",
+  "total": 924,
   "papers": [
     {
       "id": "W7221752236",
@@ -160,6 +160,25 @@
       "url": "https://doi.org/10.1177/01423312261510442"
     },
     {
+      "id": "W7252440013",
+      "doi": "10.1016/j.array.2026.101657",
+      "title": "Bearing-frequency-guided multimodal transfer learning for bearing fault diagnosis under load shifts",
+      "authors": [
+        "Tasfiq E. Alam",
+        "Md Manjurul Ahsan",
+        "Shivakumar Raman"
+      ],
+      "authorCount": 3,
+      "journal": "Array",
+      "journalIssn": "2590-0056",
+      "year": 2026,
+      "date": "2026-12-15",
+      "versionStatus": "published",
+      "citedBy": 0,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.1016/j.array.2026.101657"
+    },
+    {
       "id": "W7252482446",
       "doi": "10.3390/vibration9040093",
       "title": "Prototype-Augmented Edge-Labeling Graph Neural Network for Cross-Condition Few-Shot Bearing Fault Diagnosis",
@@ -222,25 +241,6 @@
       "citedBy": 0,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.1088/2631-8695/aecaa2"
-    },
-    {
-      "id": "W7252440013",
-      "doi": "10.1016/j.array.2026.101657",
-      "title": "Bearing-Frequency-Guided Multimodal Transfer Learning for Bearing Fault Diagnosis under Load Shifts",
-      "authors": [
-        "Tasfiq E. Alam",
-        "Md Manjurul Ahsan",
-        "Shivakumar Raman"
-      ],
-      "authorCount": 3,
-      "journal": "Array",
-      "journalIssn": "2590-0056",
-      "year": 2026,
-      "date": "2026-12-01",
-      "versionStatus": "published",
-      "citedBy": 0,
-      "oaStatus": "gold",
-      "url": "https://doi.org/10.1016/j.array.2026.101657"
     },
     {
       "id": "W7248825937",
@@ -441,7 +441,7 @@
       "doi": "10.65405/0xpyys30",
       "title": "A Recording-Level Assessment of Vibration-Based Bearing Fault Classification in Induction Motors",
       "authors": [
-        "Ghada Madani",
+        "Ghada A. Madani",
         "Abdallah Oshah"
       ],
       "authorCount": 2,
@@ -574,7 +574,7 @@
       "year": 2026,
       "date": "2026-11-11",
       "versionStatus": "published",
-      "citedBy": 0,
+      "citedBy": 1,
       "oaStatus": "hybrid",
       "url": "https://doi.org/10.1016/j.knosys.2026.117310"
     },
@@ -5659,7 +5659,7 @@
       "title": "Faultformer: A CNN-Transformer with Multi-Domain Feature Fusion Network for Intelligent Bearing Fault Diagnosis",
       "authors": [
         "Smita P. Bhuyarkar",
-        "Shailesh M. Deshmukh",
+        "Shailesh Madhavrao Deshmukh",
         "Narendra P. Giradkar"
       ],
       "authorCount": 3,
@@ -6040,7 +6040,7 @@
       "year": 2025,
       "date": "2025-11-28",
       "versionStatus": "published",
-      "citedBy": 7,
+      "citedBy": 8,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/a18120753"
     },
@@ -6334,7 +6334,7 @@
       "year": 2025,
       "date": "2025-11-04",
       "versionStatus": "published",
-      "citedBy": 8,
+      "citedBy": 9,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/a18110700"
     },
@@ -6648,7 +6648,7 @@
       "year": 2025,
       "date": "2025-10-15",
       "versionStatus": "published",
-      "citedBy": 11,
+      "citedBy": 12,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines13100950"
     },
@@ -6922,7 +6922,7 @@
       "year": 2025,
       "date": "2025-09-16",
       "versionStatus": "published",
-      "citedBy": 21,
+      "citedBy": 22,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s25185758"
     },
@@ -7448,7 +7448,7 @@
       "date": "2025-07-29",
       "versionStatus": "published",
       "citedBy": 5,
-      "oaStatus": "hybrid",
+      "oaStatus": "diamond",
       "url": "https://doi.org/10.53941/ijamm.2025.100016"
     },
     {
@@ -9703,7 +9703,7 @@
       "year": 2025,
       "date": "2025-01-01",
       "versionStatus": "published",
-      "citedBy": 26,
+      "citedBy": 27,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2025.3600235"
     },
@@ -9839,7 +9839,7 @@
         "Sen Liu",
         "Yonghui He",
         "Jiaojiao Wang",
-        "Yu Jiong Gu"
+        "Yu Gu"
       ],
       "authorCount": 5,
       "journal": "Computers, Materials & Continua",
@@ -10237,7 +10237,7 @@
       "year": 2024,
       "date": "2024-12-30",
       "versionStatus": "published",
-      "citedBy": 21,
+      "citedBy": 22,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1038/s41598-024-83315-5"
     },
@@ -11218,7 +11218,7 @@
       "year": 2024,
       "date": "2024-08-30",
       "versionStatus": "accepted",
-      "citedBy": 116,
+      "citedBy": 117,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.1016/j.sigpro.2024.109683"
     },
@@ -11444,7 +11444,7 @@
       "year": 2024,
       "date": "2024-07-29",
       "versionStatus": "published",
-      "citedBy": 111,
+      "citedBy": 112,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1016/j.heliyon.2024.e35407"
     },
@@ -12180,6 +12180,24 @@
       "citedBy": 16,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/app14083289"
+    },
+    {
+      "id": "W7253391907",
+      "doi": "10.19884/j.1672-5220.202307002",
+      "title": "Bearing Fault Diagnosis Model Based on Multi-Level Domain Adaption Network",
+      "authors": [
+        "Wenwen Li",
+        "Guangfeng Chen"
+      ],
+      "authorCount": 2,
+      "journal": "东华大学学报：英文版",
+      "journalIssn": "1672-5220",
+      "year": 2024,
+      "date": "2024-04-09",
+      "versionStatus": "published",
+      "citedBy": 0,
+      "oaStatus": "bronze",
+      "url": "https://doi.org/10.19884/j.1672-5220.202307002"
     },
     {
       "id": "W4393935002",
@@ -12942,7 +12960,7 @@
       "year": 2024,
       "date": "2024-01-01",
       "versionStatus": "published",
-      "citedBy": 46,
+      "citedBy": 47,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2024.3438106"
     },
@@ -13071,7 +13089,7 @@
       "year": 2024,
       "date": "2024-01-01",
       "versionStatus": "published",
-      "citedBy": 29,
+      "citedBy": 30,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2024.3404968"
     },
@@ -14768,7 +14786,7 @@
       "year": 2023,
       "date": "2023-06-28",
       "versionStatus": "published",
-      "citedBy": 23,
+      "citedBy": 24,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/data8070115"
     },
@@ -15103,7 +15121,7 @@
       "doi": "10.1088/2631-8695/acd625",
       "title": "Efficient bearing fault diagnosis with neural network search and parameter quantization based on vibration and temperature",
       "authors": [
-        "Nguyễn Đức Thuận",
+        "Duc-Thuan Nguyen",
         "Trinh Phuong Dong",
         "Hue Thi Nguyen",
         "Hoang Si Hong"
@@ -15382,7 +15400,7 @@
       "year": 2023,
       "date": "2023-04-06",
       "versionStatus": "accepted",
-      "citedBy": 33,
+      "citedBy": 34,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.1016/j.wear.2023.204888"
     },
@@ -15543,7 +15561,7 @@
       "year": 2023,
       "date": "2023-02-26",
       "versionStatus": "published",
-      "citedBy": 419,
+      "citedBy": 421,
       "oaStatus": "green",
       "url": "https://doi.org/10.1016/j.ress.2023.109186"
     },
@@ -15649,7 +15667,7 @@
       "year": 2023,
       "date": "2023-02-07",
       "versionStatus": "accepted",
-      "citedBy": 122,
+      "citedBy": 123,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.1016/j.ymssp.2023.110171"
     },
@@ -15775,7 +15793,7 @@
       "year": 2023,
       "date": "2023-01-01",
       "versionStatus": "published",
-      "citedBy": 510,
+      "citedBy": 511,
       "oaStatus": "hybrid",
       "url": "https://doi.org/10.1016/j.aei.2023.101877"
     },
@@ -16727,7 +16745,7 @@
       "year": 2022,
       "date": "2022-11-03",
       "versionStatus": "published",
-      "citedBy": 28,
+      "citedBy": 29,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/wevj13110208"
     },
@@ -16789,7 +16807,7 @@
       "year": 2022,
       "date": "2022-10-31",
       "versionStatus": "published",
-      "citedBy": 35,
+      "citedBy": 36,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/e24111578"
     },
@@ -17482,7 +17500,7 @@
       "doi": "10.3390/s22155658",
       "title": "A Rolling Bearing Fault Diagnosis Based on Conditional Depth Convolution Countermeasure Generation Networks under Small Samples",
       "authors": [
-        "Peng Cheng",
+        "Cheng Peng",
         "Shuting Zhang",
         "Changyun Li"
       ],
