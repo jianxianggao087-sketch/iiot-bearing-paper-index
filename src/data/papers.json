@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T17:34:48Z",
-  "windowStart": "2021-12-22",
-  "total": 924,
+  "generatedAt": "2026-12-23T13:45:46Z",
+  "windowStart": "2021-12-23",
+  "total": 923,
   "papers": [
     {
       "id": "W7221752236",
@@ -2040,7 +2040,7 @@
       "year": 2026,
       "date": "2026-08-19",
       "versionStatus": "published",
-      "citedBy": 3,
+      "citedBy": 5,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/en19163884"
     },
@@ -2449,7 +2449,7 @@
       "year": 2026,
       "date": "2026-07-30",
       "versionStatus": "published",
-      "citedBy": 4,
+      "citedBy": 5,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/pr14152452"
     },
@@ -2687,7 +2687,7 @@
       "year": 2026,
       "date": "2026-07-08",
       "versionStatus": "published",
-      "citedBy": 70,
+      "citedBy": 71,
       "oaStatus": "hybrid",
       "url": "https://doi.org/10.1016/j.ymssp.2026.114640"
     },
@@ -3367,7 +3367,7 @@
       "doi": "10.1088/1361-6501/ae693e",
       "title": "Graph neural network-based bearing fault diagnosis with adaptive activation functions and interpretability enhancement",
       "authors": [
-        "hongchun Hong Sun",
+        "Hongchun Sun",
         "kuiliang Chen",
         "Hao Chen"
       ],
@@ -3689,7 +3689,7 @@
       "year": 2026,
       "date": "2026-04-22",
       "versionStatus": "published",
-      "citedBy": 10,
+      "citedBy": 11,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s26092574"
     },
@@ -4164,7 +4164,7 @@
       "title": "A Few-Shot Bearing Fault Diagnosis Method Integrating Improved Generative Adversarial Network and CNN-BiLSTM-Attention Hybrid Network",
       "authors": [
         "Shiqun LIU",
-        "Xin Liu",
+        "Xingli Liu",
         "Zhaoyong Jiang"
       ],
       "authorCount": 3,
@@ -4891,6 +4891,25 @@
       "url": "https://doi.org/10.1016/j.neucom.2026.132685"
     },
     {
+      "id": "W7123602884",
+      "doi": "10.1016/j.cjme.2026.100219",
+      "title": "Dual-space multi-node collaborative transfer learning for cross-condition and cross-machine axlebox bearing fault diagnosis",
+      "authors": [
+        "Feiyue Deng",
+        "Rujiang Hao",
+        "Shaopu Yang"
+      ],
+      "authorCount": 3,
+      "journal": "Chinese Journal of Mechanical Engineering",
+      "journalIssn": "1000-9345",
+      "year": 2026,
+      "date": "2026-01-13",
+      "versionStatus": "published",
+      "citedBy": 1,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.1016/j.cjme.2026.100219"
+    },
+    {
       "id": "W7123341435",
       "doi": "10.14419/08hkh236",
       "title": "Convolutional Neural Network with Mix-Up Data Augmentation for Ball Bearing Fault Diagnosis",
@@ -5126,25 +5145,6 @@
       "url": "https://doi.org/10.1109/access.2026.3694523"
     },
     {
-      "id": "W7218561374",
-      "doi": "10.32604/cmc.2026.085769",
-      "title": "Lightweight Attention CNN–BiLSTM Model with Contrastive Regularization and Explainable Time–Frequency Analysis for Bearing Fault Diagnosis",
-      "authors": [
-        "Sherif Said",
-        "Emrah Aslan",
-        "Yıldırım ÖZÜPAK"
-      ],
-      "authorCount": 3,
-      "journal": "Computers, Materials & Continua",
-      "journalIssn": "1546-2218",
-      "year": 2026,
-      "date": "2026-01-01",
-      "versionStatus": "published",
-      "citedBy": 1,
-      "oaStatus": "diamond",
-      "url": "https://doi.org/10.32604/cmc.2026.085769"
-    },
-    {
       "id": "W7125004090",
       "doi": "10.1109/access.2026.3654938",
       "title": "SLKCResNet: A Lightweight and Highly Robust Bearing Fault Diagnosis Network Based on Separable Large Kernel Residual Convolution",
@@ -5164,25 +5164,6 @@
       "citedBy": 1,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2026.3654938"
-    },
-    {
-      "id": "W7123602884",
-      "doi": "10.1016/j.cjme.2026.100219",
-      "title": "Dual-space multi-node collaborative transfer learning for cross-condition and cross-machine axlebox bearing fault diagnosis",
-      "authors": [
-        "Feiyue Deng",
-        "Rujiang Hao",
-        "Shaopu Yang"
-      ],
-      "authorCount": 3,
-      "journal": "Chinese Journal of Mechanical Engineering",
-      "journalIssn": "1000-9345",
-      "year": 2026,
-      "date": "2026-01-01",
-      "versionStatus": "published",
-      "citedBy": 1,
-      "oaStatus": "gold",
-      "url": "https://doi.org/10.1016/j.cjme.2026.100219"
     },
     {
       "id": "W7129014333",
@@ -5345,6 +5326,25 @@
       "citedBy": 0,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1049/elp2.70269"
+    },
+    {
+      "id": "W7218561374",
+      "doi": "10.32604/cmc.2026.085769",
+      "title": "Lightweight Attention CNN–BiLSTM Model with Contrastive Regularization and Explainable Time–Frequency Analysis for Bearing Fault Diagnosis",
+      "authors": [
+        "Sherif Said",
+        "Emrah Aslan",
+        "Yıldırım ÖZÜPAK"
+      ],
+      "authorCount": 3,
+      "journal": "Computers, Materials & Continua",
+      "journalIssn": "1546-2218",
+      "year": 2026,
+      "date": "2026-01-01",
+      "versionStatus": "published",
+      "citedBy": 0,
+      "oaStatus": "diamond",
+      "url": "https://doi.org/10.32604/cmc.2026.085769"
     },
     {
       "id": "W7162627128",
@@ -5813,7 +5813,7 @@
       "year": 2025,
       "date": "2025-12-29",
       "versionStatus": "published",
-      "citedBy": 8,
+      "citedBy": 9,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1038/s41598-025-33978-5"
     },
@@ -6592,7 +6592,7 @@
       "year": 2025,
       "date": "2025-10-16",
       "versionStatus": "published",
-      "citedBy": 13,
+      "citedBy": 14,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1038/s41598-025-06734-y"
     },
@@ -7489,7 +7489,7 @@
       "year": 2025,
       "date": "2025-07-20",
       "versionStatus": "published",
-      "citedBy": 23,
+      "citedBy": 24,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1038/s41598-025-12533-2"
     },
@@ -7964,7 +7964,7 @@
       "year": 2025,
       "date": "2025-06-04",
       "versionStatus": "published",
-      "citedBy": 16,
+      "citedBy": 17,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1038/s41598-025-03952-2"
     },
@@ -8644,7 +8644,7 @@
       "year": 2025,
       "date": "2025-04-10",
       "versionStatus": "published",
-      "citedBy": 92,
+      "citedBy": 93,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1038/s41598-025-95895-x"
     },
@@ -8921,7 +8921,7 @@
       "year": 2025,
       "date": "2025-03-08",
       "versionStatus": "published",
-      "citedBy": 8,
+      "citedBy": 9,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/sym17030406"
     },
@@ -9022,7 +9022,7 @@
       "year": 2025,
       "date": "2025-03-01",
       "versionStatus": "published",
-      "citedBy": 3,
+      "citedBy": 4,
       "oaStatus": "diamond",
       "url": "https://doi.org/10.5109/7342454"
     },
@@ -9125,7 +9125,7 @@
       "year": 2025,
       "date": "2025-02-19",
       "versionStatus": "published",
-      "citedBy": 39,
+      "citedBy": 40,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/app15042240"
     },
@@ -9245,7 +9245,7 @@
       "year": 2025,
       "date": "2025-02-03",
       "versionStatus": "published",
-      "citedBy": 19,
+      "citedBy": 20,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/app15031531"
     },
@@ -9639,7 +9639,7 @@
       "year": 2025,
       "date": "2025-01-06",
       "versionStatus": "published",
-      "citedBy": 34,
+      "citedBy": 35,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1038/s41598-025-85275-w"
     },
@@ -10623,7 +10623,7 @@
       "year": 2024,
       "date": "2024-11-25",
       "versionStatus": "published",
-      "citedBy": 44,
+      "citedBy": 43,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s24237516"
     },
@@ -10666,7 +10666,7 @@
       "year": 2024,
       "date": "2024-11-23",
       "versionStatus": "published",
-      "citedBy": 20,
+      "citedBy": 21,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/electronics13234622"
     },
@@ -11925,7 +11925,7 @@
       "year": 2024,
       "date": "2024-05-24",
       "versionStatus": "published",
-      "citedBy": 11,
+      "citedBy": 12,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s24113384"
     },
@@ -12071,7 +12071,7 @@
       "year": 2024,
       "date": "2024-04-22",
       "versionStatus": "published",
-      "citedBy": 14,
+      "citedBy": 15,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/jphot.2024.3392392"
     },
@@ -12503,7 +12503,7 @@
       "year": 2024,
       "date": "2024-03-06",
       "versionStatus": "published",
-      "citedBy": 14,
+      "citedBy": 15,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1007/s44196-024-00414-x"
     },
@@ -13296,7 +13296,7 @@
       "year": 2024,
       "date": "2024-01-01",
       "versionStatus": "published",
-      "citedBy": 10,
+      "citedBy": 11,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1155/2024/8296809"
     },
@@ -13534,7 +13534,7 @@
       "year": 2023,
       "date": "2023-12-28",
       "versionStatus": "published",
-      "citedBy": 12,
+      "citedBy": 13,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines12010018"
     },
@@ -13701,7 +13701,7 @@
       "year": 2023,
       "date": "2023-12-14",
       "versionStatus": "published",
-      "citedBy": 24,
+      "citedBy": 23,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines11121089"
     },
@@ -13865,7 +13865,7 @@
       "year": 2023,
       "date": "2023-11-25",
       "versionStatus": "published",
-      "citedBy": 6,
+      "citedBy": 7,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1155/2023/7173989"
     },
@@ -14046,7 +14046,7 @@
       "year": 2023,
       "date": "2023-10-25",
       "versionStatus": "published",
-      "citedBy": 27,
+      "citedBy": 28,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s23218703"
     },
@@ -14185,7 +14185,7 @@
       "year": 2023,
       "date": "2023-09-23",
       "versionStatus": "published",
-      "citedBy": 10,
+      "citedBy": 11,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/app131910606"
     },
@@ -14268,7 +14268,7 @@
       "year": 2023,
       "date": "2023-09-08",
       "versionStatus": "published",
-      "citedBy": 23,
+      "citedBy": 24,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/lubricants11090383"
     },
@@ -14515,7 +14515,7 @@
       "year": 2023,
       "date": "2023-08-04",
       "versionStatus": "published",
-      "citedBy": 14,
+      "citedBy": 15,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1155/2023/1639287"
     },
@@ -16952,7 +16952,7 @@
       "year": 2022,
       "date": "2022-10-23",
       "versionStatus": "published",
-      "citedBy": 11,
+      "citedBy": 12,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/app122110723"
     },
@@ -18740,25 +18740,6 @@
       "citedBy": 41,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/sym14010013"
-    },
-    {
-      "id": "W4200000271",
-      "doi": "10.3390/s22010056",
-      "title": "Bearing Fault Diagnosis Using Multidomain Fusion-Based Vibration Imaging and Multitask Learning",
-      "authors": [
-        "Md Junayed Hasan",
-        "M. M. Manjurul Islam",
-        "Jong-Myon Kim"
-      ],
-      "authorCount": 3,
-      "journal": "Sensors",
-      "journalIssn": "1424-8220",
-      "year": 2021,
-      "date": "2021-12-22",
-      "versionStatus": "published",
-      "citedBy": 47,
-      "oaStatus": "gold",
-      "url": "https://doi.org/10.3390/s22010056"
     }
   ]
 }
