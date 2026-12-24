@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-23T17:21:45Z",
-  "windowStart": "2021-12-23",
+  "generatedAt": "2026-12-24T13:50:16Z",
+  "windowStart": "2021-12-24",
   "total": 923,
   "papers": [
     {
@@ -24,6 +24,27 @@
       "citedBy": 0,
       "oaStatus": "diamond",
       "url": "https://doi.org/10.32604/cmc.2026.089325"
+    },
+    {
+      "id": "W7254147896",
+      "doi": "10.54691/3wf14846",
+      "title": "Research on Bearing Fault Diagnosis Method based on Multi-Strategy Optimized VMD and Deep Learning",
+      "authors": [
+        "Kui Chen",
+        "Yongjun Hou",
+        "Xinghua Liu",
+        "Lian Mao",
+        "Pan Fang"
+      ],
+      "authorCount": 5,
+      "journal": "Scientific Journal of Technology",
+      "journalIssn": "2688-8645",
+      "year": 2026,
+      "date": "2026-12-22",
+      "versionStatus": "published",
+      "citedBy": 0,
+      "oaStatus": "diamond",
+      "url": "https://doi.org/10.54691/3wf14846"
     },
     {
       "id": "W7252837110",
@@ -2449,7 +2470,7 @@
       "year": 2026,
       "date": "2026-07-30",
       "versionStatus": "published",
-      "citedBy": 5,
+      "citedBy": 6,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/pr14152452"
     },
@@ -2687,7 +2708,7 @@
       "year": 2026,
       "date": "2026-07-08",
       "versionStatus": "published",
-      "citedBy": 71,
+      "citedBy": 72,
       "oaStatus": "hybrid",
       "url": "https://doi.org/10.1016/j.ymssp.2026.114640"
     },
@@ -4059,7 +4080,7 @@
       "doi": "10.3390/electronics15061335",
       "title": "Mscon-C: A Model to Integrate Multiscale Convolution and CBAM Attention Mechanism for Bearing Fault Diagnosis",
       "authors": [
-        "Mengdi Wang",
+        "Molin Wang",
         "Cheng Cheng",
         "Mengning Chu"
       ],
@@ -6254,7 +6275,7 @@
       "year": 2025,
       "date": "2025-11-11",
       "versionStatus": "published",
-      "citedBy": 5,
+      "citedBy": 6,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s25226887"
     },
@@ -6668,7 +6689,7 @@
       "year": 2025,
       "date": "2025-10-07",
       "versionStatus": "published",
-      "citedBy": 37,
+      "citedBy": 38,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1038/s41598-025-22683-y"
     },
@@ -6700,7 +6721,7 @@
       "authors": [
         "Xin Liu",
         "Han Wang",
-        "Zhimin Du",
+        "Zhiyong Du",
         "Xu Xu",
         "Bo Song"
       ],
@@ -6954,7 +6975,7 @@
         "Chenlu Zhao"
       ],
       "authorCount": 2,
-      "journal": "Highlights in Science Engineering and Technology",
+      "journal": "Highlights in Science, Engineering and Technology",
       "journalIssn": "2791-0210",
       "year": 2025,
       "date": "2025-09-08",
@@ -7254,7 +7275,7 @@
       "doi": "10.21595/jve.2025.24974",
       "title": "Complex fault diagnosis in wind turbine bearings: a hybrid approach combining the improved feature mode decomposition and convolutional neural networks",
       "authors": [
-        "Yang Du",
+        "Yongbin Du",
         "Hengyu Wang",
         "Yuanhai Zhao",
         "Kunwang Sun",
@@ -7554,7 +7575,7 @@
       "year": 2025,
       "date": "2025-07-11",
       "versionStatus": "published",
-      "citedBy": 44,
+      "citedBy": 45,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s25144348"
     },
@@ -7631,7 +7652,7 @@
         "Jinyuan Hu"
       ],
       "authorCount": 1,
-      "journal": "Highlights in Science Engineering and Technology",
+      "journal": "Highlights in Science, Engineering and Technology",
       "journalIssn": "2791-0210",
       "year": 2025,
       "date": "2025-07-02",
@@ -7912,7 +7933,7 @@
         "Yaping Vera Ji",
         "Shiteng Li",
         "Kaiming Lv",
-        "Jiabin Xu",
+        "Jianzheng Xu",
         "Haonan Jiang",
         "Shengnan Fu"
       ],
@@ -8201,7 +8222,7 @@
       "title": "Research on Bearing Fault Diagnosis Based on Vibration Signals and Deep Learning Models",
       "authors": [
         "Bin Yuan",
-        "Lyan‐Ywan Lu",
+        "Lingkai Lu",
         "Suifan Chen"
       ],
       "authorCount": 3,
@@ -8942,7 +8963,7 @@
       "year": 2025,
       "date": "2025-03-07",
       "versionStatus": "published",
-      "citedBy": 24,
+      "citedBy": 25,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines13030216"
     },
@@ -9038,7 +9059,7 @@
         "Weidong Jiao",
         "Chao Guo Tang",
         "Jianfeng Sun",
-        "Ziyi Xuan"
+        "宣仲义"
       ],
       "authorCount": 8,
       "journal": "Machines",
@@ -9286,7 +9307,7 @@
       "year": 2025,
       "date": "2025-02-01",
       "versionStatus": "published",
-      "citedBy": 111,
+      "citedBy": 112,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1063/5.0255451"
     },
@@ -9837,7 +9858,7 @@
       "authors": [
         "Wei Liu",
         "Sen Liu",
-        "Yonghui He",
+        "Yinchao He",
         "Jiaojiao Wang",
         "Yu Gu"
       ],
@@ -10522,7 +10543,7 @@
       "year": 2024,
       "date": "2024-12-07",
       "versionStatus": "published",
-      "citedBy": 21,
+      "citedBy": 22,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s24237831"
     },
@@ -11199,7 +11220,7 @@
       "year": 2024,
       "date": "2024-09-01",
       "versionStatus": "published",
-      "citedBy": 9,
+      "citedBy": 10,
       "oaStatus": "hybrid",
       "url": "https://doi.org/10.1088/2631-8695/ad79ba"
     },
@@ -11277,7 +11298,7 @@
       "year": 2024,
       "date": "2024-08-24",
       "versionStatus": "published",
-      "citedBy": 98,
+      "citedBy": 99,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.1007/s11071-024-10157-1"
     },
@@ -13804,7 +13825,7 @@
       "year": 2023,
       "date": "2023-12-08",
       "versionStatus": "published",
-      "citedBy": 14,
+      "citedBy": 15,
       "oaStatus": "diamond",
       "url": "https://doi.org/10.37965/jdmd.2023.468"
     },
@@ -13968,7 +13989,7 @@
       "year": 2023,
       "date": "2023-11-13",
       "versionStatus": "published",
-      "citedBy": 27,
+      "citedBy": 29,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s23229155"
     },
@@ -17532,7 +17553,7 @@
       "year": 2022,
       "date": "2022-07-23",
       "versionStatus": "published",
-      "citedBy": 26,
+      "citedBy": 27,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/pr10081443"
     },
@@ -18721,25 +18742,6 @@
       "citedBy": 0,
       "oaStatus": "diamond",
       "url": "https://doi.org/10.25236/ajets.2022.050302"
-    },
-    {
-      "id": "W4200133655",
-      "doi": "10.3390/sym14010013",
-      "title": "Rolling Bearing Fault Diagnosis Based on Deep Learning and Autoencoder Information Fusion",
-      "authors": [
-        "Jianpeng Ma",
-        "Chengwei Li",
-        "Guangzhu Zhang"
-      ],
-      "authorCount": 3,
-      "journal": "Symmetry",
-      "journalIssn": "2073-8994",
-      "year": 2021,
-      "date": "2021-12-23",
-      "versionStatus": "published",
-      "citedBy": 41,
-      "oaStatus": "gold",
-      "url": "https://doi.org/10.3390/sym14010013"
     }
   ]
 }

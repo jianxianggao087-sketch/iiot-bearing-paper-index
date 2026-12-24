@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-23T17:21:45Z",
+  "generatedAt": "2026-12-24T13:50:16Z",
   "total": 923,
-  "windowStart": "2021-12-23",
-  "windowEnd": "2026-12-23",
-  "lastSuccessfulRunAt": "2026-12-23T17:21:45Z",
+  "windowStart": "2021-12-24",
+  "windowEnd": "2026-12-24",
+  "lastSuccessfulRunAt": "2026-12-24T13:50:16Z",
   "years": [
     {
       "year": 2027,
@@ -11,7 +11,7 @@
     },
     {
       "year": 2026,
-      "count": 284
+      "count": 285
     },
     {
       "year": 2025,
@@ -28,10 +28,6 @@
     {
       "year": 2022,
       "count": 125
-    },
-    {
-      "year": 2021,
-      "count": 1
     }
   ],
   "journals": [
@@ -92,10 +88,6 @@
       "count": 10
     },
     {
-      "name": "Symmetry",
-      "count": 10
-    },
-    {
       "name": "Eksploatacja i Niezawodnosc - Maintenance and Reliability",
       "count": 9
     },
@@ -105,6 +97,10 @@
     },
     {
       "name": "Shock and Vibration",
+      "count": 9
+    },
+    {
+      "name": "Symmetry",
       "count": 9
     },
     {
@@ -304,7 +300,7 @@
       "count": 2
     },
     {
-      "name": "Highlights in Science Engineering and Technology",
+      "name": "Highlights in Science, Engineering and Technology",
       "count": 2
     },
     {
