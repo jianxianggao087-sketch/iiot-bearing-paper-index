@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-24T17:17:28Z",
-  "total": 923,
-  "windowStart": "2021-12-24",
-  "windowEnd": "2026-12-24",
-  "lastSuccessfulRunAt": "2026-12-24T17:17:28Z",
+  "generatedAt": "2026-12-25T13:43:43Z",
+  "total": 924,
+  "windowStart": "2021-12-25",
+  "windowEnd": "2026-12-25",
+  "lastSuccessfulRunAt": "2026-12-25T13:43:43Z",
   "years": [
     {
       "year": 2027,
@@ -11,7 +11,7 @@
     },
     {
       "year": 2026,
-      "count": 285
+      "count": 286
     },
     {
       "year": 2025,
@@ -37,7 +37,7 @@
     },
     {
       "name": "Machines",
-      "count": 57
+      "count": 58
     },
     {
       "name": "Applied Sciences",

@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-24T17:17:28Z",
-  "windowStart": "2021-12-24",
-  "total": 923,
+  "generatedAt": "2026-12-25T13:43:43Z",
+  "windowStart": "2021-12-25",
+  "total": 924,
   "papers": [
     {
       "id": "W7221752236",
@@ -24,6 +24,27 @@
       "citedBy": 0,
       "oaStatus": "diamond",
       "url": "https://doi.org/10.32604/cmc.2026.089325"
+    },
+    {
+      "id": "W7254302529",
+      "doi": "10.3390/machines0004705032",
+      "title": "Digital Twin Modeling and Fault Diagnosis of Yarn Jamming in Roller Bearings",
+      "authors": [
+        "Jun Wang",
+        "Lei Xiao",
+        "Huabin Yang",
+        "Jingdong Wang",
+        "Bowen Cai"
+      ],
+      "authorCount": 5,
+      "journal": "Machines",
+      "journalIssn": "2075-1702",
+      "year": 2026,
+      "date": "2026-12-24",
+      "versionStatus": "published",
+      "citedBy": 0,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.3390/machines0004705032"
     },
     {
       "id": "W7254147896",
@@ -2258,7 +2279,7 @@
         "Kalyana Chakravarthy Chilukuri"
       ],
       "authorCount": 2,
-      "journal": "International Journal of Emerging Research in Engineering Science and Management",
+      "journal": "International Journal of Emerging Research in Engineering, Science, and Management",
       "journalIssn": "2583-4894",
       "year": 2026,
       "date": "2026-08-07",
@@ -2279,7 +2300,7 @@
         "Ovanes Petrosian"
       ],
       "authorCount": 5,
-      "journal": "Vestnik of Saint Petersburg University Applied Mathematics Computer Science Control Processes",
+      "journal": "Vestnik of Saint Petersburg University. Applied Mathematics. Computer Science. Control Processes",
       "journalIssn": "1811-9905",
       "year": 2026,
       "date": "2026-08-04",
@@ -2708,7 +2729,7 @@
       "year": 2026,
       "date": "2026-07-08",
       "versionStatus": "published",
-      "citedBy": 72,
+      "citedBy": 74,
       "oaStatus": "hybrid",
       "url": "https://doi.org/10.1016/j.ymssp.2026.114640"
     },
@@ -3236,7 +3257,7 @@
       "year": 2026,
       "date": "2026-05-28",
       "versionStatus": "published",
-      "citedBy": 2,
+      "citedBy": 3,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/wevj17060285"
     },
@@ -5111,6 +5132,24 @@
       "url": "https://doi.org/10.32604/cmes.2026.084403"
     },
     {
+      "id": "W7165627663",
+      "doi": "10.1109/access.2026.3706391",
+      "title": "A Physics-Informed Single-Source Domain Generalization Framework for Bearing Fault Diagnosis Under Unseen Operating Conditions",
+      "authors": [
+        "S K Kim",
+        "Taehyoun Kim"
+      ],
+      "authorCount": 2,
+      "journal": "IEEE Access",
+      "journalIssn": "2169-3536",
+      "year": 2026,
+      "date": "2026-01-01",
+      "versionStatus": "published",
+      "citedBy": 3,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.1109/access.2026.3706391"
+    },
+    {
       "id": "W7124929773",
       "doi": "10.1109/access.2026.3656197",
       "title": "Swin Transformer for Bearing Fault Diagnosis",
@@ -5128,24 +5167,6 @@
       "citedBy": 3,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2026.3656197"
-    },
-    {
-      "id": "W7165627663",
-      "doi": "10.1109/access.2026.3706391",
-      "title": "A Physics-Informed Single-Source Domain Generalization Framework for Bearing Fault Diagnosis Under Unseen Operating Conditions",
-      "authors": [
-        "S K Kim",
-        "Taehyoun Kim"
-      ],
-      "authorCount": 2,
-      "journal": "IEEE Access",
-      "journalIssn": "2169-3536",
-      "year": 2026,
-      "date": "2026-01-01",
-      "versionStatus": "published",
-      "citedBy": 2,
-      "oaStatus": "gold",
-      "url": "https://doi.org/10.1109/access.2026.3706391"
     },
     {
       "id": "W7161707168",
@@ -5935,7 +5956,7 @@
       "year": 2025,
       "date": "2025-12-04",
       "versionStatus": "published",
-      "citedBy": 6,
+      "citedBy": 7,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/instruments9040033"
     },
@@ -6156,7 +6177,7 @@
       "year": 2025,
       "date": "2025-11-23",
       "versionStatus": "published",
-      "citedBy": 14,
+      "citedBy": 15,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/app152312431"
     },
@@ -6169,7 +6190,7 @@
         "Liqing Fang",
         "Qiao Ma",
         "Guibo Yu",
-        "Xuejin Sun",
+        "Xiaoting Sun",
         "Xiujie Zhu"
       ],
       "authorCount": 6,
@@ -6223,7 +6244,7 @@
       "doi": "10.3390/make7040147",
       "title": "Adaptive Multi-View Hypergraph Learning for Cross-Condition Bearing Fault Diagnosis",
       "authors": [
-        "Yuan-Jiang Li",
+        "Yangyi Li",
         "Kyaw Hlaing Bwar",
         "Rifai Chai",
         "Kwong Ming Tse",
@@ -6505,7 +6526,7 @@
       "year": 2025,
       "date": "2025-10-22",
       "versionStatus": "published",
-      "citedBy": 9,
+      "citedBy": 10,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/sym17111780"
     },
@@ -6731,7 +6752,7 @@
       "year": 2025,
       "date": "2025-10-06",
       "versionStatus": "published",
-      "citedBy": 0,
+      "citedBy": 1,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1371/journal.pone.0332994"
     },
@@ -6877,7 +6898,7 @@
       "year": 2025,
       "date": "2025-09-25",
       "versionStatus": "published",
-      "citedBy": 12,
+      "citedBy": 13,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1038/s41598-025-18187-4"
     },
@@ -7042,7 +7063,7 @@
       "year": 2025,
       "date": "2025-09-03",
       "versionStatus": "published",
-      "citedBy": 7,
+      "citedBy": 8,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/sym17091438"
     },
@@ -7429,7 +7450,7 @@
       "year": 2025,
       "date": "2025-08-01",
       "versionStatus": "published",
-      "citedBy": 14,
+      "citedBy": 15,
       "oaStatus": "hybrid",
       "url": "https://doi.org/10.1016/j.mfglet.2025.06.015"
     },
@@ -8481,6 +8502,25 @@
       "url": "https://doi.org/10.3390/s25092678"
     },
     {
+      "id": "W4409766768",
+      "doi": "10.3390/machines13050357",
+      "title": "Streamlined Bearing Fault Detection Using Artificial Intelligence in Permanent Magnet Synchronous Motors",
+      "authors": [
+        "Javier de las Morenas",
+        "Lidia María Belmonte",
+        "Rafael Morales"
+      ],
+      "authorCount": 3,
+      "journal": "Machines",
+      "journalIssn": "2075-1702",
+      "year": 2025,
+      "date": "2025-04-24",
+      "versionStatus": "published",
+      "citedBy": 14,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.3390/machines13050357"
+    },
+    {
       "id": "W4409735506",
       "doi": "10.1038/s41598-025-98963-4",
       "title": "A novel temporal classification prototype network for few-shot bearing fault detection",
@@ -8501,25 +8541,6 @@
       "citedBy": 13,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1038/s41598-025-98963-4"
-    },
-    {
-      "id": "W4409766768",
-      "doi": "10.3390/machines13050357",
-      "title": "Streamlined Bearing Fault Detection Using Artificial Intelligence in Permanent Magnet Synchronous Motors",
-      "authors": [
-        "Javier de las Morenas",
-        "Lidia María Belmonte",
-        "Rafael Morales"
-      ],
-      "authorCount": 3,
-      "journal": "Machines",
-      "journalIssn": "2075-1702",
-      "year": 2025,
-      "date": "2025-04-24",
-      "versionStatus": "published",
-      "citedBy": 13,
-      "oaStatus": "gold",
-      "url": "https://doi.org/10.3390/machines13050357"
     },
     {
       "id": "W4409593382",
@@ -8883,7 +8904,7 @@
       "year": 2025,
       "date": "2025-03-24",
       "versionStatus": "published",
-      "citedBy": 15,
+      "citedBy": 16,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1038/s41598-025-92838-4"
     },
@@ -9127,7 +9148,7 @@
       "year": 2025,
       "date": "2025-02-19",
       "versionStatus": "published",
-      "citedBy": 67,
+      "citedBy": 68,
       "oaStatus": "green",
       "url": "https://doi.org/10.1016/j.ymssp.2024.112266"
     },
@@ -9266,7 +9287,7 @@
       "year": 2025,
       "date": "2025-02-03",
       "versionStatus": "published",
-      "citedBy": 20,
+      "citedBy": 21,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/app15031531"
     },
@@ -9660,7 +9681,7 @@
       "year": 2025,
       "date": "2025-01-06",
       "versionStatus": "published",
-      "citedBy": 35,
+      "citedBy": 36,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1038/s41598-025-85275-w"
     },
@@ -11086,7 +11107,7 @@
       "year": 2024,
       "date": "2024-09-24",
       "versionStatus": "published",
-      "citedBy": 6,
+      "citedBy": 7,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/app14198582"
     },
@@ -11126,7 +11147,7 @@
       "year": 2024,
       "date": "2024-09-13",
       "versionStatus": "published",
-      "citedBy": 24,
+      "citedBy": 25,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s24185952"
     },
@@ -11146,7 +11167,7 @@
       "year": 2024,
       "date": "2024-09-11",
       "versionStatus": "published",
-      "citedBy": 19,
+      "citedBy": 20,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/pr12091951"
     },
@@ -12114,7 +12135,7 @@
       "year": 2024,
       "date": "2024-04-21",
       "versionStatus": "accepted",
-      "citedBy": 19,
+      "citedBy": 20,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.1016/j.eswa.2024.124084"
     },
@@ -12765,7 +12786,7 @@
       "year": 2024,
       "date": "2024-01-31",
       "versionStatus": "published",
-      "citedBy": 25,
+      "citedBy": 26,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/app14031198"
     },
@@ -12877,7 +12898,7 @@
       "year": 2024,
       "date": "2024-01-16",
       "versionStatus": "published",
-      "citedBy": 108,
+      "citedBy": 109,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3934/mbe.2024105"
     },
@@ -13035,7 +13056,7 @@
       "year": 2024,
       "date": "2024-01-01",
       "versionStatus": "published",
-      "citedBy": 41,
+      "citedBy": 42,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2024.3355268"
     },
@@ -13110,7 +13131,7 @@
       "year": 2024,
       "date": "2024-01-01",
       "versionStatus": "published",
-      "citedBy": 30,
+      "citedBy": 31,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2024.3404968"
     },
@@ -13151,7 +13172,7 @@
       "year": 2024,
       "date": "2024-01-01",
       "versionStatus": "published",
-      "citedBy": 23,
+      "citedBy": 24,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/ojies.2024.3417401"
     },
@@ -13194,7 +13215,7 @@
       "year": 2024,
       "date": "2024-01-01",
       "versionStatus": "published",
-      "citedBy": 17,
+      "citedBy": 18,
       "oaStatus": "diamond",
       "url": "https://doi.org/10.32604/sdhm.2023.041522"
     },
@@ -15582,7 +15603,7 @@
       "year": 2023,
       "date": "2023-02-26",
       "versionStatus": "published",
-      "citedBy": 421,
+      "citedBy": 422,
       "oaStatus": "green",
       "url": "https://doi.org/10.1016/j.ress.2023.109186"
     },
@@ -15688,7 +15709,7 @@
       "year": 2023,
       "date": "2023-02-07",
       "versionStatus": "accepted",
-      "citedBy": 123,
+      "citedBy": 124,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.1016/j.ymssp.2023.110171"
     },
@@ -16723,7 +16744,7 @@
       "year": 2022,
       "date": "2022-11-12",
       "versionStatus": "published",
-      "citedBy": 74,
+      "citedBy": 75,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s22228760"
     },
@@ -16786,7 +16807,7 @@
       "year": 2022,
       "date": "2022-11-02",
       "versionStatus": "published",
-      "citedBy": 26,
+      "citedBy": 27,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/e24111589"
     },
@@ -17013,7 +17034,7 @@
       "year": 2022,
       "date": "2022-10-18",
       "versionStatus": "published",
-      "citedBy": 20,
+      "citedBy": 21,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines10100948"
     },
@@ -17609,7 +17630,7 @@
       "year": 2022,
       "date": "2022-07-15",
       "versionStatus": "published",
-      "citedBy": 8,
+      "citedBy": 9,
       "oaStatus": "hybrid",
       "url": "https://doi.org/10.1155/2022/6234169"
     },
@@ -18498,7 +18519,7 @@
         "Qiang Wang"
       ],
       "authorCount": 4,
-      "journal": "Journal of Advanced Mechanical Design Systems and Manufacturing",
+      "journal": "Journal of Advanced Mechanical Design, Systems, and Manufacturing",
       "journalIssn": "1881-3054",
       "year": 2022,
       "date": "2022-01-01",
