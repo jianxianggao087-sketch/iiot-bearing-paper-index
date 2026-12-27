@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T16:27:44Z",
-  "windowStart": "2021-12-26",
+  "generatedAt": "2026-12-27T13:13:27Z",
+  "windowStart": "2021-12-27",
   "total": 924,
   "papers": [
     {
@@ -5089,7 +5089,7 @@
       "year": 2026,
       "date": "2026-01-01",
       "versionStatus": "published",
-      "citedBy": 7,
+      "citedBy": 8,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2026.3667206"
     },
@@ -8457,7 +8457,7 @@
       "year": 2025,
       "date": "2025-04-27",
       "versionStatus": "published",
-      "citedBy": 24,
+      "citedBy": 25,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/app15094828"
     },
@@ -9148,7 +9148,7 @@
       "year": 2025,
       "date": "2025-02-19",
       "versionStatus": "published",
-      "citedBy": 68,
+      "citedBy": 69,
       "oaStatus": "green",
       "url": "https://doi.org/10.1016/j.ymssp.2024.112266"
     },
@@ -9167,7 +9167,7 @@
       "year": 2025,
       "date": "2025-02-19",
       "versionStatus": "published",
-      "citedBy": 40,
+      "citedBy": 41,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/app15042240"
     },
@@ -15462,7 +15462,7 @@
       "year": 2023,
       "date": "2023-04-04",
       "versionStatus": "published",
-      "citedBy": 47,
+      "citedBy": 48,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1038/s41598-023-31532-9"
     },
@@ -15644,7 +15644,7 @@
       "year": 2023,
       "date": "2023-02-17",
       "versionStatus": "published",
-      "citedBy": 25,
+      "citedBy": 26,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines11020304"
     },
@@ -16799,7 +16799,7 @@
       "doi": "10.3390/wevj13110208",
       "title": "Intelligent Motor Bearing Fault Diagnosis Using Channel Attention-Based CNN",
       "authors": [
-        "J. Yin",
+        "Jianguo Yin",
         "Gang Cen"
       ],
       "authorCount": 2,
@@ -17921,7 +17921,7 @@
       "year": 2022,
       "date": "2022-05-23",
       "versionStatus": "published",
-      "citedBy": 110,
+      "citedBy": 111,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s22103936"
     },
@@ -18126,7 +18126,7 @@
       "year": 2022,
       "date": "2022-04-26",
       "versionStatus": "published",
-      "citedBy": 58,
+      "citedBy": 59,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s22093314"
     },
@@ -18465,7 +18465,7 @@
       "year": 2022,
       "date": "2022-01-22",
       "versionStatus": "published",
-      "citedBy": 11,
+      "citedBy": 12,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/pr10020209"
     },
