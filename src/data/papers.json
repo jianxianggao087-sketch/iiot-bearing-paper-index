@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-31T17:55:25Z",
-  "windowStart": "2021-12-31",
-  "total": 927,
+  "generatedAt": "2027-01-01T14:55:55Z",
+  "windowStart": "2022-01-01",
+  "total": 931,
   "papers": [
     {
       "id": "W7221752236",
@@ -24,6 +24,45 @@
       "citedBy": 0,
       "oaStatus": "diamond",
       "url": "https://doi.org/10.32604/cmc.2026.089325"
+    },
+    {
+      "id": "W7255374514",
+      "doi": "10.3390/electronics0004703768",
+      "title": "ReFCA-GAT-FFL: A Novel Bearing Fault Diagnosis Model Based on Graph Attention Network",
+      "authors": [
+        "Jinhui Xu",
+        "Yunze Wei",
+        "Xiaoli Wang"
+      ],
+      "authorCount": 3,
+      "journal": "Electronics",
+      "journalIssn": "2079-9292",
+      "year": 2026,
+      "date": "2026-12-31",
+      "versionStatus": "published",
+      "citedBy": 0,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.3390/electronics0004703768"
+    },
+    {
+      "id": "W7255392331",
+      "doi": "10.17531/ein/244155",
+      "title": "Few-Shot Bearing Fault Diagnosis Method via Fusion of Attention and Mahalanobis Distance",
+      "authors": [
+        "Yan Tang Yan Tang",
+        "Xuemei Yao Xuemei Yao",
+        "Saixian Yuan Saixian Yuan",
+        "Li Qiuyu Li Qiuyu"
+      ],
+      "authorCount": 4,
+      "journal": "Eksploatacja i Niezawodnosc - Maintenance and Reliability",
+      "journalIssn": "1507-2711",
+      "year": 2026,
+      "date": "2026-12-30",
+      "versionStatus": "published",
+      "citedBy": 0,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.17531/ein/244155"
     },
     {
       "id": "W7255195707",
@@ -2766,7 +2805,7 @@
       "year": 2026,
       "date": "2026-07-08",
       "versionStatus": "published",
-      "citedBy": 79,
+      "citedBy": 85,
       "oaStatus": "hybrid",
       "url": "https://doi.org/10.1016/j.ymssp.2026.114640"
     },
@@ -3064,7 +3103,7 @@
       "year": 2026,
       "date": "2026-06-16",
       "versionStatus": "published",
-      "citedBy": 3,
+      "citedBy": 5,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s26123829"
     },
@@ -3514,7 +3553,7 @@
       "year": 2026,
       "date": "2026-05-06",
       "versionStatus": "published",
-      "citedBy": 3,
+      "citedBy": 4,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s26092904"
     },
@@ -4252,7 +4291,7 @@
       "year": 2026,
       "date": "2026-03-11",
       "versionStatus": "published",
-      "citedBy": 9,
+      "citedBy": 10,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/app16062660"
     },
@@ -4695,7 +4734,7 @@
       "year": 2026,
       "date": "2026-02-06",
       "versionStatus": "published",
-      "citedBy": 2,
+      "citedBy": 3,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1038/s41598-025-34498-y"
     },
@@ -4859,7 +4898,7 @@
       "year": 2026,
       "date": "2026-01-23",
       "versionStatus": "published",
-      "citedBy": 8,
+      "citedBy": 9,
       "oaStatus": "hybrid",
       "url": "https://doi.org/10.1007/s00170-025-17349-y"
     },
@@ -5086,7 +5125,7 @@
       "year": 2026,
       "date": "2026-01-01",
       "versionStatus": "published",
-      "citedBy": 9,
+      "citedBy": 10,
       "oaStatus": "diamond",
       "url": "https://doi.org/10.32604/cmc.2025.068246"
     },
@@ -5224,6 +5263,25 @@
       "url": "https://doi.org/10.1109/access.2026.3694523"
     },
     {
+      "id": "W7218561374",
+      "doi": "10.32604/cmc.2026.085769",
+      "title": "Lightweight Attention CNN–BiLSTM Model with Contrastive Regularization and Explainable Time–Frequency Analysis for Bearing Fault Diagnosis",
+      "authors": [
+        "Sherif Said",
+        "Emrah Aslan",
+        "Yıldırım ÖZÜPAK"
+      ],
+      "authorCount": 3,
+      "journal": "Computers, Materials & Continua",
+      "journalIssn": "1546-2218",
+      "year": 2026,
+      "date": "2026-01-01",
+      "versionStatus": "published",
+      "citedBy": 1,
+      "oaStatus": "diamond",
+      "url": "https://doi.org/10.32604/cmc.2026.085769"
+    },
+    {
       "id": "W7125004090",
       "doi": "10.1109/access.2026.3654938",
       "title": "SLKCResNet: A Lightweight and Highly Robust Bearing Fault Diagnosis Network Based on Separable Large Kernel Residual Convolution",
@@ -5330,6 +5388,44 @@
       "url": "https://doi.org/10.1504/ijsise.2026.152504"
     },
     {
+      "id": "W7255381755",
+      "doi": "10.1155/vib/5623180",
+      "title": "A CWT‐Based Vision Transformer Framework for Bearing Fault Diagnosis Under Variable Operating Conditions",
+      "authors": [
+        "Yixin Hu"
+      ],
+      "authorCount": 1,
+      "journal": "Shock and Vibration",
+      "journalIssn": "1070-9622",
+      "year": 2026,
+      "date": "2026-01-01",
+      "versionStatus": "published",
+      "citedBy": 0,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.1155/vib/5623180"
+    },
+    {
+      "id": "W7255404524",
+      "doi": "10.1155/vib/7348613",
+      "title": "Swin–InfoACGAN: A Swin Transformer–Based Generative Framework for Few‐Shot Rolling Bearing Fault Diagnosis",
+      "authors": [
+        "Yanqi Wang",
+        "Yunfeiyan Liu",
+        "Meiyu Liang",
+        "Haoyu Wang",
+        "Letian Zhong"
+      ],
+      "authorCount": 5,
+      "journal": "Shock and Vibration",
+      "journalIssn": "1070-9622",
+      "year": 2026,
+      "date": "2026-01-01",
+      "versionStatus": "published",
+      "citedBy": 0,
+      "oaStatus": "gold",
+      "url": "https://doi.org/10.1155/vib/7348613"
+    },
+    {
       "id": "W7221026322",
       "doi": "10.18178/ijmerr.15.5.514-528",
       "title": "A Few-shot Learning Based Light-weight Deep Learning Model for Detecting Bearing Crack Size Using Vibration Sensor Data",
@@ -5405,25 +5501,6 @@
       "citedBy": 0,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1049/elp2.70269"
-    },
-    {
-      "id": "W7218561374",
-      "doi": "10.32604/cmc.2026.085769",
-      "title": "Lightweight Attention CNN–BiLSTM Model with Contrastive Regularization and Explainable Time–Frequency Analysis for Bearing Fault Diagnosis",
-      "authors": [
-        "Sherif Said",
-        "Emrah Aslan",
-        "Yıldırım ÖZÜPAK"
-      ],
-      "authorCount": 3,
-      "journal": "Computers, Materials & Continua",
-      "journalIssn": "1546-2218",
-      "year": 2026,
-      "date": "2026-01-01",
-      "versionStatus": "published",
-      "citedBy": 0,
-      "oaStatus": "diamond",
-      "url": "https://doi.org/10.32604/cmc.2026.085769"
     },
     {
       "id": "W7162627128",
@@ -6214,7 +6291,7 @@
       "year": 2025,
       "date": "2025-11-23",
       "versionStatus": "published",
-      "citedBy": 15,
+      "citedBy": 16,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/app152312431"
     },
@@ -6502,7 +6579,7 @@
       "year": 2025,
       "date": "2025-10-23",
       "versionStatus": "published",
-      "citedBy": 13,
+      "citedBy": 14,
       "oaStatus": "diamond",
       "url": "https://doi.org/10.36001/ijphm.2025.v16i2.4372"
     },
@@ -6690,7 +6767,7 @@
       "year": 2025,
       "date": "2025-10-16",
       "versionStatus": "published",
-      "citedBy": 9,
+      "citedBy": 10,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s25206386"
     },
@@ -7178,7 +7255,7 @@
       "year": 2025,
       "date": "2025-08-29",
       "versionStatus": "published",
-      "citedBy": 5,
+      "citedBy": 6,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3389/fmech.2025.1647310"
     },
@@ -7365,7 +7442,7 @@
       "year": 2025,
       "date": "2025-08-11",
       "versionStatus": "published",
-      "citedBy": 12,
+      "citedBy": 13,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1371/journal.pone.0327206"
     },
@@ -7591,7 +7668,7 @@
       "year": 2025,
       "date": "2025-07-17",
       "versionStatus": "published",
-      "citedBy": 8,
+      "citedBy": 9,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines13070618"
     },
@@ -7881,7 +7958,7 @@
       "year": 2025,
       "date": "2025-06-19",
       "versionStatus": "published",
-      "citedBy": 17,
+      "citedBy": 18,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s25123822"
     },
@@ -8021,7 +8098,7 @@
       "year": 2025,
       "date": "2025-06-05",
       "versionStatus": "published",
-      "citedBy": 37,
+      "citedBy": 38,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1016/j.prime.2025.101025"
     },
@@ -8289,7 +8366,7 @@
       "year": 2025,
       "date": "2025-05-21",
       "versionStatus": "published",
-      "citedBy": 18,
+      "citedBy": 19,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/electronics14102090"
     },
@@ -8515,7 +8592,7 @@
       "year": 2025,
       "date": "2025-04-25",
       "versionStatus": "published",
-      "citedBy": 117,
+      "citedBy": 118,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s25092712"
     },
@@ -8723,7 +8800,7 @@
       "year": 2025,
       "date": "2025-04-10",
       "versionStatus": "published",
-      "citedBy": 95,
+      "citedBy": 96,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1038/s41598-025-95895-x"
     },
@@ -8825,7 +8902,7 @@
       "year": 2025,
       "date": "2025-03-27",
       "versionStatus": "published",
-      "citedBy": 33,
+      "citedBy": 34,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s25072090"
     },
@@ -9204,7 +9281,7 @@
       "year": 2025,
       "date": "2025-02-19",
       "versionStatus": "published",
-      "citedBy": 41,
+      "citedBy": 42,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/app15042240"
     },
@@ -9286,7 +9363,7 @@
       "year": 2025,
       "date": "2025-02-14",
       "versionStatus": "published",
-      "citedBy": 5,
+      "citedBy": 6,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/app15042003"
     },
@@ -9365,7 +9442,7 @@
       "year": 2025,
       "date": "2025-02-01",
       "versionStatus": "published",
-      "citedBy": 112,
+      "citedBy": 113,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1063/5.0255451"
     },
@@ -9761,7 +9838,7 @@
       "year": 2025,
       "date": "2025-01-01",
       "versionStatus": "published",
-      "citedBy": 31,
+      "citedBy": 32,
       "oaStatus": "diamond",
       "url": "https://doi.org/10.32604/cmc.2025.062625"
     },
@@ -9782,7 +9859,7 @@
       "year": 2025,
       "date": "2025-01-01",
       "versionStatus": "published",
-      "citedBy": 27,
+      "citedBy": 28,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2025.3600235"
     },
@@ -10477,7 +10554,7 @@
       "year": 2024,
       "date": "2024-12-18",
       "versionStatus": "published",
-      "citedBy": 11,
+      "citedBy": 12,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/lubricants12120452"
     },
@@ -10702,7 +10779,7 @@
       "year": 2024,
       "date": "2024-11-25",
       "versionStatus": "published",
-      "citedBy": 43,
+      "citedBy": 44,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s24237516"
     },
@@ -11564,7 +11641,7 @@
       "year": 2024,
       "date": "2024-07-26",
       "versionStatus": "published",
-      "citedBy": 50,
+      "citedBy": 51,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s24154855"
     },
@@ -11681,7 +11758,7 @@
       "year": 2024,
       "date": "2024-07-08",
       "versionStatus": "published",
-      "citedBy": 23,
+      "citedBy": 24,
       "oaStatus": "hybrid",
       "url": "https://doi.org/10.1088/2631-8695/ad5d52"
     },
@@ -11864,7 +11941,7 @@
       "year": 2024,
       "date": "2024-06-24",
       "versionStatus": "published",
-      "citedBy": 4,
+      "citedBy": 5,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.14270/ijce2024.a00256.18"
     },
@@ -11885,7 +11962,7 @@
       "year": 2024,
       "date": "2024-06-19",
       "versionStatus": "published",
-      "citedBy": 66,
+      "citedBy": 68,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s24123967"
     },
@@ -12337,7 +12414,7 @@
       "year": 2024,
       "date": "2024-03-29",
       "versionStatus": "published",
-      "citedBy": 18,
+      "citedBy": 19,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/pr12040702"
     },
@@ -12764,7 +12841,7 @@
       "year": 2024,
       "date": "2024-02-17",
       "versionStatus": "published",
-      "citedBy": 16,
+      "citedBy": 17,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s24041290"
     },
@@ -12935,7 +13012,7 @@
       "year": 2024,
       "date": "2024-01-16",
       "versionStatus": "published",
-      "citedBy": 109,
+      "citedBy": 110,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3934/mbe.2024105"
     },
@@ -13075,7 +13152,7 @@
       "year": 2024,
       "date": "2024-01-01",
       "versionStatus": "published",
-      "citedBy": 47,
+      "citedBy": 48,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2024.3438106"
     },
@@ -13093,7 +13170,7 @@
       "year": 2024,
       "date": "2024-01-01",
       "versionStatus": "published",
-      "citedBy": 46,
+      "citedBy": 47,
       "oaStatus": "gold",
       "url": "https://doi.org/10.1109/access.2024.3399670"
     },
@@ -13798,7 +13875,7 @@
       "year": 2023,
       "date": "2023-12-14",
       "versionStatus": "published",
-      "citedBy": 23,
+      "citedBy": 24,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines11121089"
     },
@@ -14509,7 +14586,7 @@
       "year": 2023,
       "date": "2023-08-19",
       "versionStatus": "published",
-      "citedBy": 19,
+      "citedBy": 20,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/electronics12163515"
     },
@@ -14981,7 +15058,7 @@
       "year": 2023,
       "date": "2023-06-22",
       "versionStatus": "published",
-      "citedBy": 29,
+      "citedBy": 30,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/app13137424"
     },
@@ -15658,7 +15735,7 @@
       "year": 2023,
       "date": "2023-02-26",
       "versionStatus": "published",
-      "citedBy": 422,
+      "citedBy": 423,
       "oaStatus": "green",
       "url": "https://doi.org/10.1016/j.ress.2023.109186"
     },
@@ -15890,7 +15967,7 @@
       "year": 2023,
       "date": "2023-01-01",
       "versionStatus": "published",
-      "citedBy": 513,
+      "citedBy": 514,
       "oaStatus": "hybrid",
       "url": "https://doi.org/10.1016/j.aei.2023.101877"
     },
@@ -16389,7 +16466,7 @@
       "year": 2022,
       "date": "2022-12-27",
       "versionStatus": "accepted",
-      "citedBy": 131,
+      "citedBy": 132,
       "oaStatus": "bronze",
       "url": "https://doi.org/10.1016/j.measurement.2022.112408"
     },
@@ -17219,7 +17296,7 @@
       "year": 2022,
       "date": "2022-10-01",
       "versionStatus": "published",
-      "citedBy": 5,
+      "citedBy": 6,
       "oaStatus": "gold",
       "url": "https://doi.org/10.16183/j.cnki.jsjtu.2021.161"
     },
@@ -17263,7 +17340,7 @@
       "year": 2022,
       "date": "2022-09-30",
       "versionStatus": "published",
-      "citedBy": 42,
+      "citedBy": 43,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/mi13101656"
     },
@@ -17607,7 +17684,7 @@
       "year": 2022,
       "date": "2022-07-28",
       "versionStatus": "published",
-      "citedBy": 32,
+      "citedBy": 33,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s22155658"
     },
@@ -17995,7 +18072,7 @@
       "year": 2022,
       "date": "2022-05-20",
       "versionStatus": "published",
-      "citedBy": 107,
+      "citedBy": 108,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/s22103878"
     },
@@ -18096,7 +18173,7 @@
       "year": 2022,
       "date": "2022-05-07",
       "versionStatus": "published",
-      "citedBy": 8,
+      "citedBy": 10,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/electronics11091504"
     },
@@ -18202,7 +18279,7 @@
       "year": 2022,
       "date": "2022-04-17",
       "versionStatus": "published",
-      "citedBy": 58,
+      "citedBy": 60,
       "oaStatus": "gold",
       "url": "https://doi.org/10.3390/machines10040282"
     },

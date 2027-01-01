@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-31T17:55:25Z",
-  "total": 927,
-  "windowStart": "2021-12-31",
-  "windowEnd": "2026-12-31",
-  "lastSuccessfulRunAt": "2026-12-31T17:55:25Z",
+  "generatedAt": "2027-01-01T14:55:55Z",
+  "total": 931,
+  "windowStart": "2022-01-01",
+  "windowEnd": "2027-01-01",
+  "lastSuccessfulRunAt": "2027-01-01T14:55:54Z",
   "years": [
     {
       "year": 2027,
@@ -11,7 +11,7 @@
     },
     {
       "year": 2026,
-      "count": 288
+      "count": 292
     },
     {
       "year": 2025,
@@ -57,7 +57,7 @@
     },
     {
       "name": "Electronics",
-      "count": 26
+      "count": 27
     },
     {
       "name": "Engineering Research Express",
@@ -80,7 +80,15 @@
       "count": 12
     },
     {
+      "name": "Shock and Vibration",
+      "count": 11
+    },
+    {
       "name": "Computers, Materials & Continua",
+      "count": 10
+    },
+    {
+      "name": "Eksploatacja i Niezawodnosc - Maintenance and Reliability",
       "count": 10
     },
     {
@@ -90,14 +98,6 @@
     {
       "name": "PLoS ONE",
       "count": 10
-    },
-    {
-      "name": "Eksploatacja i Niezawodnosc - Maintenance and Reliability",
-      "count": 9
-    },
-    {
-      "name": "Shock and Vibration",
-      "count": 9
     },
     {
       "name": "Symmetry",
